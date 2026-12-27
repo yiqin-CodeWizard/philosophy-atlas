@@ -17,7 +17,7 @@ const storage={
 const prefs=storage.load('prefs',{scale:1,motion:true});
 const saved=new Set(storage.load('saved',[]).filter(id=>named.has(id)));
 let filters={term:'',period:'all',sort:'period',saved:false};
-let mode='read', current='14a', two=['16a','81a'], age=0, route='', about='',pickType='', trigger, pickQuery, focused, fx, dialogFx;
+let mode='essay', current='14a', two=['16a','81a'], age=0, route='', about='',pickType='', trigger, pickQuery, focused, fx, dialogFx;
 let drawerScroll=0,stepDirection=1, pane='purpose', opened=new Set(['purpose']),readView=people;
 const scrollCache=new Map(), priorOpen=new Map();
 const searchables=people.map(p=>({id:p.id,title:clean(p.name+p.alias),topic:clean(p.topic+data.sections[p.section]),
@@ -329,7 +329,7 @@ function essay(){
  return `<article class="deck essay">
  <div class="essay-top">
  <div class="chapter-head"><h1>The empty chair</h1>
- <p class="brief">An introduction to the ${people.length} voices</p></div>
+ <p class="brief">An introduction to ${people.length} imagined voices</p></div>
  <div class="essay-art" aria-hidden="true"><svg viewBox="0 0 260 158" fill="none" stroke="currentColor">
   <circle cx="130" cy="74" r="35" fill="var(--red)" stroke="none"/>
   ${Array.from({length:49},(_,i)=>`<path transform="rotate(${i*4-96} 130 74)" d="M130 32V${i%3===0?4:11}" stroke-width=".8" stroke="var(--red)"/>`).join('')}
@@ -461,7 +461,7 @@ function choose(id){
 }
 function render(address,opt={}){
  finishFx();
- const previous=mode,[view,x,y]=address.split('/');
+ const previous=mode,[view,x,y]=(address||'essay').split('/');
  mode=['compare','essay','ages','timeline','map'].includes(view)?view:'read';
  document.documentElement.dataset.view=mode;
  route=address;
@@ -530,7 +530,7 @@ window.addEventListener('popstate',()=>{
 });
 function jump(top){window.scrollTo({top,behavior:anim()?'smooth':'instant'})}
 function chooseMode(tab){
- if(tab==='read'){if(mode==='read')showPanel('directory',$('#allVoices'));else go('read/'+current)}
+ if(tab==='read'){if(mode==='read'||mode==='essay')showPanel('directory',$('#allVoices'));else go('read/'+current)}
  if(tab==='map'||tab==='timeline'){
   const dest=tab==='map'?mapAddress:timelineAddress;
   if(mode===tab){closePanel(true);return}
