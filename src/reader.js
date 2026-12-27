@@ -342,7 +342,7 @@ function essay(){
  <h2>About the voices</h2>
  <p class="brief">${html(data.note)}</p><p class="brief">${html(data.note2)}</p>
  <p class="brief">The illustrations are original AI-generated interpretations in the style of historical engravings. Some are symbolic. The periods group related works and can overlap. SEP and IEP refer to the Stanford Encyclopedia of Philosophy and Internet Encyclopedia of Philosophy.</p>
- <div class="bottom"><button class="link" data-top>Back to top</button><a class="link action" href="#read/1a">Begin with Ptahhotep ${icon('next')}</a></div></div>
+ <footer class="bottom"><a class="colophon" href="#main" aria-label="What are we here for? Back to top"><svg class="ico" aria-hidden="true"><use href="#chair"/></svg>What are we here for?</a><a class="link action" href="#read/1a">Begin with Ptahhotep ${icon('next')}</a></footer></div>
  </article>`
 }
 
@@ -393,7 +393,7 @@ function showPanel(type,from){
     <button data-pick="saved">Saved voices ${icon('books')}</button>
     <button data-pick="settings">Reading settings <span>Aa</span></button></div>`;break;
   case 'connections':
-   title=hasLinks(current)?'Influences':'Map by period';
+   title='Connections';
    inside=connections(named.get(current));break;
   case 'settings':
    title='Reading settings';
@@ -550,7 +550,7 @@ function onClick(e){
  const el=e.target.closest('button,a');if(!el)return;
  if(el.hasAttribute('href')&&el.getAttribute('href').startsWith('#')){
   e.preventDefault();
-  if(el.hash==='#main'){(mode==='map'?$mapHost:$main).focus();return}
+  if(el.hash==='#main'){jump(0);(mode==='map'?$mapHost:$main).focus({preventScroll:true});return}
   if(el.hasAttribute('data-return')&&history.state?.reference===el.hash.slice(1)){history.back();return}
   go(el.hash.slice(1));return;
  }

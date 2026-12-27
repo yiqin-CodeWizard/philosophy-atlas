@@ -15,8 +15,7 @@ const graph=require('./data/graph.json');
 const registry=JSON.parse(read('src/links.json')),ids=new Set(data.all.map(p=>p.id));
 assert.equal(ids.size,196);
 assert.equal(timeline.chapters.flatMap(c=>c.rows).length,125);
-assert.equal(Object.keys(graph.nodes).length,56);
-assert.equal(graph.edges.length,97);
+assert.deepEqual(new Set([...Object.values(registry.nodes).flat(),...registry.edges.flatMap(e=>e.via)]),ids);
 assert.equal(graph.edges.length,registry.edges.length);
 const checkId=id=>assert(ids.has(id),'Unknown voice '+id);
 for(const id of Object.keys(graph.nodes))registry.nodes[id].forEach(checkId);
@@ -33,7 +32,12 @@ const map=fill(read('src/map.html'),{
  FONT:css,CSS:read('src/map.css'),JS:read('src/map.js'),DATA:json(graph),LINKS:json(registry),
  PEOPLE:json(data.all.map(({id,name,topic,num,alias})=>({id,name,topic,num,alias})))
 });
+// One master for the masthead, colophon, browser tab and offline reader.
+const mark=read('src/mark.svg');
+const symbol=mark.replace(/^<svg [^ ]+ /,'<symbol id="chair" ').replace('</svg>','</symbol>');
+const favicon=mark.replace('<path','<style>svg{color:#c83c1a}@media(prefers-color-scheme:dark){svg{color:#ff815e}}</style><path');
 const content=fill(read('src/base.html'),{
+ MARK:symbol,FAVICON:'data:image/svg+xml,'+encodeURIComponent(favicon),
  FONTS:css,STYLE:['reader','atlas','history'].map(k=>read('src/'+k+'.css')).join('\n'),
  DATA:json(data),CHRONOLOGY:json(timeline),GRAPH:json(graph),REGISTRY:json(registry),FRAME:json(map),
  GSAP:read('vendor/gsap.min.js'),
@@ -41,6 +45,8 @@ const content=fill(read('src/base.html'),{
   .replace('/*EXPLORE*/',()=>read('src/atlas.js')+'\n'+read('src/history.js'))
 });
 fs.mkdirSync('public',{recursive:true});
+fs.writeFileSync('public/mark.svg',mark);
+fs.writeFileSync('public/favicon.svg',favicon);
 fs.writeFileSync('public/index.html',content);
 console.log('Built public/index.html ('+Math.round(content.length/1024)+' KiB) with '+ids.size+' voices, '+timeline.chapters.length+' periods and '+graph.edges.length+' map connections.');
 

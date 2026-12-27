@@ -286,3 +286,36 @@ body:has(dialog[open]){overflow:hidden}
 /* Keep both labels in the narrow gaps between vertically adjacent schools. */
 .compact :is(#node-logic,#node-aug,#node-amb):not(:hover,:focus-visible,.on) .name{top:calc(50% + var(--diam)/2 + 1px);padding-block:0}
 .compact :is(#node-util,#node-fal):not(:hover,:focus-visible,.on) .name{bottom:calc(50% + var(--diam)/2 + 1px);padding-block:0}
+
+/* The same two map scopes stay available while a record is open. */
+#scope{display:flex;align-items:stretch;flex:none;align-self:stretch;gap:18px}
+#scope button{position:relative;color:var(--sub);font-weight:560}
+#scope button:hover,#scope button[aria-pressed=true]{color:var(--accent)}
+#scope button[aria-pressed=true]:after{content:"";height:2px;background:currentColor;position:absolute;inset:auto 0 -1px}
+#hint{flex:1}
+#matches .pin{color:var(--accent);font-weight:620}
+.event .source{margin-right:10px;overflow-wrap:anywhere;max-width:100%}
+.event .source svg{flex:none}
+.edge.distant:not(.on) :is(.eraser,.paint),.edge.distant.on .trace{display:none}
+.edge.distant .trace{opacity:.42}
+.edge.distant:not(.on) .seek{stroke-width:6px}
+#app.expanded #node-post .name{margin-left:0}
+#record [data-expand]{white-space:normal;text-align:left}
+#key .shared,#gkey .shared{display:none}
+.expanded #key .shared,#gkey .shared{display:flex}
+.expanded #key .shared svg,#gkey .shared svg{stroke:#817c72}
+#app.expanded #epochs .epoch{font-size:clamp(9px,var(--epochSize),15px)}
+@media(min-width:1100px) and (max-width:1500px){#under,#trails{gap:1.6vw}#trails button{font-size:14px}}
+@media(max-width:1170px){.expanded #reader:not([hidden])~#atlas #key{display:none}}
+@media(max-width:700px){
+ #searchBtn span,#guideBtn span{display:none}
+ #searchBtn,#guideBtn{width:36px}
+ #scope{gap:clamp(10px,4vw,24px)}
+ #tools{gap:5px;padding:0 9px}
+ .expanded #key .shared{display:none}
+ #matches .voice-match{gap:2px}
+ #matches .voice-match .era-link{padding:10px 6px}
+ #matches .voice-match .choice{padding:10px 6px;overflow-wrap:anywhere}
+ #matches .voice .ic{display:none}
+}
+@media(max-width:350px){#scope button{font-size:13px}}

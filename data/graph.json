@@ -749,6 +749,834 @@
         "https://www.research.ed.ac.uk/en/publications/twenty-first-century-virtue-living-well-with-emerging-technologie/",
         "https://efi.ed.ac.uk/the-ai-mirror-how-to-reclaim-our-humanity-in-an-age-of-machine-thinking/"
       ]
+    },
+    "egypt": {
+      "id": "egypt",
+      "x": -114,
+      "y": 130,
+      "ink": "ochre",
+      "label": "Egyptian wisdom",
+      "date": "c. 2000–1800 BCE",
+      "people": "Ptahhotep",
+      "desc": "Even an expert can learn from a worker grinding grain. The Teaching of Ptahhotep urges officials to listen across ranks. Its author is unknown.",
+      "refs": [
+        "https://sourcebooks.fordham.edu/ancient/ptahhotep.asp",
+        "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/ptahhotep.html"
+      ],
+      "detail": true
+    },
+    "bab": {
+      "id": "bab",
+      "x": -80,
+      "y": 260,
+      "ink": "ochre",
+      "label": "Babylonian theodicy",
+      "date": "c. 1100–1000 BCE",
+      "people": "Saggil-kīn-ubbib",
+      "desc": "Why do good people suffer while wrongdoers prosper? A sufferer debates a friend in the Babylonian Theodicy. An acrostic reveals the name Saggil-kīn-ubbib. The dating is traditional.",
+      "refs": [
+        "https://www.ebl.lmu.de/corpus/L/2/1"
+      ],
+      "detail": true
+    },
+    "gathas": {
+      "id": "gathas",
+      "x": -67,
+      "y": 400,
+      "ink": "wine",
+      "label": "The Gāthās",
+      "date": "c. 1300–600 BCE",
+      "people": "Zarathustra (Zoroaster)",
+      "desc": "The opposed choices of two spirits in the Gāthās offer a model for human responsibility. Which path will we choose, truth or falsehood? Scholars disagree widely on his dates.",
+      "refs": [
+        "https://www.iranicaonline.org/articles/zoroastrianism-i-historical-review/"
+      ],
+      "detail": true
+    },
+    "miletus": {
+      "id": "miletus",
+      "x": 56,
+      "y": 589,
+      "ink": "teal",
+      "label": "Miletus",
+      "date": "6th century BCE",
+      "people": "Thales · Anaximander",
+      "desc": "What explains the variety of things around us? Thales proposed water as the underlying principle. Anaximander proposed something boundless from which opposites emerge.",
+      "refs": [
+        "https://plato.stanford.edu/entries/presocratics/"
+      ],
+      "detail": true
+    },
+    "jain": {
+      "id": "jain",
+      "x": 221,
+      "y": 225,
+      "ink": "ochre",
+      "label": "Jainism",
+      "date": "6th–5th c. BCE",
+      "people": "Mahāvīra",
+      "desc": "If even a tiny creature has a soul, how carefully should one walk, eat or work? Nonviolence and self-restraint help free the soul from karma. His dates are debated.",
+      "refs": [
+        "https://iep.utm.edu/jain/"
+      ],
+      "detail": true
+    },
+    "flux": {
+      "id": "flux",
+      "x": 85,
+      "y": 371,
+      "ink": "teal",
+      "label": "Heraclitus",
+      "date": "c. 500 BCE",
+      "people": "Heraclitus",
+      "desc": "The water keeps changing. What lets us step into the same river? Heraclitus asks how an ordered world can persist through opposed processes.",
+      "refs": [
+        "https://plato.stanford.edu/entries/presocratics/",
+        "https://plato.stanford.edu/entries/heraclitus/"
+      ],
+      "detail": true
+    },
+    "mo": {
+      "id": "mo",
+      "x": 228,
+      "y": 54,
+      "ink": "jade",
+      "label": "Mohism",
+      "date": "c. 430 BCE",
+      "people": "Mozi",
+      "desc": "Why condemn theft by one person while praising a state that seizes a neighbor’s land? Mozi challenged partiality and judged practices by how they benefit everyone.",
+      "refs": [
+        "https://plato.stanford.edu/entries/mohism/"
+      ],
+      "detail": true
+    },
+    "pyth": {
+      "id": "pyth",
+      "x": 201,
+      "y": 666,
+      "ink": "teal",
+      "label": "Pythagoreans",
+      "date": "6th–5th c. BCE",
+      "people": "Pythagoras",
+      "desc": "An early account of the soul passing between lives survives in reports about Pythagoras. Later writers ascribed a much larger body of mathematics and cosmology to him. Which teachings belonged to the founder is disputed.",
+      "refs": [
+        "https://plato.stanford.edu/entries/pythagoras/"
+      ],
+      "detail": true
+    },
+    "soph": {
+      "id": "soph",
+      "x": 175,
+      "y": 519,
+      "ink": "blue",
+      "label": "Sophists",
+      "date": "5th century BCE",
+      "people": "Protagoras · Gorgias",
+      "desc": "Itinerant teachers trained speakers to argue rival cases. Their work raised questions about the power of persuasion and whether laws rest on nature or human agreement.",
+      "refs": [
+        "https://iep.utm.edu/sophists/"
+      ],
+      "detail": true
+    },
+    "fa": {
+      "id": "fa",
+      "x": 285,
+      "y": 103,
+      "ink": "jade",
+      "label": "Statecraft & law",
+      "date": "4th–3rd c. BCE",
+      "people": "Shang Yang · Han Fei",
+      "desc": "How can a ruler govern when officials pursue private interests? Public standards, rewards and punishments can make behavior predictable even when virtue is scarce.",
+      "refs": [
+        "https://plato.stanford.edu/entries/chinese-legalism/"
+      ],
+      "detail": true
+    },
+    "cic": {
+      "id": "cic",
+      "x": 470,
+      "y": 772,
+      "ink": "teal",
+      "label": "Cicero",
+      "date": "1st century BCE",
+      "people": "Cicero",
+      "desc": "Could a law be unjust even if the people voted for it? Cicero appeals to a standard of right reason shared by human beings, above local enactments.",
+      "refs": [
+        "https://plato.stanford.edu/entries/cicero/"
+      ],
+      "detail": true
+    },
+    "nyaya": {
+      "id": "nyaya",
+      "x": 385,
+      "y": 67,
+      "ink": "ochre",
+      "label": "Nyāya",
+      "date": "c. 200 CE",
+      "people": "Akṣapāda Gautama",
+      "desc": "We can learn by seeing, inferring, comparing and hearing reliable testimony. Nyāya asks when each route warrants belief. This Gautama is distinct from the Buddha.",
+      "refs": [
+        "https://iep.utm.edu/nyaya/"
+      ],
+      "detail": true
+    },
+    "yoga": {
+      "id": "yoga",
+      "x": 432,
+      "y": 263,
+      "ink": "ochre",
+      "label": "Classical Yoga",
+      "date": "Early centuries CE",
+      "people": "Patañjali",
+      "desc": "A thought comes and goes. Is awareness itself another passing thought? Classical Yoga draws on Sāṃkhya to distinguish the observer from mental activity through disciplined practice.",
+      "refs": [
+        "https://iep.utm.edu/yoga/"
+      ],
+      "detail": true
+    },
+    "bpr": {
+      "id": "bpr",
+      "x": 460,
+      "y": 118,
+      "ink": "saffron",
+      "label": "Buddhist logic",
+      "date": "5th–7th c.",
+      "people": "Dignāga · Dharmakīrti",
+      "desc": "Is seeing a particular patch of color the same as recognizing it as blue? These thinkers separated direct perception from the concepts and inferences we use to classify things.",
+      "refs": [
+        "https://plato.stanford.edu/entries/logic-india/"
+      ],
+      "detail": true
+    },
+    "boe": {
+      "id": "boe",
+      "x": 485,
+      "y": 601,
+      "ink": "blue",
+      "label": "Boethius",
+      "date": "c. 500–525",
+      "people": "Boethius",
+      "desc": "If God already knows what I will do, am I free? Boethius distinguishes knowing an action from causing it and asks what a timeless observer would see.",
+      "refs": [
+        "https://plato.stanford.edu/entries/boethius/"
+      ],
+      "detail": true
+    },
+    "ans": {
+      "id": "ans",
+      "x": 607,
+      "y": 353,
+      "ink": "blue",
+      "label": "Anselm",
+      "date": "c. 1077–1078",
+      "people": "Anselm of Canterbury",
+      "desc": "Can the very concept of the greatest conceivable being establish that God exists? The argument in the Proslogion provoked objections almost as soon as Anselm proposed it.",
+      "refs": [
+        "https://plato.stanford.edu/entries/anselm/"
+      ],
+      "detail": true
+    },
+    "ock": {
+      "id": "ock",
+      "x": 710,
+      "y": 688,
+      "ink": "blue",
+      "label": "Ockham",
+      "date": "Early 14th c.",
+      "people": "William of Ockham",
+      "desc": "Many people are human. Must an extra thing called humanity exist in all of them? Ockham explains general thought with concepts and signs that stand for individual things.",
+      "refs": [
+        "https://plato.stanford.edu/entries/ockham/"
+      ],
+      "detail": true
+    },
+    "khaldun": {
+      "id": "khaldun",
+      "x": 725,
+      "y": 594,
+      "ink": "wine",
+      "label": "Ibn Khaldūn",
+      "date": "1377",
+      "people": "Ibn Khaldūn",
+      "desc": "Why do dynasties rise and fall? In the Muqaddimah, group solidarity helps people win power. The comforts of governing can weaken the bonds that made victory possible.",
+      "refs": [
+        "https://academic.oup.com/reference/62361/reference-article-abstract/554572639"
+      ],
+      "detail": true
+    },
+    "nahua": {
+      "id": "nahua",
+      "x": 736,
+      "y": 937,
+      "ink": "ochre",
+      "label": "Nahua poetry",
+      "date": "15th century",
+      "people": "Nezahualcóyotl",
+      "desc": "If even precious jade breaks, what can endure in a human life? Songs associated with the ruler of Texcoco explore how poetry can give life meaning. Later sources preserve the verses.",
+      "refs": [
+        "https://plato.stanford.edu/entries/philosophy-mexico/"
+      ],
+      "detail": true
+    },
+    "hum": {
+      "id": "hum",
+      "x": 762,
+      "y": 256,
+      "ink": "blue",
+      "label": "Humanism",
+      "date": "15th–16th c.",
+      "people": "Marsilio Ficino · Erasmus",
+      "desc": "Ficino’s Latin translations opened up Plato to new readers. Humanists such as Erasmus treated the careful study of languages and ancient texts as a way to reform education and conduct.",
+      "refs": [
+        "https://iep.utm.edu/ficino/",
+        "https://plato.stanford.edu/entries/erasmus/"
+      ],
+      "detail": true
+    },
+    "mach": {
+      "id": "mach",
+      "x": 813,
+      "y": 841,
+      "ink": "teal",
+      "label": "Machiavelli",
+      "date": "c. 1513–1520",
+      "people": "Niccolò Machiavelli",
+      "desc": "In The Prince, Machiavelli asks when a ruler can afford to keep a promise. In the Discourses, he asks how conflict among citizens might help protect a republic’s freedom.",
+      "refs": [
+        "https://plato.stanford.edu/entries/machiavelli/"
+      ],
+      "detail": true
+    },
+    "sadra": {
+      "id": "sadra",
+      "x": 884,
+      "y": 371,
+      "ink": "wine",
+      "label": "Mullā Ṣadrā",
+      "date": "Early 17th c.",
+      "people": "Mullā Ṣadrā",
+      "desc": "A fruit ripens, changing color and sweetness. For Ṣadrā, change goes deeper than these visible properties. The very being of material things is in motion.",
+      "refs": [
+        "https://plato.stanford.edu/entries/mulla-sadra/"
+      ],
+      "detail": true
+    },
+    "cav": {
+      "id": "cav",
+      "x": 875,
+      "y": 548,
+      "ink": "teal",
+      "label": "Cavendish",
+      "date": "1650s–1660s",
+      "people": "Margaret Cavendish",
+      "desc": "How could passive matter ever give rise to thought? Cavendish argued that matter can move itself and that nature includes forms of perception and reason throughout its parts.",
+      "refs": [
+        "https://plato.stanford.edu/entries/margaret-cavendish/"
+      ],
+      "detail": true
+    },
+    "hatata": {
+      "id": "hatata",
+      "x": 891,
+      "y": 158,
+      "ink": "ochre",
+      "label": "Ethiopian inquiries",
+      "date": "17th c., disputed",
+      "people": "Zera Yacob · Walda Heywat",
+      "desc": "Faced with rival religions, what can an individual test through reason? The inquiries examine inherited claims about belief and conduct. Their authorship and dating remain disputed.",
+      "refs": [
+        "https://doi.org/10.1515/agph-2026-0015"
+      ],
+      "detail": true
+    },
+    "letters": {
+      "id": "letters",
+      "x": 913,
+      "y": 972,
+      "ink": "blue",
+      "label": "Women’s education",
+      "date": "1691–1697",
+      "people": "Sor Juana Inés de la Cruz · Mary Astell",
+      "desc": "Sor Juana defended her right to study. Astell proposed an institution for women’s education. Each challenged the assumption that intellectual life was a male privilege.",
+      "refs": [
+        "https://sites.berry.edu/dslade/wp-content/uploads/sites/8/2016/01/Sor-Juana.pdf",
+        "https://plato.stanford.edu/entries/astell/"
+      ],
+      "detail": true
+    },
+    "chat": {
+      "id": "chat",
+      "x": 910,
+      "y": 281,
+      "ink": "blue",
+      "label": "Du Châtelet",
+      "date": "1740s",
+      "people": "Émilie du Châtelet",
+      "desc": "What turns a useful hypothesis into a credible explanation? Du Châtelet brought Leibniz’s demand for reasons into dialogue with Newtonian physics and experiments.",
+      "refs": [
+        "https://plato.stanford.edu/entries/emilie-du-chatelet/"
+      ],
+      "detail": true
+    },
+    "philos": {
+      "id": "philos",
+      "x": 971,
+      "y": 213,
+      "ink": "blue",
+      "label": "Philosophes",
+      "date": "1750s–1770s",
+      "people": "Voltaire · Denis Diderot",
+      "desc": "Voltaire’s campaigns for toleration challenged religious persecution. Diderot’s Encyclopédie treated the skills of craftspeople as knowledge worth recording alongside philosophy and science.",
+      "refs": [
+        "https://plato.stanford.edu/entries/voltaire/",
+        "https://plato.stanford.edu/entries/diderot/"
+      ],
+      "detail": true
+    },
+    "smith": {
+      "id": "smith",
+      "x": 973,
+      "y": 696,
+      "ink": "teal",
+      "label": "Adam Smith",
+      "date": "1759",
+      "people": "Adam Smith",
+      "desc": "How do we judge our own conduct when self-interest gets in the way? Smith asks us to imagine how a well-informed, impartial spectator would view it.",
+      "refs": [
+        "https://plato.stanford.edu/entries/smith-moral-political/"
+      ],
+      "detail": true
+    },
+    "rights": {
+      "id": "rights",
+      "x": 998,
+      "y": 881,
+      "ink": "slate",
+      "label": "Wollstonecraft",
+      "date": "1792",
+      "people": "Mary Wollstonecraft",
+      "desc": "If girls are taught to please and depend on others, their resulting dependence cannot prove a natural incapacity for reason. Equal education would make independent judgment possible.",
+      "refs": [
+        "https://plato.stanford.edu/entries/wollstonecraft/"
+      ],
+      "detail": true
+    },
+    "comte": {
+      "id": "comte",
+      "x": 1055,
+      "y": 592,
+      "ink": "slate",
+      "label": "Positivism",
+      "date": "1830–1842",
+      "people": "Auguste Comte",
+      "desc": "Comte proposed that the study of society could discover regularities through observation and comparison, just as the natural sciences did. He gave this project the name sociology.",
+      "refs": [
+        "https://plato.stanford.edu/entries/comte/"
+      ],
+      "detail": true
+    },
+    "trans": {
+      "id": "trans",
+      "x": 1096,
+      "y": 84,
+      "ink": "jade",
+      "label": "Transcendentalism",
+      "date": "1836–1854",
+      "people": "Ralph Waldo Emerson · Henry David Thoreau",
+      "desc": "Emerson urged readers to trust their own judgment. Thoreau asked what conscience requires when a government uses a citizen’s taxes to sustain injustice.",
+      "refs": [
+        "https://plato.stanford.edu/entries/transcendentalism/",
+        "https://plato.stanford.edu/entries/thoreau/"
+      ],
+      "detail": true
+    },
+    "kier": {
+      "id": "kier",
+      "x": 1100,
+      "y": 502,
+      "ink": "blue",
+      "label": "Kierkegaard",
+      "date": "1843–1850",
+      "people": "Søren Kierkegaard",
+      "desc": "A theory of commitment cannot make a commitment for you. Kierkegaard explores how anxiety, choice and faith shape the difficult task of becoming a self.",
+      "refs": [
+        "https://plato.stanford.edu/entries/kierkegaard/"
+      ],
+      "detail": true
+    },
+    "abol": {
+      "id": "abol",
+      "x": 1071,
+      "y": 223,
+      "ink": "slate",
+      "label": "Abolitionism",
+      "date": "1845–1880s",
+      "people": "Frederick Douglass",
+      "desc": "What can a declaration of liberty mean to an enslaved person? Douglass exposed the contradiction between slavery and American ideals and argued for equal citizenship.",
+      "refs": [
+        "https://plato.stanford.edu/entries/frederick-douglass/"
+      ],
+      "detail": true
+    },
+    "psy": {
+      "id": "psy",
+      "x": 1271,
+      "y": 342,
+      "ink": "red",
+      "label": "Psychoanalysis",
+      "date": "c. 1900–1920s",
+      "people": "Sigmund Freud",
+      "desc": "Can I be mistaken about my own motives? Freud’s account of unconscious conflict challenged the assumption that the mind is transparent to itself. His work strongly influenced philosophy.",
+      "refs": [
+        "https://iep.utm.edu/freud/"
+      ],
+      "detail": true
+    },
+    "absurd": {
+      "id": "absurd",
+      "x": 1331,
+      "y": 882,
+      "ink": "blue",
+      "label": "Camus",
+      "date": "1942",
+      "people": "Albert Camus",
+      "desc": "What follows when our demand for meaning meets a silent world? In The Myth of Sisyphus, Camus imagines facing the absurd with lucid defiance and continuing to live.",
+      "refs": [
+        "https://plato.stanford.edu/entries/camus/"
+      ],
+      "detail": true
+    },
+    "struc": {
+      "id": "struc",
+      "x": 1420,
+      "y": 371,
+      "ink": "red",
+      "label": "Structuralism",
+      "date": "1916 and 1949",
+      "people": "Ferdinand de Saussure · Claude Lévi-Strauss",
+      "desc": "A word takes its meaning partly from its differences from other words. Lévi-Strauss adapted this insight from linguistics to study patterns in kinship and myth.",
+      "refs": [
+        "https://mforbes.sites.gettysburg.edu/cims226/wp-content/uploads/2018/09/Week-2a-Ferdinand-de-Saussure.pdf",
+        "https://www.cambridge.org/core/books/abs/history-and-theory-in-anthropology/structuralism-from-linguistics-to-anthropology/A5DF6806B4A29C5B3A3A9E8FF8BEC963"
+      ],
+      "detail": true
+    },
+    "action": {
+      "id": "action",
+      "x": 1540,
+      "y": 534,
+      "ink": "blue",
+      "label": "Arendt",
+      "date": "1951–1963",
+      "people": "Hannah Arendt",
+      "desc": "Freedom takes shape when different people speak and act together in public. Arendt examined how totalitarian movements destroy the conditions that allow a shared political world.",
+      "refs": [
+        "https://plato.stanford.edu/entries/arendt/"
+      ],
+      "detail": true
+    },
+    "acts": {
+      "id": "acts",
+      "x": 1555,
+      "y": 628,
+      "ink": "blue",
+      "label": "Speech acts",
+      "date": "1955–1962",
+      "people": "J. L. Austin",
+      "desc": "Saying “I promise” can create an obligation. Austin investigated what has to be in place for words to count as an act, such as a promise, verdict or marriage ceremony.",
+      "refs": [
+        "https://plato.stanford.edu/entries/austin-jl/"
+      ],
+      "detail": true
+    },
+    "revival": {
+      "id": "revival",
+      "x": 1553,
+      "y": 863,
+      "ink": "teal",
+      "label": "Virtue ethics",
+      "date": "1958 onward",
+      "people": "G. E. M. Anscombe · Philippa Foot · Alasdair MacIntyre",
+      "desc": "These philosophers brought character and practical judgment back to the center of ethics. What kind of person would see that a difficult truth needs telling, and tell it kindly?",
+      "refs": [
+        "https://plato.stanford.edu/entries/anscombe/",
+        "https://academic.oup.com/book/10657",
+        "https://iep.utm.edu/mac-over/"
+      ],
+      "detail": true
+    },
+    "interp": {
+      "id": "interp",
+      "x": 1552,
+      "y": 444,
+      "ink": "blue",
+      "label": "Hermeneutics",
+      "date": "1960",
+      "people": "Hans-Georg Gadamer",
+      "desc": "We approach a text with assumptions inherited from our time. Gadamer asks how a genuine encounter with another point of view can change the questions we bring to it.",
+      "refs": [
+        "https://plato.stanford.edu/entries/gadamer/"
+      ],
+      "detail": true
+    },
+    "paradigm": {
+      "id": "paradigm",
+      "x": 1548,
+      "y": 737,
+      "ink": "teal",
+      "label": "Scientific change",
+      "date": "1934 and 1962",
+      "people": "Karl Popper · Thomas Kuhn",
+      "desc": "Popper asks what evidence could refute a theory. Kuhn explains how a scientific revolution can change which puzzles, methods and standards a community takes seriously.",
+      "refs": [
+        "https://plato.stanford.edu/entries/popper/",
+        "https://plato.stanford.edu/entries/thomas-kuhn/"
+      ],
+      "detail": true
+    },
+    "gettier": {
+      "id": "gettier",
+      "x": 1671,
+      "y": 704,
+      "ink": "blue",
+      "label": "Gettier cases",
+      "date": "1963",
+      "people": "Edmund Gettier",
+      "desc": "You look at a stopped clock at the instant it happens to be right. Gettier’s cases pose a similar puzzle. Can a true, well-supported belief owe too much to luck to count as knowledge?",
+      "refs": [
+        "https://plato.stanford.edu/entries/knowledge-analysis/"
+      ],
+      "detail": true
+    },
+    "decon": {
+      "id": "decon",
+      "x": 1577,
+      "y": 321,
+      "ink": "red",
+      "label": "Deconstruction",
+      "date": "1967 onward",
+      "people": "Jacques Derrida",
+      "desc": "Why think speech puts us closer to thought than writing does? Derrida showed how efforts to privilege one side of an opposition often depend on features assigned to the other.",
+      "refs": [
+        "https://plato.stanford.edu/entries/derrida/"
+      ],
+      "detail": true
+    },
+    "nozick": {
+      "id": "nozick",
+      "x": 1516,
+      "y": 949,
+      "ink": "slate",
+      "label": "Entitlement",
+      "date": "1974",
+      "people": "Robert Nozick",
+      "desc": "A distribution can look unequal even when each transfer was voluntary. Nozick asks how holdings were acquired, who transferred them and what is owed for past injustices.",
+      "refs": [
+        "https://plato.stanford.edu/entries/nozick-political/"
+      ],
+      "detail": true
+    },
+    "liberation": {
+      "id": "liberation",
+      "x": 1348,
+      "y": 988,
+      "ink": "red",
+      "label": "Liberation philosophy",
+      "date": "1970s onward",
+      "people": "Enrique Dussel · Arturo Andrés Roig",
+      "desc": "Whose experience should guide Latin American philosophy? Dussel starts from those excluded by political and economic institutions. Roig traces the struggle of historical communities to assert their own worth.",
+      "refs": [
+        "https://www.dukeupress.edu/Ethics-of-Liberation",
+        "https://ffyl.uncuyo.edu.ar/upload/libro-arpini-roig.pdf#page=29",
+        "https://plato.stanford.edu/entries/liberation/"
+      ],
+      "detail": true
+    },
+    "mind": {
+      "id": "mind",
+      "x": 1749,
+      "y": 554,
+      "ink": "blue",
+      "label": "Consciousness",
+      "date": "1974 onward",
+      "people": "Thomas Nagel · Daniel Dennett · David Chalmers",
+      "desc": "Even a complete account of a bat’s sonar might leave us wondering what it feels like to be a bat. Philosophers disagree over whether a physical explanation can close that gap.",
+      "refs": [
+        "https://plato.stanford.edu/entries/consciousness/",
+        "https://consc.net/reality/"
+      ],
+      "detail": true
+    },
+    "subaltern": {
+      "id": "subaltern",
+      "x": 1733,
+      "y": 267,
+      "ink": "red",
+      "label": "Subaltern studies",
+      "date": "1980s onward",
+      "people": "Gayatri Chakravorty Spivak",
+      "desc": "What happens when a scholar claims to speak for someone excluded from public life? Spivak asks how well-intentioned representation can silence the person it promises to make heard.",
+      "refs": [
+        "https://plato.stanford.edu/entries/colonialism/"
+      ],
+      "detail": true
+    },
+    "lyotard": {
+      "id": "lyotard",
+      "x": 1552,
+      "y": 136,
+      "ink": "red",
+      "label": "Lyotard",
+      "date": "1979",
+      "people": "Jean-François Lyotard",
+      "desc": "Can one story of progress or liberation justify every kind of knowledge? Lyotard argued that confidence in such sweeping narratives had weakened. Different practices can have different standards of success.",
+      "refs": [
+        "https://plato.stanford.edu/entries/lyotard/"
+      ],
+      "detail": true
+    },
+    "care": {
+      "id": "care",
+      "x": 1743,
+      "y": 796,
+      "ink": "jade",
+      "label": "Care ethics",
+      "date": "1980s onward",
+      "people": "Carol Gilligan · Nel Noddings · Virginia Held",
+      "desc": "Someone must feed, teach and care for people who depend on others. What duties arise from those relationships, and how should a society share the work of meeting them?",
+      "refs": [
+        "https://iep.utm.edu/care-ethics/"
+      ],
+      "detail": true
+    },
+    "akan": {
+      "id": "akan",
+      "x": 1792,
+      "y": 910,
+      "ink": "ochre",
+      "label": "Akan personhood",
+      "date": "1980s onward",
+      "people": "Kwasi Wiredu · Kwame Gyekye",
+      "desc": "Can someone become more fully a person by fulfilling obligations to others? Wiredu and Gyekye debate the difference between belonging to humanity and earning moral standing in a community.",
+      "refs": [
+        "https://plato.stanford.edu/entries/akan-person/"
+      ],
+      "detail": true
+    },
+    "intersection": {
+      "id": "intersection",
+      "x": 1811,
+      "y": 146,
+      "ink": "red",
+      "label": "Intersectionality",
+      "date": "1989",
+      "people": "Kimberlé Crenshaw",
+      "desc": "A court might recognize racism against Black men and sexism against white women yet miss discrimination against Black women. Crenshaw shows how the categories used in law shape the claims people can make.",
+      "refs": [
+        "https://chicagounbound.uchicago.edu/uclf/vol1989/iss1/8/"
+      ],
+      "detail": true
+    },
+    "climate": {
+      "id": "climate",
+      "x": 1924,
+      "y": 762,
+      "ink": "slate",
+      "label": "Climate justice",
+      "date": "1990s onward",
+      "people": "Henry Shue · Stephen Gardiner",
+      "desc": "Shue distinguishes emissions needed for survival from emissions for luxuries. Gardiner asks why power over people still to be born makes it so tempting to defer action.",
+      "refs": [
+        "https://plato.stanford.edu/entries/justice-climate/",
+        "https://academic.oup.com/book/8312",
+        "https://academic.oup.com/book/40950"
+      ],
+      "detail": true
+    },
+    "mills": {
+      "id": "mills",
+      "x": 1774,
+      "y": 62,
+      "ink": "slate",
+      "label": "The racial contract",
+      "date": "1997",
+      "people": "Charles W. Mills",
+      "desc": "What if the history behind the social contract includes an agreement to deny some people equal standing? The Racial Contract asks how racial exclusion shaped political institutions.",
+      "refs": [
+        "https://plato.stanford.edu/entries/race/"
+      ],
+      "detail": true
+    },
+    "fricker": {
+      "id": "fricker",
+      "x": 1906,
+      "y": 396,
+      "ink": "blue",
+      "label": "Epistemic injustice",
+      "date": "2007 onward",
+      "people": "Miranda Fricker",
+      "desc": "A witness can be wronged specifically as a knower. Fricker calls it testimonial injustice when prejudice causes a listener to give the speaker less credibility than they deserve.",
+      "refs": [
+        "https://academic.oup.com/book/32817"
+      ],
+      "detail": true
+    },
+    "games": {
+      "id": "games",
+      "x": 2095,
+      "y": 338,
+      "ink": "blue",
+      "label": "Values & trust",
+      "date": "2018 onward",
+      "people": "C. Thi Nguyen",
+      "desc": "A step count can make exercise easier to track. What happens when the number replaces the richer purpose of being healthy? Nguyen calls that substitution value capture. He also studies how echo chambers teach distrust.",
+      "refs": [
+        "https://www.jesp.org/paper/36346f73-90e0-81ae-bf22-ebd3754e0a2f",
+        "https://doi.org/10.1017/epi.2018.32"
+      ],
+      "detail": true
+    },
+    "kin": {
+      "id": "kin",
+      "x": 2083,
+      "y": 883,
+      "ink": "jade",
+      "label": "Time as kinship",
+      "date": "2021",
+      "people": "Kyle Whyte",
+      "desc": "A renewable energy project can repeat colonial harms if it bypasses Indigenous consent. Whyte asks what relationships of trust and responsibility climate action must repair.",
+      "refs": [
+        "https://doi.org/10.1017/9781009039369.005"
+      ],
+      "detail": true
+    },
+    "sentience": {
+      "id": "sentience",
+      "x": 1936,
+      "y": 630,
+      "ink": "ochre",
+      "label": "Sentience",
+      "date": "2024",
+      "people": "Jonathan Birch",
+      "desc": "What should count as evidence that an unfamiliar being can feel pain? Birch asks how much uncertainty we can tolerate before taking precautions.",
+      "refs": [
+        "https://www.lse.ac.uk/events/the-edge-of-sentience-risk-and-precaution-in-humans-other-animals-and-ai"
+      ],
+      "detail": true
+    },
+    "welfare": {
+      "id": "welfare",
+      "x": 2110,
+      "y": 543,
+      "ink": "jade",
+      "label": "AI welfare",
+      "date": "2026",
+      "people": "Geoff Keeling · Winnie Street",
+      "desc": "A chatbot can imitate distress. Keeling and Street ask what evidence could distinguish a performance from a state that matters to the system itself.",
+      "refs": [
+        "https://www.cambridge.org/core/elements/emerging-questions-in-ai-welfare/96339C532CF4ED8BDDE3F3CEF4CD29F9"
+      ],
+      "detail": true
     }
   },
   "edges": [
@@ -2011,6 +2839,1185 @@
           104
         ]
       ]
+    },
+    {
+      "id": 97,
+      "a": "egypt",
+      "b": "bab",
+      "kind": "p",
+      "extra": false,
+      "people": "Ptahhotep · Saggil-kīn-ubbib",
+      "desc": "What does a wise person owe a stranger who complains? An Egyptian official is urged to hear a petitioner out. In the Babylonian dialogue a sufferer has to keep arguing with the friend who offers him advice.",
+      "url": "https://sourcebooks.fordham.edu/ancient/ptahhotep.asp",
+      "url2": "https://www.ebl.lmu.de/corpus/L/2/1",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 98,
+      "a": "bab",
+      "b": "gathas",
+      "kind": "p",
+      "extra": false,
+      "people": "Saggil-kīn-ubbib · Zarathustra",
+      "desc": "If choosing rightly matters, why do the unjust prosper? The Babylonian sufferer presses that objection. The Gāthās place the choice between truth and deceit at the center of a person’s responsibility.",
+      "url": "https://www.ebl.lmu.de/corpus/L/2/1",
+      "url2": "https://www.iranicaonline.org/articles/zoroastrianism-i-historical-review/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 99,
+      "a": "gathas",
+      "b": "nie",
+      "kind": "m",
+      "extra": true,
+      "people": "Zarathustra → Nietzsche",
+      "desc": "Nietzsche borrowed the prophet’s name for the speaker of Thus Spoke Zarathustra. He imagined the figure he credited with making good and evil a cosmic opposition returning to question that opposition. This is a literary reversal.",
+      "url": "https://www.iranicaonline.org/articles/nietzsche-and-persia/",
+      "url2": "https://www.iranicaonline.org/articles/zoroastrianism-i-historical-review/",
+      "via": [
+        [
+          315,
+          347
+        ],
+        [
+          726,
+          299
+        ]
+      ],
+      "detail": true
+    },
+    {
+      "id": 100,
+      "a": "miletus",
+      "b": "miletus",
+      "kind": "p",
+      "extra": false,
+      "people": "Thales · Anaximander",
+      "desc": "Thales proposed water as a first principle. Anaximander’s boundless source could give rise to opposites such as hot and cold. Ancient reports place the two in Miletus, but their exact personal relationship is uncertain.",
+      "url": "https://plato.stanford.edu/entries/presocratics/",
+      "url2": "https://doi.org/10.1007/978-3-031-44780-8_3",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 101,
+      "a": "miletus",
+      "b": "ari",
+      "kind": "m",
+      "extra": false,
+      "people": "Thales & Anaximander → Aristotle",
+      "desc": "Looking back at early accounts of nature, Aristotle asked what each thinker took to be fundamental. His own theory of causes shapes the surviving reports. We cannot simply read his categories back into the Milesians.",
+      "url": "https://plato.stanford.edu/entries/presocratics/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 102,
+      "a": "jain",
+      "b": "gandhi",
+      "kind": "m",
+      "extra": true,
+      "people": "Mahāvīra’s Jain tradition → Gandhi",
+      "desc": "Jain teachings on avoiding harm reached Gandhi through living teachers and friends such as Raychandbhai. Gandhi drew on several traditions when he turned nonviolence into a discipline of collective resistance.",
+      "url": "https://www.mkgandhi.org/articles/Gandhi-ahimsa-Jainism.php",
+      "url2": "https://iep.utm.edu/jain/",
+      "via": [
+        [
+          607,
+          217
+        ],
+        [
+          960,
+          107
+        ]
+      ],
+      "detail": true
+    },
+    {
+      "id": 103,
+      "a": "flux",
+      "b": "pla",
+      "kind": "m",
+      "extra": false,
+      "people": "Heraclitus → Plato",
+      "desc": "In the Cratylus, Plato invokes a river to explain a doctrine of constant change. His version became famous, although the surviving river fragment also asks how something can stay the same through change.",
+      "url": "https://plato.stanford.edu/entries/heraclitus/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 104,
+      "a": "mo",
+      "b": "ru",
+      "kind": "c",
+      "extra": false,
+      "people": "Mozi → Mencius",
+      "desc": "Mencius objects to the Mohist demand for impartial concern. If we start by treating every family alike, he asks, what becomes of the special bond between children and parents?",
+      "url": "https://plato.stanford.edu/entries/mencius/",
+      "url2": "https://plato.stanford.edu/entries/mohism/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 105,
+      "a": "pyth",
+      "b": "ari",
+      "kind": "m",
+      "extra": false,
+      "people": "Pythagoras and his school → Aristotle",
+      "desc": "Aristotle reports that the people he calls Pythagoreans took numbers as principles of things. That is evidence about a later school. How much of its mathematics goes back to Pythagoras himself remains disputed.",
+      "url": "https://plato.stanford.edu/entries/pythagoras/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 106,
+      "a": "soph",
+      "b": "pla",
+      "kind": "c",
+      "extra": false,
+      "people": "Protagoras → Plato",
+      "desc": "Plato makes Protagoras defend the teachability of civic virtue. The dialogue complicates the dispute by having the two speakers move toward each other’s positions. Its speeches are literary constructions.",
+      "url": "https://iep.utm.edu/sophists/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 107,
+      "a": "soph",
+      "b": "pla",
+      "kind": "c",
+      "extra": false,
+      "people": "Gorgias → Plato",
+      "desc": "In the Gorgias, Plato asks a celebrated teacher of rhetoric whether the power to persuade an audience also requires knowledge of justice. The dramatic character gives us a mediated portrait of the historical speaker.",
+      "url": "https://iep.utm.edu/sophists/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 108,
+      "a": "fa",
+      "b": "fa",
+      "kind": "b",
+      "extra": false,
+      "people": "Shang Yang → Han Fei",
+      "desc": "Han Fei reads the reforms associated with Shang Yang alongside techniques for controlling ministers. A ruler needs ways to check the officials who administer public standards.",
+      "url": "https://plato.stanford.edu/entries/chinese-legalism/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 109,
+      "a": "ru",
+      "b": "fa",
+      "kind": "c",
+      "extra": false,
+      "people": "Confucius → Han Fei",
+      "desc": "Can a government depend on finding good people? Han Fei challenges the Confucian reliance on moral example and asks what will constrain an ordinary official whose interests conflict with the ruler’s.",
+      "url": "https://plato.stanford.edu/entries/chinese-legalism/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 110,
+      "a": "stoa",
+      "b": "cic",
+      "kind": "b",
+      "extra": false,
+      "people": "Stoic ethics → Cicero",
+      "desc": "Cicero drew on the Stoic Panaetius in writing On Duties. He examines what to do when an apparently profitable course of action conflicts with honorable conduct.",
+      "url": "https://plato.stanford.edu/entries/cicero/",
+      "url2": "https://doi.org/10.1093/oso/9780198150855.003.0006",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 111,
+      "a": "bud",
+      "b": "yoga",
+      "kind": "p",
+      "extra": false,
+      "people": "The Buddha’s tradition · Patañjali",
+      "desc": "Early Buddhist practice and the Yoga Sūtras both discipline attention. Their accounts of what practice discloses diverge, especially over whether there is an enduring observer. Scholars debate how the traditions interacted.",
+      "url": "https://iep.utm.edu/yoga/",
+      "url2": "https://doi.org/10.4324/9780367815950",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 112,
+      "a": "nyaya",
+      "b": "bpr",
+      "kind": "p",
+      "extra": false,
+      "people": "Akṣapāda Gautama · Dignāga",
+      "desc": "The Nyāya Sūtras recognize four routes to knowledge, including analogy and testimony. Dignāga allows two, perception and inference. The disagreement played out across generations of commentators.",
+      "url": "https://iep.utm.edu/nyaya/",
+      "url2": "https://plato.stanford.edu/entries/logic-india/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 113,
+      "a": "bpr",
+      "b": "bpr",
+      "kind": "b",
+      "extra": false,
+      "people": "Dignāga → Dharmakīrti",
+      "desc": "Dharmakīrti elaborated Dignāga’s theory of inference. Seeing smoke gives us reason to infer a fire only if the connection between smoke and fire is secure. What secures that connection?",
+      "url": "https://plato.stanford.edu/entries/logic-india/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 114,
+      "a": "ari",
+      "b": "boe",
+      "kind": "b",
+      "extra": false,
+      "people": "Aristotle → Boethius",
+      "desc": "Boethius translated and commented on works of Aristotelian logic, including the Categories and On Interpretation. His Latin versions gave medieval readers a vocabulary for discussing propositions and predication.",
+      "url": "https://plato.stanford.edu/entries/boethius/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 115,
+      "a": "plot",
+      "b": "boe",
+      "kind": "b",
+      "extra": false,
+      "people": "Porphyry → Boethius",
+      "desc": "In his commentary on Porphyry’s Introduction, Boethius handed Latin readers a puzzle about universals. Do genera and species exist outside the mind?",
+      "url": "https://plato.stanford.edu/entries/boethius/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 116,
+      "a": "aug",
+      "b": "ans",
+      "kind": "b",
+      "extra": false,
+      "people": "Augustine → Anselm",
+      "desc": "Anselm inherited an Augustinian practice of reasoning from within faith. His Proslogion takes the form of a prayer in which a believer asks to understand what he believes.",
+      "url": "https://plato.stanford.edu/entries/anselm/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 117,
+      "a": "ari",
+      "b": "ock",
+      "kind": "b",
+      "extra": true,
+      "people": "Aristotle → Ockham",
+      "desc": "Ockham commented on the Categories while asking how few kinds of things the world needs to contain. A general word can apply to many particulars without naming a separate universal thing.",
+      "url": "https://plato.stanford.edu/entries/ockham/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 118,
+      "a": "fal",
+      "b": "khaldun",
+      "kind": "c",
+      "extra": false,
+      "people": "The ideal city of al-Fārābī → Ibn Khaldūn",
+      "desc": "The tradition of the virtuous city asks what a well-ordered community would require. Ibn Khaldūn distinguishes this project from his inquiry into what actually holds dynasties together. He addresses the philosophical tradition collectively.",
+      "url": "https://www.aqiri.org/assets/library/companion-muslim-ethics.pdf#page=52",
+      "url2": "https://www.iranicaonline.org/articles/farabi-iv/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 119,
+      "a": "nahua",
+      "b": "letters",
+      "kind": "p",
+      "extra": false,
+      "people": "Nezahualcóyotl · Sor Juana",
+      "desc": "What work can poetry do for a mind that knows its limits? Songs attributed to Nezahualcóyotl ask what will survive the singer. Sor Juana defends the pursuit of learning through verse and study. These works belong to different literary worlds.",
+      "url": "https://plato.stanford.edu/entries/philosophy-mexico/",
+      "url2": "https://sites.berry.edu/dslade/wp-content/uploads/sites/8/2016/01/Sor-Juana.pdf",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 120,
+      "a": "pla",
+      "b": "hum",
+      "kind": "b",
+      "extra": true,
+      "people": "Plato → Ficino",
+      "desc": "Ficino translated the complete Platonic dialogues into Latin. His commentary on the Symposium helped Renaissance readers approach love as a way of turning toward beauty.",
+      "url": "https://iep.utm.edu/ficino/",
+      "url2": "https://doi.org/10.4324/9781003556251-13",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 121,
+      "a": "plot",
+      "b": "hum",
+      "kind": "b",
+      "extra": false,
+      "people": "Plotinus → Ficino",
+      "desc": "Ficino translated and commented on the Enneads. His account of the soul’s place between intellect and body draws on the hierarchy he encountered in Plotinus.",
+      "url": "https://iep.utm.edu/ficino/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 122,
+      "a": "cic",
+      "b": "hum",
+      "kind": "c",
+      "extra": true,
+      "people": "Cicero → Erasmus",
+      "desc": "Erasmus admired Cicero yet satirized writers who would use only phrases found in his Latin. How could an ancient Roman vocabulary express everything a Christian humanist needed to say?",
+      "url": "https://plato.stanford.edu/entries/erasmus/",
+      "url2": "https://doi.org/10.1353/jhi.2010.0007",
+      "via": [
+        [
+          634,
+          652
+        ]
+      ],
+      "detail": true
+    },
+    {
+      "id": 123,
+      "a": "cic",
+      "b": "mach",
+      "kind": "c",
+      "extra": false,
+      "people": "Cicero → Machiavelli",
+      "desc": "Cicero compares fraud to the fox and violence to the lion, condemning both. In chapter 18 of The Prince, Machiavelli turns the pairing around. A ruler must recognize traps like a fox and frighten wolves like a lion.",
+      "url": "https://pulterproject.northwestern.edu/curations/c103-machiavellis-lion-and-fox.html",
+      "url2": "https://dialnet.unirioja.es/servlet/articulo?codigo=4259808",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 124,
+      "a": "fal",
+      "b": "sadra",
+      "kind": "b",
+      "extra": false,
+      "people": "Ibn Sīnā → Ṣadrā",
+      "desc": "Mullā Ṣadrā reworks the distinction between what a thing is and the fact that it exists. He gives priority to existence and treats its varying degrees as a way to explain change.",
+      "url": "https://plato.stanford.edu/entries/mulla-sadra/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 125,
+      "a": "rat",
+      "b": "cav",
+      "kind": "c",
+      "extra": false,
+      "people": "Descartes → Cavendish",
+      "desc": "Cavendish objects to the Cartesian picture of matter as passive. If nature orders and moves itself, she argues, matter must have powers of perception and motion of its own.",
+      "url": "https://plato.stanford.edu/entries/margaret-cavendish/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 126,
+      "a": "hatata",
+      "b": "hatata",
+      "kind": "m",
+      "extra": false,
+      "people": "Zera Yacob → Walda Heywat in the Ḥatätas",
+      "desc": "The second Ḥatäta presents Walda Heywat as the student of Zera Yacob and develops the inquiry through practical moral questions. This is the relationship narrated by the texts. Their authorship and dates remain disputed.",
+      "url": "https://intellectualhistory.site.ox.ac.uk/article/in-search-of-zera-yacob-philosophy-in-early-modern-ethiopia",
+      "url2": "https://doi.org/10.1515/agph-2026-0015",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 127,
+      "a": "rat",
+      "b": "hatata",
+      "kind": "p",
+      "extra": false,
+      "people": "Descartes · Zera Yacob",
+      "desc": "How far can someone trust what they were taught? Descartes tests beliefs through deliberate doubt. The narrator of the first Ḥatäta tests competing religious claims by asking what reason can establish.",
+      "url": "https://plato.stanford.edu/entries/descartes/",
+      "url2": "https://doi.org/10.1515/agph-2026-0015",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 128,
+      "a": "ari",
+      "b": "letters",
+      "kind": "c",
+      "extra": true,
+      "people": "Aristotle → Sor Juana",
+      "desc": "Sor Juana jokes that Aristotle would have written more had he cooked. Watching an egg behave differently in oil and syrup gives her a sharp example of the natural philosophy available in a kitchen.",
+      "url": "https://www.filosoficas.unam.mx/docs/1070/files/3%20If%20Aristotle%20Had%20Cooked.pdf#page=5",
+      "url2": "https://sites.berry.edu/dslade/wp-content/uploads/sites/8/2016/01/Sor-Juana.pdf",
+      "via": [
+        [
+          498,
+          853
+        ],
+        [
+          763,
+          1003
+        ]
+      ],
+      "detail": true
+    },
+    {
+      "id": 129,
+      "a": "rat",
+      "b": "letters",
+      "kind": "b",
+      "extra": true,
+      "people": "Descartes → Astell",
+      "desc": "Astell adapted Cartesian rules for directing attention and separating clear ideas from prejudice. Her proposed community for women would give learners time and company to exercise those skills.",
+      "url": "https://plato.stanford.edu/entries/astell/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 130,
+      "a": "rat",
+      "b": "chat",
+      "kind": "b",
+      "extra": false,
+      "people": "Leibniz → du Châtelet",
+      "desc": "Du Châtelet put the principle of sufficient reason to work in physics. A proposed account of nature should explain why things happen this way when another arrangement seems possible.",
+      "url": "https://plato.stanford.edu/entries/emilie-du-chatelet/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 131,
+      "a": "chat",
+      "b": "philos",
+      "kind": "j",
+      "extra": false,
+      "people": "du Châtelet · Voltaire",
+      "desc": "At Cirey, du Châtelet and Voltaire studied Newtonian physics together. She contributed mathematical expertise to his Elements of Newton’s Philosophy and later produced her own French translation and commentary on the Principia.",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Chatelet/",
+      "url2": "https://plato.stanford.edu/entries/emilie-du-chatelet/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 132,
+      "a": "rat",
+      "b": "philos",
+      "kind": "b",
+      "extra": false,
+      "people": "Spinoza → Diderot",
+      "desc": "Diderot asked how a single material nature might give rise to living, sensitive beings. He combined a Spinozist account of substance with arguments about the development of organisms.",
+      "url": "https://plato.stanford.edu/entries/diderot/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 133,
+      "a": "emp",
+      "b": "smith",
+      "kind": "b",
+      "extra": false,
+      "people": "Hume → Smith",
+      "desc": "Hume uses sympathy to explain how another person’s feelings affect us. Smith asks us to imagine changing places with that person, then asks whether we can share the response we imagine.",
+      "url": "https://plato.stanford.edu/entries/smith-moral-political/",
+      "url2": "https://doi.org/10.1017/s0953820800005525",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 134,
+      "a": "con",
+      "b": "rights",
+      "kind": "c",
+      "extra": false,
+      "people": "Rousseau → Wollstonecraft",
+      "desc": "In Émile, Sophie’s education is designed around the needs of a man. Wollstonecraft argues that training women for dependence cultivates the very weakness then used to deny them independence.",
+      "url": "https://plato.stanford.edu/entries/wollstonecraft/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 135,
+      "a": "yog",
+      "b": "bpr",
+      "kind": "b",
+      "extra": false,
+      "people": "Vasubandhu → Dignāga",
+      "desc": "Vasubandhu described a compact form of argument. Dignāga expanded the account and distinguished drawing an inference for oneself from laying out an argument for somebody else.",
+      "url": "https://plato.stanford.edu/entries/logic-india/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 136,
+      "a": "comte",
+      "b": "util",
+      "kind": "b",
+      "extra": false,
+      "people": "Comte → Mill",
+      "desc": "Mill drew on Comte’s plan for studying society scientifically. In Auguste Comte and Positivism he also protested against the authority that Comte’s later proposals handed to a spiritual elite.",
+      "url": "https://plato.stanford.edu/entries/comte/",
+      "url2": "https://doi.org/10.3998/mpub.12946773",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 137,
+      "a": "trans",
+      "b": "trans",
+      "kind": "b",
+      "extra": false,
+      "people": "Emerson → Thoreau",
+      "desc": "Emerson encouraged the younger writer and offered land at Walden Pond. Thoreau gave the call for self-reliance an experimental form by keeping a close account of what living there cost.",
+      "url": "https://plato.stanford.edu/entries/thoreau/",
+      "url2": "https://www.walden.org/education/for-students/thoreaus-place/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 138,
+      "a": "trans",
+      "b": "gandhi",
+      "kind": "b",
+      "extra": false,
+      "people": "Thoreau → Gandhi",
+      "desc": "Gandhi read Thoreau on resisting unjust laws while organizing in South Africa. He found a powerful expression of an idea he was already putting into practice.",
+      "url": "https://plato.stanford.edu/entries/thoreau/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 139,
+      "a": "trans",
+      "b": "king",
+      "kind": "b",
+      "extra": false,
+      "people": "Thoreau → Martin Luther King Jr.",
+      "desc": "Thoreau’s refusal to cooperate with slavery and war impressed King. He took up the duty to refuse an unjust law in a movement that coordinated the actions of thousands.",
+      "url": "https://plato.stanford.edu/entries/thoreau/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 140,
+      "a": "heg",
+      "b": "kier",
+      "kind": "c",
+      "extra": false,
+      "people": "Hegel → Kierkegaard",
+      "desc": "Kierkegaard asks what a philosophical system can tell a person who must act without certainty. His polemics often target Danish followers of Hegel. Scholars disagree about how much criticism was aimed at Hegel himself.",
+      "url": "https://plato.stanford.edu/entries/kierkegaard/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 141,
+      "a": "kier",
+      "b": "absurd",
+      "kind": "c",
+      "extra": false,
+      "people": "Kierkegaard → Camus",
+      "desc": "In The Myth of Sisyphus, Camus recognizes the force of Kierkegaard’s description of despair. He objects to the turn toward faith and asks whether one can live with the absurd without that leap.",
+      "url": "https://plato.stanford.edu/entries/camus/",
+      "url2": "https://stars.library.ucf.edu/honorstheses1990-2015/1814",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 142,
+      "a": "abol",
+      "b": "prag",
+      "kind": "b",
+      "extra": false,
+      "people": "Douglass → Du Bois",
+      "desc": "Du Bois claimed the political legacy of Douglass in a dispute over the future of Black leadership. The disagreement turned partly on the place of civil rights and public protest in the struggle for freedom.",
+      "url": "https://plato.stanford.edu/entries/frederick-douglass/",
+      "url2": "https://plato.stanford.edu/entries/dubois/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 143,
+      "a": "psy",
+      "b": "crit",
+      "kind": "b",
+      "extra": false,
+      "people": "Freud → Frankfurt School",
+      "desc": "Why might a worker embrace a political movement hostile to the worker’s interests? Frankfurt School theorists turned to Freudian accounts of repression and authority to supplement economic explanations.",
+      "url": "https://plato.stanford.edu/entries/critical-theory/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 144,
+      "a": "absurd",
+      "b": "exist",
+      "kind": "d",
+      "extra": true,
+      "people": "Camus · Sartre",
+      "desc": "After The Rebel appeared, Camus and Sartre publicly broke over revolutionary violence. Could a promised future of freedom justify killing or repression in the present?",
+      "url": "https://plato.stanford.edu/entries/camus/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 145,
+      "a": "struc",
+      "b": "struc",
+      "kind": "m",
+      "extra": false,
+      "people": "Saussure → Lévi-Strauss",
+      "desc": "Through structural linguistics, especially the work of Roman Jakobson, Lévi-Strauss encountered a way of studying relations among elements. He asked whether kinship systems could be analyzed like the contrasts within a language.",
+      "url": "https://www.cambridge.org/core/books/abs/history-and-theory-in-anthropology/structuralism-from-linguistics-to-anthropology/A5DF6806B4A29C5B3A3A9E8FF8BEC963",
+      "url2": "https://mforbes.sites.gettysburg.edu/cims226/wp-content/uploads/2018/09/Week-2a-Ferdinand-de-Saussure.pdf",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 146,
+      "a": "struc",
+      "b": "decon",
+      "kind": "c",
+      "extra": false,
+      "people": "Saussure → Derrida",
+      "desc": "Derrida takes up Saussure’s view that signs mean through differences within a system. He turns that insight against the assumption that writing is a secondary copy of speech.",
+      "url": "https://iep.utm.edu/jacques-derrida/",
+      "url2": "https://doi.org/10.1515/9781474468848-013",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 147,
+      "a": "phen",
+      "b": "action",
+      "kind": "b",
+      "extra": false,
+      "people": "Heidegger → Arendt",
+      "desc": "Arendt studied with Heidegger. She took up the question of what it means to inhabit a world and made the relations among distinct people acting in public central to her answer.",
+      "url": "https://plato.stanford.edu/entries/arendt/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 148,
+      "a": "logic",
+      "b": "acts",
+      "kind": "m",
+      "extra": true,
+      "people": "Wittgenstein → Austin",
+      "desc": "Whether Austin borrowed directly from Wittgenstein remains disputed. One historical argument reads Austin’s The Meaning of a Word as a response to ideas circulating in Wittgenstein’s Blue Book.",
+      "url": "https://doi.org/10.1080/09608788.2017.1396958",
+      "url2": "https://plato.stanford.edu/entries/austin-jl/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 149,
+      "a": "acts",
+      "b": "decon",
+      "kind": "c",
+      "extra": false,
+      "people": "Austin → Derrida",
+      "desc": "Austin brackets theatrical utterances when asking what makes a promise work. Derrida asks whether the very possibility of repeating a formula elsewhere, even on stage, helps explain how it can work in ordinary life.",
+      "url": "https://www.ocopy.net/wp-content/uploads/2017/10/derrida-jacques_limited-inc.pdf#page=26",
+      "url2": "https://plato.stanford.edu/entries/austin-jl/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 150,
+      "a": "ari",
+      "b": "revival",
+      "kind": "b",
+      "extra": true,
+      "people": "Aristotle → Anscombe",
+      "desc": "Aristotle describes reasoning that issues in action. Anscombe returns to practical reasoning by asking what an agent knows when answering the question “Why are you doing that?”",
+      "url": "https://plato.stanford.edu/entries/anscombe/",
+      "via": [
+        [
+          695,
+          818
+        ],
+        [
+          1240,
+          852
+        ]
+      ],
+      "detail": true
+    },
+    {
+      "id": 151,
+      "a": "ari",
+      "b": "revival",
+      "kind": "b",
+      "extra": true,
+      "people": "Aristotle → Foot",
+      "desc": "Foot develops an Aristotelian approach to goodness. As we can ask what makes roots good for an oak, she asks what human beings need from courage and justice to live well.",
+      "url": "https://plato.stanford.edu/entries/philippa-foot/",
+      "url2": "https://academic.oup.com/book/10657",
+      "via": [
+        [
+          637,
+          867
+        ],
+        [
+          1224,
+          891
+        ]
+      ],
+      "detail": true
+    },
+    {
+      "id": 152,
+      "a": "ari",
+      "b": "revival",
+      "kind": "b",
+      "extra": true,
+      "people": "Aristotle → MacIntyre",
+      "desc": "After Virtue reconstructs an Aristotelian account of character around shared practices. MacIntyre asks what virtues let us pursue the goods of an activity even when money or prestige pull us away.",
+      "url": "https://iep.utm.edu/mac-over/",
+      "via": [
+        [
+          576,
+          957
+        ],
+        [
+          1144,
+          951
+        ]
+      ],
+      "detail": true
+    },
+    {
+      "id": 153,
+      "a": "phen",
+      "b": "interp",
+      "kind": "b",
+      "extra": false,
+      "people": "Heidegger → Gadamer",
+      "desc": "Gadamer takes up Heidegger’s idea that understanding begins with prior assumptions. He asks how a conversation with a text can bring those assumptions into question.",
+      "url": "https://plato.stanford.edu/entries/gadamer/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 154,
+      "a": "pos",
+      "b": "paradigm",
+      "kind": "c",
+      "extra": false,
+      "people": "Vienna Circle → Popper",
+      "desc": "In dialogue with the Vienna Circle, Popper challenged attempts to draw the boundary of science by verification. He asked instead what observation could count against a theory.",
+      "url": "https://plato.stanford.edu/entries/popper/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 155,
+      "a": "paradigm",
+      "b": "paradigm",
+      "kind": "d",
+      "extra": false,
+      "people": "Popper · Kuhn",
+      "desc": "In their 1965 debate, Popper stressed the role of attempted refutation. Kuhn observed that scientists often keep a theory and try to solve a puzzle within it. When is persistence a scientific virtue?",
+      "url": "https://plato.stanford.edu/entries/thomas-kuhn/",
+      "url2": "https://homes.luddy.indiana.edu/jbollen/I501F13/readings/kuhn_en.pdf",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 156,
+      "a": "pla",
+      "b": "gettier",
+      "kind": "m",
+      "extra": true,
+      "people": "Plato → Gettier",
+      "desc": "In a footnote Gettier points to the Theaetetus as a possible ancestor of defining knowledge through true belief and an account. He targets modern formulations. The dialogue itself leaves the issue open.",
+      "url": "https://courses.grainger.illinois.edu/PHYS419/sp2021/Gettier.pdf",
+      "url2": "https://plato.stanford.edu/entries/knowledge-analysis/",
+      "via": [
+        [
+          529,
+          503
+        ],
+        [
+          1156,
+          707
+        ]
+      ],
+      "detail": true
+    },
+    {
+      "id": 157,
+      "a": "raw",
+      "b": "nozick",
+      "kind": "c",
+      "extra": false,
+      "people": "Rawls → Nozick",
+      "desc": "Rawls asks what principles of distribution citizens would choose from a fair starting point. Nozick replies with the case of fans paying to see Wilt Chamberlain play. Can voluntary gifts upset a just pattern?",
+      "url": "https://plato.stanford.edu/entries/nozick-political/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 158,
+      "a": "marx",
+      "b": "liberation",
+      "kind": "b",
+      "extra": true,
+      "people": "Marx → Dussel",
+      "desc": "Dussel reads Capital from the standpoint of the living worker whose labor creates wealth. The ethics of liberation asks what a system looks like to the people who bear its costs.",
+      "url": "https://contendingmodernities.nd.edu/global-currents/enrique-dussel-comrade-ancestor/",
+      "url2": "https://www.dukeupress.edu/Ethics-of-Liberation",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 159,
+      "a": "heg",
+      "b": "liberation",
+      "kind": "c",
+      "extra": true,
+      "people": "Hegel → Roig",
+      "desc": "Roig asks who can claim a place in the history of philosophy. His critical engagement with Hegel puts Latin American peoples in the position of subjects able to value themselves and to tell their own history.",
+      "url": "https://revistas.uees.edu.ec/index.php/Podium/article/view/49",
+      "url2": "https://ffyl.uncuyo.edu.ar/upload/libro-arpini-roig.pdf#page=29",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 160,
+      "a": "liberation",
+      "b": "liberation",
+      "kind": "d",
+      "extra": false,
+      "people": "Dussel · Roig",
+      "desc": "Both contributed to an important 1975 meeting in Morelia, Mexico. The participants debated how philosophy in Latin America should understand intellectual dependence and the struggle for liberation.",
+      "url": "https://plato.stanford.edu/entries/liberation/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 161,
+      "a": "mind",
+      "b": "mind",
+      "kind": "b",
+      "extra": false,
+      "people": "Nagel → Chalmers",
+      "desc": "Chalmers uses Nagel’s question about what an experience feels like from the inside. Knowing how a system classifies inputs still leaves a question about why its activity should feel like anything.",
+      "url": "https://consc.net/papers/facing.html",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 162,
+      "a": "mind",
+      "b": "mind",
+      "kind": "c",
+      "extra": false,
+      "people": "Dennett → Chalmers",
+      "desc": "Chalmers takes Dennett’s multiple drafts model as a test case. Explaining which mental contents become reportable, he argues, still leaves the experience itself to be explained.",
+      "url": "https://consc.net/papers/facing.html",
+      "url2": "https://plato.stanford.edu/entries/consciousness/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 163,
+      "a": "decon",
+      "b": "subaltern",
+      "kind": "b",
+      "extra": false,
+      "people": "Derrida → Spivak",
+      "desc": "Spivak translated Of Grammatology into English and wrote a substantial preface. The translation gave English-language readers an interpretation of how deconstruction works as well as the text itself.",
+      "url": "https://www.press.jhu.edu/books/title/54347/grammatology",
+      "url2": "https://plato.stanford.edu/entries/colonialism/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 164,
+      "a": "kant",
+      "b": "lyotard",
+      "kind": "b",
+      "extra": true,
+      "people": "Kant → Lyotard",
+      "desc": "For Kant, the sublime exposes a limit of imagination. Lyotard asks what happens when modern art makes us feel that something exceeds our power to present it.",
+      "url": "https://plato.stanford.edu/entries/lyotard/",
+      "url2": "https://doi.org/10.5040/9781472545930.ch-008",
+      "via": [
+        [
+          1294,
+          110
+        ]
+      ],
+      "detail": true
+    },
+    {
+      "id": 165,
+      "a": "kant",
+      "b": "care",
+      "kind": "c",
+      "extra": true,
+      "people": "Kantian ethics → Gilligan & Noddings",
+      "desc": "Care ethics challenges approaches that give abstract duties priority over particular relationships. Gilligan listened for a different voice in moral reasoning. Noddings asked how someone receiving care helps complete a caring relation.",
+      "url": "https://iep.utm.edu/care-ethics/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 166,
+      "a": "care",
+      "b": "care",
+      "kind": "p",
+      "extra": false,
+      "people": "Gilligan · Noddings",
+      "desc": "What can we learn by listening to people face a moral dilemma? Gilligan studies how they reason about relationships. Noddings develops an ethics around what it takes for care to be offered and received.",
+      "url": "https://iep.utm.edu/care-ethics/",
+      "url2": "https://academic.oup.com/book/2881",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 167,
+      "a": "care",
+      "b": "care",
+      "kind": "m",
+      "extra": false,
+      "people": "Gilligan & Noddings → Held",
+      "desc": "Held develops the early care tradition beyond close personal relationships. What would it mean to judge an institution or an international arrangement by how well it meets the needs of dependent people?",
+      "url": "https://iep.utm.edu/care-ethics/",
+      "url2": "https://academic.oup.com/book/2881",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 168,
+      "a": "akan",
+      "b": "akan",
+      "kind": "d",
+      "extra": false,
+      "people": "Wiredu · Gyekye",
+      "desc": "Wiredu distinguishes being human from achieving personhood in a community. Gyekye challenges how much weight the second idea can bear. What standing does a human being already possess before earning anyone’s approval?",
+      "url": "https://plato.stanford.edu/entries/akan-person/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 169,
+      "a": "akan",
+      "b": "care",
+      "kind": "p",
+      "extra": false,
+      "people": "Gyekye · Held",
+      "desc": "Moral status and dependency meet in the case of a baby. Does a newborn have a claim on others because of an inherent standing, because of a relationship of care, or both?",
+      "url": "https://plato.stanford.edu/entries/akan-person/",
+      "url2": "https://iep.utm.edu/care-ethics/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 170,
+      "a": "intersection",
+      "b": "fricker",
+      "kind": "p",
+      "extra": false,
+      "people": "Crenshaw · Fricker",
+      "desc": "When a court’s categories exclude a claimant’s experience, what has gone wrong? Compare Crenshaw’s account of intersecting structures of discrimination with Fricker’s account of gaps in shared resources for understanding experience.",
+      "url": "https://chicagounbound.uchicago.edu/uclf/vol1989/iss1/8/",
+      "url2": "https://academic.oup.com/book/32817",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 171,
+      "a": "intersection",
+      "b": "mills",
+      "kind": "p",
+      "extra": false,
+      "people": "Crenshaw · Mills",
+      "desc": "Crenshaw studies what a seemingly neutral legal category leaves out. Mills asks whose domination a supposedly universal contract can conceal. Their arguments work at different scales, from a discrimination claim to a political order.",
+      "url": "https://chicagounbound.uchicago.edu/uclf/vol1989/iss1/8/",
+      "url2": "https://www.cambridge.org/core/journals/pmla/article/abs/racial-liberalism/A1351B8E4311042DE72965DBD86359D6",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 172,
+      "a": "raw",
+      "b": "mills",
+      "kind": "c",
+      "extra": true,
+      "people": "Rawls → Mills",
+      "desc": "Mills argues that starting from an ideally just society can hide the work needed to dismantle racial domination. He asks what political philosophy would see if it started with the history of actual exclusion.",
+      "url": "https://doi.org/10.1080/13698230.2024.2305013",
+      "url2": "https://harvardpolitics.com/interview-with-charles-w-mills/",
+      "via": [
+        [
+          1481,
+          599
+        ],
+        [
+          1664,
+          270
+        ]
+      ],
+      "detail": true
+    },
+    {
+      "id": 173,
+      "a": "raw",
+      "b": "climate",
+      "kind": "b",
+      "extra": true,
+      "people": "Rawls → Gardiner",
+      "desc": "Gardiner draws on the maximin rule discussed by Rawls. Could the risk of a disastrous outcome justify taking precautions even when its exact probability is unclear?",
+      "url": "https://plato.stanford.edu/entries/justice-climate/",
+      "via": [
+        [
+          1600,
+          780
+        ]
+      ],
+      "detail": true
+    },
+    {
+      "id": 174,
+      "a": "climate",
+      "b": "climate",
+      "kind": "j",
+      "extra": false,
+      "people": "Shue · Gardiner",
+      "desc": "Shue and Gardiner coedited Climate Ethics with Simon Caney and Dale Jamieson. Shue asks which emissions people need to survive. Gardiner asks who can shift the costs of emissions onto distant people and future generations.",
+      "url": "https://academic.oup.com/book/40950",
+      "url2": "https://plato.stanford.edu/entries/justice-climate/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 175,
+      "a": "climate",
+      "b": "kin",
+      "kind": "p",
+      "extra": false,
+      "people": "Gardiner · Whyte",
+      "desc": "Gardiner asks why people now can impose costs on future generations. Whyte asks how colonial disruption of relationships across generations already constrains the choices open to Indigenous communities.",
+      "url": "https://academic.oup.com/book/8312",
+      "url2": "https://doi.org/10.1017/9781009039369.005",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 176,
+      "a": "fricker",
+      "b": "games",
+      "kind": "p",
+      "extra": false,
+      "people": "Fricker · Nguyen",
+      "desc": "Nguyen explicitly distinguishes echo chambers from Fricker’s account of prejudice and credibility. An echo chamber can teach people to distrust outsiders even when no social group is being oppressed.",
+      "url": "https://objectionable.net/wp-content/uploads/2018/09/nguyen-echo-chambers-and-epistemic-bubbles.pdf#page=16",
+      "url2": "https://doi.org/10.1017/epi.2018.32",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 177,
+      "a": "games",
+      "b": "ai",
+      "kind": "p",
+      "extra": true,
+      "people": "Nguyen · Vallor",
+      "desc": "A platform rewards attention with visible scores. Nguyen asks when the score replaces a richer aim. Vallor asks what habits of judgment we cultivate by using such a system every day.",
+      "url": "https://www.jesp.org/paper/36346f73-90e0-81ae-bf22-ebd3754e0a2f",
+      "url2": "https://efi.ed.ac.uk/the-ai-mirror-how-to-reclaim-our-humanity-in-an-age-of-machine-thinking/",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 178,
+      "a": "mind",
+      "b": "welfare",
+      "kind": "b",
+      "extra": false,
+      "people": "Chalmers → Keeling & Street",
+      "desc": "Keeling and Street consider Chalmers’s assessment that machine consciousness is a serious possibility. They separate the question of consciousness from the further question of what could go well or badly for a system.",
+      "url": "https://www.cambridge.org/core/elements/emerging-questions-in-ai-welfare/96339C532CF4ED8BDDE3F3CEF4CD29F9",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 179,
+      "a": "animal",
+      "b": "welfare",
+      "kind": "b",
+      "extra": true,
+      "people": "Singer → Keeling & Street",
+      "desc": "Keeling and Street discuss Singer’s position that sentience is what matters for having a welfare of one’s own. Would that test be sufficient for an artificial system?",
+      "url": "https://www.cambridge.org/core/elements/emerging-questions-in-ai-welfare/96339C532CF4ED8BDDE3F3CEF4CD29F9",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 180,
+      "a": "sentience",
+      "b": "welfare",
+      "kind": "b",
+      "extra": false,
+      "people": "Birch → Keeling & Street",
+      "desc": "Keeling and Street take up a problem discussed by Birch. Training data already contains human descriptions of consciousness, so a machine’s ability to repeat them complicates the search for evidence of experience.",
+      "url": "https://www.cambridge.org/core/elements/emerging-questions-in-ai-welfare/96339C532CF4ED8BDDE3F3CEF4CD29F9",
+      "url2": "https://www.lse.ac.uk/events/the-edge-of-sentience-risk-and-precaution-in-humans-other-animals-and-ai",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 181,
+      "a": "welfare",
+      "b": "welfare",
+      "kind": "j",
+      "extra": false,
+      "people": "Keeling · Street",
+      "desc": "Keeling and Street coauthored Emerging Questions in AI Welfare. Together they examine how to recognize a possible subject of welfare and how to act while the evidence remains uncertain.",
+      "url": "https://www.cambridge.org/core/elements/emerging-questions-in-ai-welfare/96339C532CF4ED8BDDE3F3CEF4CD29F9",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 182,
+      "a": "mills",
+      "b": "games",
+      "kind": "p",
+      "extra": false,
+      "people": "Mills · Nguyen",
+      "desc": "Nguyen draws a parallel with the account of cultivated ignorance in Mills’s work. He then asks how distrust of outsiders can become entrenched in more everyday settings, even in a group devoted to a commercial product.",
+      "url": "https://objectionable.net/wp-content/uploads/2018/09/nguyen-echo-chambers-and-epistemic-bubbles.pdf#page=16",
+      "url2": "https://doi.org/10.1017/epi.2018.32",
+      "via": [],
+      "detail": true
+    },
+    {
+      "id": 183,
+      "a": "yoga",
+      "b": "ved",
+      "kind": "m",
+      "extra": false,
+      "people": "Patañjali → Vedānta commentary",
+      "desc": "A commentary on the Yoga Sūtras circulated under the name of a prominent Vedānta teacher. The attribution is disputed, so this connection traces the text’s reception without assigning authorship.",
+      "url": "https://iep.utm.edu/yoga/",
+      "url2": "https://plato.stanford.edu/entries/shankara/",
+      "via": [],
+      "detail": true
     }
   ]
 }

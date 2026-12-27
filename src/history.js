@@ -60,7 +60,7 @@ const HistoryView=(()=>{
   const qualifier=text.slice(text.lastIndexOf(last)+last.length).replace(/^, /,'');
   const result=r.voices.map(p=>{
    const name=html(p.name);
-   const map=hasLinks(p.id)?`<a class="hist-map" href="#map/person/${p.id}" aria-label="Explore influences for ${name}" title="Explore influences for ${name}">${icon('map')}</a>`:'';
+   const map=`<a class="hist-map" href="#map/person/${p.id}" aria-label="Explore connections for ${name}" title="Explore connections for ${name}">${icon('map')}</a>`;
    return `<span class="hist-person"><a class="hist-name" data-timeline-id="${p.id}" href="#read/${p.id}" title="Read imagined replies for ${name}">${name}</a>${map}</span>`
   }).join(' ');
   return result+(qualifier?` <span class="hist-qualifier">${html(qualifier)}</span>`:'')

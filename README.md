@@ -10,18 +10,19 @@ Download [public/index.html](public/index.html) for a standalone copy. Everythin
 
 ## A first path through the collection
 
-1. Start with [Socrates](https://philosophy.utopia-ft.com/#read/14a). Choose **Influences** by his name.
+1. Start with [Socrates](https://philosophy.utopia-ft.com/#read/14a). Choose **Connections** by his name.
 2. Choose **Plato** to read his imagined answers. **Compare** beside the Socrates and Plato connection opens both voices side by side.
-3. Open Plato’s **Influences** and choose **View on map** beside the link to Aristotle. The map highlights the connection and shows the historical explanation and source.
+3. Open Plato’s **Connections** and choose **View on map** beside the link to Aristotle. The map highlights the connection and shows the historical explanation and source.
 4. Choose **Timeline** beside Aristotle to find the entry in its period. Select his name to read the reply. **Back to timeline** restores your place.
 
 ## Timeline and map
 
 - [Timeline](https://philosophy.utopia-ft.com/#timeline) presents 125 original entries across 13 periods. The 17 companion readings bring in names from the influence map that lacked a separate timeline entry. The companions appear in reading order without assigning them dates from adjacent entries. Some rows have several names and Kant appears in three historical contexts.
 - Search by name, school or place. Select a question to follow it through time. **Short route** shows 37 turning points. **Compact** collapses the arguments and citations. On a phone, use the list icon for the compact index.
-- [Influence map](https://philosophy.utopia-ft.com/#map) connects 56 schools, texts and thinkers through 97 sourced relationships. Solid lines show influence, dashes show a critique and dotted lines indicate indirect transmission. Select a node for names and sources, or follow a line to explore one connection. Some relationships appear inside a school or after selection.
-- **Trace a path** offers five guided routes. Try [Virtue and AI](https://philosophy.utopia-ft.com/#map/trail/4) to see where three traditions meet in the work of Shannon Vallor.
-- Map search finds all 196 voices. The original map names 117 of them. On other profiles, **Map this era** offers nearby traditions from the same reading period. A shared period or school does not establish a personal influence.
+- [Main branches](https://philosophy.utopia-ft.com/#map) opens with the original 56 nodes. [All 196 voices](https://philosophy.utopia-ft.com/#map/all) expands the map to 114 schools, texts and thinkers with 184 sourced connections. Select a circle to open its readers and the links within its group. Some long paths become prominent only on selection.
+- Solid strands show influence, dashes mark a critique and dots indicate indirect transmission. Thin gray lines without arrows mark debates, joint work or editorial comparisons. The 15 comparisons make no claim of historical influence. A link to a whole school does not establish a personal relationship between every member and the other endpoint.
+- **Trace a path** offers six guided routes. Try [Machine experience](https://philosophy.utopia-ft.com/#map/trail/5) to explore how questions about consciousness enter debates about AI welfare.
+- From any search result, choose the name to read the imagined answers, **Map** to locate the voice, or **Timeline** to find the historical entry. Links to a school outside the overview expand the map automatically.
 - On smaller screens, the menu opens the timeline, map and reading modes. Use the overview strip below the map to move across time. **Full map** closes the detail pane and brings back the zoom controls.
 
 ## Reading
@@ -37,6 +38,10 @@ Download [public/index.html](public/index.html) for a standalone copy. Everythin
 With Node.js 22 or newer, run `node build.cjs` followed by `node verify.cjs`. No package installation is needed. Open `public/index.html` in a browser. Vercel serves the `public` folder.
 
 The three JSON files in `data/` contain the anthology, historical timeline and influence graph. The templates and scripts live in `src/`, with bundled typography in `fonts/` and illustrations and GSAP in `vendor/`.
+
+The expanded map uses targeted OpenAlex searches through Survey MCP to identify scholarship on the additional 79 voices. The searches supplied leads for editorial review. Each connection links to its own evidence, including primary texts, reference works and specialist studies. The map is selective, and some publishers restrict access to the full text.
+
+The empty chair in the masthead has an open book for its back. The build uses `src/mark.svg` to produce the inline mark and the light and dark browser icon.
 
 The name index in `src/links.json` matches alternate names to a single voice. The node lists include related figures. Each edge records named participants at the two ends, plus figures mentioned along the way. Empty endpoints distinguish a school or text from a named individual. The sourced wording of each relationship governs its interpretation.
 

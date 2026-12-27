@@ -20,6 +20,10 @@ __CSS__</style></head>
 <div id="tools" role="group" aria-label="Explore the influence map">
 <button id="searchBtn" aria-label="Find a thinker or school"><svg class="ic"><use href="#glass"/></svg><span>Find a thinker or school</span><kbd>/</kbd></button>
 <p id="hint"></p>
+<div id="scope" role="group" aria-label="Map detail">
+<button id="branches" aria-pressed="true">Main branches</button>
+<button id="everyone" aria-pressed="false">All 196 voices</button>
+</div>
 <button id="guideBtn" aria-label="How to read the map"><svg class="ic"><use href="#info"/></svg><span>Map guide</span></button>
 </div>
 <main id="app" aria-label="Map of philosophical influence">
@@ -48,15 +52,16 @@ __CSS__</style></head>
 <div id="matches"></div></dialog>
 <dialog id="miniNav" aria-labelledby="jumpTitle"><div class="dhead"><h2 id="jumpTitle">Jump to a period</h2><button data-dismiss aria-label="Close overview"><svg class="ic"><use href="#x"/></svg></button></div><div class="exp"><p>Tap a place on the map or choose a period.</p><div class="tiny"></div><div id="eraChoices"></div></div></dialog>
 <dialog id="guide" aria-labelledby="read"><div class="dhead"><h2 id="read">How to read the map</h2><button data-dismiss aria-label="Close map guide"><svg class="ic"><use href="#x"/></svg></button></div>
-<div class="exp"><p>Choose a school or a connection to see who influenced whom. Select a name to read an imagined reply on life with AI. The timeline includes every voice. The map covers a selection of historical connections.</p>
+<div class="exp"><p>Start with the main branches, or choose <strong>All 196 voices</strong> to see more schools, texts and individuals. Search for a name and select <strong>Map</strong> to locate that person. Select the name itself to read an imagined reply on life with AI.</p>
 <p>Read from left to right. The bands group periods of different lengths. Their widths give busy periods more room, so distance does not measure elapsed years.</p>
 <div id="gkey"></div>
 <p>Solid strands show an idea being used or developed. Dashes show a challenge. Dots trace a route through earlier texts, teachers or translations. Where the evidence is uncertain, the connection explains why.</p>
+<p>Thin gray lines have no arrow. They mark a collaboration, a debate or a comparison selected by the editors. A comparison suggests a question to read across two works. It makes no claim of historical influence.</p>
 <p>Follow a color from its starting circle to the next circle. Colors help separate neighboring paths. Lines that cross without a circle have no connection. All strands carry equal weight.</p>
 <p>Open circles mark additional detail. Choose a circle to see names, dates and sources. A meeting of strands can mean that one thinker drew from several traditions. The traditions may have continued independently.</p>
 <h3>What the map includes</h3>
 <p>This is a selection of documented influences. The main view keeps some long connections hidden until you select a school. A line ending here does not mean that a school died out.</p>
-<p>The timeline includes earlier voices, such as Egyptian and Babylonian wisdom authors, whose direct influence on these thinkers is harder to establish. Switch to <button id="readTl">Timeline</button> to explore those entries.</p>
+<p>Several voices can share a circle. Open it to see connections within the group. For dates and a chronological reading order, switch to the <button id="readTl">Timeline</button>.</p>
 <h3>Navigation</h3>
 <p>Drag or scroll to move. Use the zoom controls to enlarge the map or fit the whole view. Press <kbd>/</kbd> to search, <kbd>Tab</kbd> to move between schools, and <kbd>Esc</kbd> to return. External reading links open online.</p>
 <p class="meta">Each connection links to its source. The Stanford Encyclopedia of Philosophy and the Internet Encyclopedia of Philosophy are abbreviated SEP and IEP.</p>

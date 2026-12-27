@@ -1,11 +1,11 @@
-// The original graph describes schools as well as people. Only the 97 sourced
-// records below can be treated as influences. An era is a navigation aid.
+// Keep editorial comparisons and shared work out of the influence lists.
 const chronology=JSON.parse($('#chronology').textContent);
 const graph=JSON.parse($('#graph').textContent);
 const registry=JSON.parse($('#registry').textContent);
 const $mapHost=$('#mapHost');
 let timelineAddress='timeline',mapAddress='map',mapFrame,mapIsReady=false,shownMap='',mapFocus;
-const byVoice=new Map(people.map(p=>[p.id,{schools:[],incoming:[],outgoing:[],mutual:[],mentioned:[],related:[]}]));
+const byVoice=new Map(people.map(p=>[p.id,{schools:[],incoming:[],outgoing:[],mutual:[],p:[],j:[],d:[],mentioned:[],related:[]}]));
+const kinds={m:'Indirect influence',c:'Critique',p:'Comparison',j:'Collaboration',d:'Debate'};
 for(const [key,ids] of Object.entries(registry.nodes)){
  for(const id of ids)byVoice.get(id).schools.push(key)
 }
@@ -15,13 +15,10 @@ for(const e of graph.edges){
  const ids=new Set([...from,...to,...via,...registry.nodes[e.a],...registry.nodes[e.b]]);
  for(const id of ids){
   let group=from.includes(id)?'outgoing':to.includes(id)?'incoming':via.includes(id)?'mentioned':'related';
+  if(['incoming','outgoing'].includes(group)&&['p','j','d'].includes(e.kind))group=e.kind;
   if(group!=='related'&&e.people.includes('↔'))group='mutual';
   byVoice.get(id)[group].push(e);
  }
-}
-function hasLinks(id){
- const record=byVoice.get(id);
- return !!record&&Object.values(record).some(a=>a.length)
 }
 function contextLinks(p){
  const ref=history.state?.reference||'';
@@ -30,20 +27,11 @@ function contextLinks(p){
  return `<div class="crosslinks">
    ${back?`<a class="link" href="#${html(ref)}" data-return>${icon('prev')}${label}</a>`:''}
    ${ref.startsWith('timeline')?'':`<a class="link" href="#timeline/${p.id}" title="Find ${html(p.name)} on the timeline">${icon('timeline')}Timeline</a>`}
-   <button class="link" data-pick="connections" aria-haspopup="dialog">${icon('map')}${hasLinks(p.id)?'Influences':'Map this era'}</button>
+   <button class="link" data-pick="connections" aria-haspopup="dialog">${icon('map')}Connections</button>
   </div>`
 }
 function schoolLink(key){
  return `<a href="#map/node/${key}" class="link action" title="Find this tradition on the map">${icon('map')}${html(graph.nodes[key].label)}</a>`
-}
-function periodGuide(p){
- const group=people.filter(r=>r.section===p.section);
- const keys=new Set(group.flatMap(r=>byVoice.get(r.id).schools));
- return `<div class="period-options">
-   <p class="brief">The map has no entry for ${html(p.name)}. These schools and texts appear in the same reading period. Choose one to explore its connections.</p>
-   <h3>${html(data.sections[p.section])}</h3>
-   ${[...keys].map(k=>`<a class="period-option" href="#map/node/${k}"><div>${html(graph.nodes[k].label)}<small>${html(graph.nodes[k].date)}</small></div>${icon('map')}</a>`).join('')}
-  </div>`
 }
 // Match an entire name, including accented or hyphenated parts, before a
 // shorter alias. School-level and text-level endpoints retain their wording.
@@ -65,19 +53,19 @@ function connectionRow(e,p){
  const missing=other.filter(id=>!seen.has(id));
  const compare=other.length===1&&[...r.from,...r.to,...r.via].includes(p.id);
  return `<article class="influence" data-relation="${e.id}">
-   <h4>${actors}${e.kind==='b'?'':` <small>${e.kind==='c'?'Critique':'Indirect influence'}</small>`}</h4>
+   <h4>${actors}${e.kind==='b'?'':` <small>${kinds[e.kind]}</small>`}</h4>
    <p>${description}</p>
    ${missing.length?`<p class="other-names">${missing.map(id=>`<a href="#read/${id}">${html(named.get(id).name)}</a>`).join(' · ')}</p>`:''}
    <div class="relation-links">
     <a class="link action" href="#map/edge/${e.id}">${icon('map')}View on map</a>
     ${compare?`<a class="link" href="#compare/${p.id}/${other[0]}">${icon('compare')}Compare</a>`:''}
-    <a class="link" href="${html(e.url)}" target="_blank" rel="noopener noreferrer">Source ${icon('external')}</a>
+    ${[e.url,e.url2].filter(Boolean).map((url,i)=>`<a class="link" href="${html(url)}" target="_blank" rel="noopener noreferrer">Source${e.url2?' '+(i+1):''} ${icon('external')}</a>`).join('')}
    </div>
   </article>`
 }
 function connections(p){
  const rec=byVoice.get(p.id);
- const groups=[['Earlier influences','incoming'],['Mutual influence','mutual'],['Later responses','outgoing'],['Also mentioned in','mentioned']];
+ const groups=[['Earlier influences','incoming'],['Mutual influence','mutual'],['Later responses','outgoing'],['Collaborations','j'],['Debates','d'],['Shared questions','p'],['Also mentioned in','mentioned']];
  const personal=groups.some(([,key])=>rec[key].length);
  const overview=`<div class="connection-subject">${mini(p)}<div><h3>${html(p.name)}</h3>
    <div>${rec.schools.map(schoolLink).join('')||`<a href="#timeline/${p.id}" class="link">${icon('timeline')}View on timeline</a>`}</div>
@@ -87,8 +75,8 @@ function connections(p){
   <p class="brief">These links concern a wider tradition. They don’t establish a personal influence on or by ${html(p.name)}.</p>
   ${rows(rec.related)}</section>`:'';
  const content=groups.filter(([,key])=>rec[key].length)
-  .map(([title,key])=>`<section class="relation-group"><h3>${title}</h3>${rows(rec[key])}</section>`).join('');
- return overview+(hasLinks(p.id)?content+(personal&&extra?`<details class="wider"><summary>More from these schools (${rec.related.length})</summary>${extra}</details>`:extra):periodGuide(p))
+  .map(([title,key])=>`<section class="relation-group"><h3>${title}</h3>${key==='p'?'<p class="brief">These readings invite comparison. They make no claim of historical influence.</p>':''}${rows(rec[key])}</section>`).join('');
+ return overview+content+(personal&&extra?`<details class="wider"><summary>More from these schools (${rec.related.length})</summary>${extra}</details>`:extra)
  +`<div class="connection-foot"><a class="link action" href="#timeline/${p.id}">${icon('timeline')}Timeline</a>
  <button class="link" data-mode="map">Influence map ${icon('next')}</button></div>`
 }
@@ -119,8 +107,8 @@ window.mapReady=()=>{
 window.mapSelected=(kind,value)=>{
  if(mode!=='map'||!mapIsReady)return;
  const key=String(value);
- if(kind&&(!['node','edge','trail'].includes(kind)||!/^[a-z0-9_-]+$/i.test(key)))return;
- route=mapAddress=shownMap=kind?'map/'+kind+'/'+key:'map';
+ if(kind&&kind!=='all'&&(!['node','edge','trail'].includes(kind)||!/^[a-z0-9_-]+$/i.test(key)))return;
+ route=mapAddress=shownMap=kind==='all'?'map/all':kind?'map/'+kind+'/'+key:'map';
  if(location.hash!=='#'+route)history.replaceState(null,'','#'+route);
 };
 window.openFromMap=address=>{
