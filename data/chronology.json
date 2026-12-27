@@ -1,0 +1,2134 @@
+{
+  "title": "A history of world philosophy",
+  "intro": "What makes a life go well? Can we trust our senses? Who has the right to rule? Follow the people who gave these questions their most influential answers.",
+  "note": "Dates locate a text, a debate or a period of activity. They can overlap, and many traditions continue today. Dates before the Common Era are marked BCE. The short route highlights influential turning points across traditions.",
+  "method": "This selection favors thinkers who founded a school, changed a debate or inspired lasting disagreement. Early texts sometimes preserve several voices. Recent names illustrate open questions. Survey MCP found 71 distinct OpenAlex records across nine searches. Semantic Scholar rate-limited the search. These were leads for a selective guide. The linked references support individual entries.",
+  "chapters": [
+    {
+      "title": "Wisdom, nature and the self",
+      "dates": "c. 2000–400 BCE",
+      "lead": "An Egyptian official teaches the art of listening. A Babylonian sufferer challenges a friend. In South Asia, Greece and China, teachers ask what the world is made of and how we should live in it.",
+      "rows": [
+        {
+          "key": true,
+          "themes": "EK",
+          "date": "c. 2000–1800 BCE",
+          "place": "Egypt",
+          "people": "Ptahhotep, literary speaker",
+          "school": "Egyptian wisdom literature",
+          "idea": "Even an expert can learn from a worker grinding grain. The Teaching of Ptahhotep urges officials to listen across ranks. Its author is unknown.",
+          "links": [
+            {
+              "title": "UCL · Ptahhotep",
+              "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/ptahhotep.html"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "EG",
+          "date": "c. 1100–1000 BCE",
+          "place": "Babylonia",
+          "people": "Saggil-kīn-ubbib",
+          "school": "Babylonian wisdom literature",
+          "idea": "Why do good people suffer while wrongdoers prosper? A sufferer debates a friend in the Babylonian Theodicy. An acrostic reveals the name Saggil-kīn-ubbib. The dating is traditional.",
+          "links": [
+            {
+              "title": "eBL · Theodicy",
+              "url": "https://www.ebl.lmu.de/corpus/L/2/1"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "EG",
+          "date": "c. 1300–600 BCE",
+          "place": "Iranian world",
+          "people": "Zarathustra (Zoroaster)",
+          "school": "Zoroastrian thought",
+          "idea": "The opposed choices of two spirits in the Gāthās offer a model for human responsibility. Which path will we choose, truth or falsehood? Scholars disagree widely on his dates.",
+          "links": [
+            {
+              "title": "Iranica · Dating",
+              "url": "https://www.iranicaonline.org/articles/zoroastrianism-i-historical-review/"
+            },
+            {
+              "title": "Iranica · Dualism",
+              "url": "https://www.iranicaonline.org/articles/dualism/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "SRG",
+          "date": "c. 700–300 BCE",
+          "place": "South Asia",
+          "people": "Yājñavalkya, Gārgī and Maitreyī",
+          "school": "Early Upaniṣads",
+          "idea": "Can wealth make us immortal? The dialogues explore what the self is and how it relates to ultimate reality, or brahman. The speakers appear in texts by multiple authors.",
+          "links": [
+            {
+              "title": "IEP · Upaniṣads",
+              "url": "https://iep.utm.edu/upanisad/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "RK",
+          "date": "6th century BCE",
+          "place": "Ionia",
+          "people": "Thales and Anaximander",
+          "school": "Milesian natural philosophy",
+          "idea": "What explains the variety of things around us? Thales proposed water as the underlying principle. Anaximander proposed something boundless from which opposites emerge.",
+          "links": [
+            {
+              "title": "SEP · Presocratics",
+              "url": "https://plato.stanford.edu/entries/presocratics/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "ESG",
+          "date": "6th–5th c. BCE",
+          "place": "South Asia",
+          "people": "Mahāvīra",
+          "school": "Jain philosophy",
+          "idea": "If even a tiny creature has a soul, how carefully should one walk, eat or work? Nonviolence and self-restraint help free the soul from karma. His dates are debated.",
+          "links": [
+            {
+              "title": "IEP · Jainism",
+              "url": "https://iep.utm.edu/jain/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "EJ",
+          "date": "c. 500 BCE",
+          "place": "China",
+          "people": "Confucius (Kongzi)",
+          "school": "Confucianism",
+          "idea": "How could a ruler make people more humane? Start by setting an example. Learning, ritual and care in everyday relationships cultivate the virtue of humanity, or ren.",
+          "links": [
+            {
+              "title": "SEP · Confucius",
+              "url": "https://plato.stanford.edu/entries/confucius/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "RK",
+          "date": "c. 500–450 BCE",
+          "place": "Greek world",
+          "people": "Heraclitus and Parmenides",
+          "school": "Change and being",
+          "idea": "Heraclitus found order in change, like a river fed by ever different waters. Parmenides argued that what truly is cannot come into being or pass away.",
+          "links": [
+            {
+              "title": "SEP · Presocratics",
+              "url": "https://plato.stanford.edu/entries/presocratics/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "SE",
+          "date": "5th century BCE",
+          "place": "South Asia",
+          "people": "Siddhartha Gautama, the Buddha",
+          "school": "Early Buddhism",
+          "idea": "We cling to changing experiences as if they could secure a lasting self. The Buddha linked this clinging to suffering and taught a path of ethical conduct, meditation and insight.",
+          "links": [
+            {
+              "title": "SEP · Buddha",
+              "url": "https://plato.stanford.edu/entries/buddha/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "EJ",
+          "date": "c. 430 BCE",
+          "place": "China",
+          "people": "Mozi",
+          "school": "Mohism",
+          "idea": "Why condemn theft by one person while praising a state that seizes a neighbor’s land? Mozi challenged partiality and judged practices by how they benefit everyone.",
+          "links": [
+            {
+              "title": "SEP · Mohism",
+              "url": "https://plato.stanford.edu/entries/mohism/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What makes a good person?",
+      "dates": "c. 550–220 BCE",
+      "lead": "Socrates put confident answers to the test in Athens. In China, arguments about human nature led thinkers to very different conclusions about education, custom and law.",
+      "rows": [
+        {
+          "key": false,
+          "themes": "RK",
+          "date": "6th–5th c. BCE",
+          "place": "Southern Italy",
+          "people": "Pythagoras and the Pythagoreans",
+          "school": "Pythagoreanism",
+          "idea": "Later Pythagoreans took the numerical ratios of musical intervals as clues to the order of the cosmos. The founder’s own teachings are difficult to separate from later discoveries.",
+          "links": [
+            {
+              "title": "SEP · Pythagoras",
+              "url": "https://plato.stanford.edu/entries/pythagoras/"
+            },
+            {
+              "title": "IEP · Greek thought",
+              "url": "https://iep.utm.edu/ancient-greek-philosophy/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "R",
+          "date": "5th century BCE",
+          "place": "Greek world",
+          "people": "Leucippus and Democritus",
+          "school": "Ancient atomism",
+          "idea": "If nothing comes from nothing, how can things change? Tiny indivisible bodies move through empty space. New arrangements of enduring parts produce the changes we see.",
+          "links": [
+            {
+              "title": "SEP · Atomism",
+              "url": "https://plato.stanford.edu/entries/atomism-ancient/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "KJ",
+          "date": "5th century BCE",
+          "place": "Greek cities",
+          "people": "Protagoras and Gorgias",
+          "school": "The Sophists",
+          "idea": "Itinerant teachers trained speakers to argue rival cases. Their work raised questions about the power of persuasion and whether laws rest on nature or human agreement.",
+          "links": [
+            {
+              "title": "IEP · Sophists",
+              "url": "https://iep.utm.edu/sophists/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "EK",
+          "date": "c. 430–399 BCE",
+          "place": "Athens",
+          "people": "Socrates",
+          "school": "Socratic inquiry",
+          "idea": "Ask someone to define courage. Can the definition survive a counterexample? Socrates used questions to expose contradictions. He wrote nothing, so we know him through other authors.",
+          "links": [
+            {
+              "title": "SEP · Socrates",
+              "url": "https://plato.stanford.edu/entries/socrates/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "RKJ",
+          "date": "4th century BCE",
+          "place": "Athens",
+          "people": "Plato",
+          "school": "Platonism",
+          "idea": "What do all just acts have in common? In the Republic, Plato connects knowledge of enduring Forms to the question of who should govern a city.",
+          "links": [
+            {
+              "title": "SEP · Plato",
+              "url": "https://plato.stanford.edu/entries/plato-ethics/"
+            },
+            {
+              "title": "IEP · Greek thought",
+              "url": "https://iep.utm.edu/ancient-greek-philosophy/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "ERK",
+          "date": "4th century BCE",
+          "place": "Athens",
+          "people": "Aristotle",
+          "school": "Aristotelianism and virtue ethics",
+          "idea": "Aristotle classified valid arguments and investigated causes throughout nature. In ethics, he argued that repeated choices form character. Practical wisdom helps us judge what courage requires here and now.",
+          "links": [
+            {
+              "title": "SEP · Aristotle",
+              "url": "https://plato.stanford.edu/entries/aristotle/"
+            },
+            {
+              "title": "SEP · Ethics",
+              "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "EJ",
+          "date": "4th–3rd c. BCE",
+          "place": "Greek world",
+          "people": "Diogenes of Sinope and Hipparchia",
+          "school": "Cynicism",
+          "idea": "By publicly ignoring conventions of wealth, status and propriety, the Cynics asked how many of our supposed needs a free person could simply give up.",
+          "links": [
+            {
+              "title": "IEP · Cynics",
+              "url": "https://iep.utm.edu/cynics/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "ESK",
+          "date": "4th–3rd c. BCE",
+          "place": "China",
+          "people": "Laozi and Zhuangzi",
+          "school": "Classical Daoism",
+          "idea": "The Daodejing explores effective action without forcing events. Zhuangzi’s stories unsettle our confidence in a single perspective. The dates refer to texts. Laozi’s identity remains uncertain.",
+          "links": [
+            {
+              "title": "SEP · Laozi",
+              "url": "https://plato.stanford.edu/entries/laozi/"
+            },
+            {
+              "title": "SEP · Zhuangzi",
+              "url": "https://plato.stanford.edu/entries/zhuangzi/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "EJ",
+          "date": "4th–3rd c. BCE",
+          "place": "China",
+          "people": "Mencius (Mengzi) and Xunzi",
+          "school": "Confucian debates",
+          "idea": "Mencius sees a beginning of goodness in the impulse to save a child near a well. Xunzi stresses how ritual and education transform desires that could lead to conflict.",
+          "links": [
+            {
+              "title": "SEP · Chinese ethics",
+              "url": "https://plato.stanford.edu/entries/ethics-chinese/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "J",
+          "date": "4th–3rd c. BCE",
+          "place": "China",
+          "people": "Shang Yang and Han Fei",
+          "school": "Legalism (the Fa tradition)",
+          "idea": "How can a ruler govern when officials pursue private interests? Public standards, rewards and punishments can make behavior predictable even when virtue is scarce.",
+          "links": [
+            {
+              "title": "SEP · Legalism",
+              "url": "https://plato.stanford.edu/entries/chinese-legalism/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Freedom, pleasure and doubt",
+      "dates": "c. 300 BCE–300 CE",
+      "lead": "Imagine losing a fortune. An Epicurean might ask how much you really need. A Stoic would ask whether losing money could make you a worse person.",
+      "rows": [
+        {
+          "key": false,
+          "themes": "KE",
+          "date": "c. 300 BCE–200 CE",
+          "place": "Greek and Roman worlds",
+          "people": "Pyrrho and Sextus Empiricus",
+          "school": "Pyrrhonian skepticism",
+          "idea": "When equally persuasive arguments pull in opposite directions, suspend judgment. Later skeptics describe the surprising tranquility that can follow when we stop forcing a verdict.",
+          "links": [
+            {
+              "title": "SEP · Skepticism",
+              "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "ES",
+          "date": "c. 300 BCE–50 BCE",
+          "place": "Athens and Rome",
+          "people": "Epicurus and Lucretius",
+          "school": "Epicureanism",
+          "idea": "Pleasure is the goal. Simple food and trustworthy friends can deliver it. Understanding nature helps remove the fear of death that makes people seek endless security.",
+          "links": [
+            {
+              "title": "SEP · Epicurus",
+              "url": "https://plato.stanford.edu/entries/epicurus/"
+            },
+            {
+              "title": "IEP · Epicurus",
+              "url": "https://iep.utm.edu/epicur/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "EJ",
+          "date": "c. 300 BCE–180 CE",
+          "place": "Athens and Rome",
+          "people": "Zeno of Citium, Seneca, Epictetus and Marcus Aurelius",
+          "school": "Stoicism",
+          "idea": "Virtue makes a life good. Epictetus distinguishes our judgments and choices from outcomes beyond our control. A person can act justly even when the attempt fails.",
+          "links": [
+            {
+              "title": "SEP · Stoicism",
+              "url": "https://plato.stanford.edu/entries/stoicism/"
+            },
+            {
+              "title": "SEP · Epictetus",
+              "url": "https://plato.stanford.edu/entries/epictetus/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "EG",
+          "date": "c. 200 BCE–200 CE",
+          "place": "South Asia",
+          "people": "Krishna and Arjuna, dialogue figures",
+          "school": "The Bhagavad Gītā",
+          "idea": "Arjuna must fight people he loves. Krishna urges him to do his duty without clinging to the rewards of action. The poem connects action, knowledge and devotion.",
+          "links": [
+            {
+              "title": "IEP · Bhagavad Gītā",
+              "url": "https://iep.utm.edu/bhagavad-gita/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "JE",
+          "date": "1st century BCE",
+          "place": "Rome",
+          "people": "Cicero",
+          "school": "Roman republicanism and natural law",
+          "idea": "Could a law be unjust even if the people voted for it? Cicero appeals to a standard of right reason shared by human beings, above local enactments.",
+          "links": [
+            {
+              "title": "SEP · Cicero",
+              "url": "https://plato.stanford.edu/entries/cicero/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "RK",
+          "date": "c. 150–250 CE",
+          "place": "South Asia",
+          "people": "Nāgārjuna",
+          "school": "Madhyamaka Buddhism",
+          "idea": "A cart depends on parts, assembly and use. No independent essence makes it a cart. Nāgārjuna calls this absence of an independent essence emptiness.",
+          "links": [
+            {
+              "title": "SEP · Nāgārjuna",
+              "url": "https://plato.stanford.edu/entries/nagarjuna/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "K",
+          "date": "c. 200 CE",
+          "place": "South Asia",
+          "people": "Akṣapāda Gautama, attributed author",
+          "school": "Nyāya logic and knowledge",
+          "idea": "We can learn by seeing, inferring, comparing and hearing reliable testimony. Nyāya asks when each route warrants belief. This Gautama is distinct from the Buddha.",
+          "links": [
+            {
+              "title": "IEP · Nyāya",
+              "url": "https://iep.utm.edu/nyaya/"
+            },
+            {
+              "title": "SEP · Knowledge",
+              "url": "https://plato.stanford.edu/entries/epistemology-india/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "SR",
+          "date": "Early centuries CE",
+          "place": "South Asia",
+          "people": "Patañjali, traditional attribution",
+          "school": "Classical Yoga and Sāṃkhya",
+          "idea": "A thought comes and goes. Is awareness itself another passing thought? Classical Yoga draws on Sāṃkhya to distinguish the observer from mental activity through disciplined practice.",
+          "links": [
+            {
+              "title": "IEP · Yoga",
+              "url": "https://iep.utm.edu/yoga/"
+            },
+            {
+              "title": "IEP · Sāṃkhya",
+              "url": "https://iep.utm.edu/sankhya/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "RG",
+          "date": "3rd century CE",
+          "place": "Rome",
+          "people": "Plotinus",
+          "school": "Neoplatonism",
+          "idea": "How can a world of many things have a single source? Plotinus traces soul and intellect back to the One, a unity beyond anything our concepts can capture.",
+          "links": [
+            {
+              "title": "SEP · Plotinus",
+              "url": "https://plato.stanford.edu/entries/plotinus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Minds, texts and translations",
+      "dates": "c. 350–1000",
+      "lead": "As Buddhism spread across Asia and Greek works circulated in new languages, readers turned inherited arguments into their own questions. Can experience tell us what exists outside the mind?",
+      "rows": [
+        {
+          "key": false,
+          "themes": "SK",
+          "date": "4th–5th c.",
+          "place": "South Asia",
+          "people": "Vasubandhu",
+          "school": "Yogācāra Buddhism",
+          "idea": "A dream can feel real and follow an orderly sequence. Vasubandhu asks what gives us confidence that ordinary perceptions must come from objects outside awareness.",
+          "links": [
+            {
+              "title": "IEP · Vasubandhu",
+              "url": "https://iep.utm.edu/vasubandhu/"
+            },
+            {
+              "title": "SEP · Buddhist mind",
+              "url": "https://plato.stanford.edu/entries/mind-indian-buddhism/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "GSE",
+          "date": "c. 380–430",
+          "place": "Roman North Africa",
+          "people": "Augustine of Hippo",
+          "school": "Christian Platonism",
+          "idea": "Why do we do what we know we will regret? The Confessions explores a divided will. Augustine traces moral failure to disordered love and asks how grace can heal it.",
+          "links": [
+            {
+              "title": "SEP · Augustine",
+              "url": "https://plato.stanford.edu/entries/augustine/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "KG",
+          "date": "c. 500–525",
+          "place": "Italy",
+          "people": "Boethius",
+          "school": "Late antique logic and providence",
+          "idea": "If God already knows what I will do, am I free? Boethius distinguishes knowing an action from causing it and asks what a timeless observer would see.",
+          "links": [
+            {
+              "title": "SEP · Boethius",
+              "url": "https://plato.stanford.edu/entries/boethius/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "K",
+          "date": "5th–7th c.",
+          "place": "South Asia",
+          "people": "Dignāga and Dharmakīrti",
+          "school": "Buddhist logic",
+          "idea": "Is seeing a particular patch of color the same as recognizing it as blue? These thinkers separated direct perception from the concepts and inferences we use to classify things.",
+          "links": [
+            {
+              "title": "SEP · Indian logic",
+              "url": "https://plato.stanford.edu/entries/logic-india/"
+            },
+            {
+              "title": "SEP · Knowledge",
+              "url": "https://plato.stanford.edu/entries/epistemology-india/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "SR",
+          "date": "7th century",
+          "place": "Korea",
+          "people": "Wŏnhyo",
+          "school": "Korean Buddhism",
+          "idea": "When two Buddhist schools disagree, could each be describing a different aspect of mind? Wŏnhyo sought to reconcile accounts of emptiness and consciousness without erasing their differences.",
+          "links": [
+            {
+              "title": "SEP · Korean Buddhism",
+              "url": "https://plato.stanford.edu/entries/korean-buddhism/"
+            },
+            {
+              "title": "Routledge · Cho",
+              "url": "https://www.rep.routledge.com/articles/overview/buddhist-philosophy-korean/v-1/sections/unified-silla-period-reconciliation-of-doctrinal-disputes"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "R",
+          "date": "7th–8th c.",
+          "place": "China",
+          "people": "Fazang",
+          "school": "Huayan Buddhism",
+          "idea": "A rafter helps make a hall, yet a piece of wood counts as a rafter only because it belongs to a hall. Parts and wholes give each other their identities.",
+          "links": [
+            {
+              "title": "SEP · Huayan",
+              "url": "https://plato.stanford.edu/entries/buddhism-huayan/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "RSG",
+          "date": "8th century",
+          "place": "South Asia",
+          "people": "Śaṅkara",
+          "school": "Advaita Vedānta",
+          "idea": "Reading the Upaniṣads, Śaṅkara argued that the deepest self and ultimate reality are one. Liberation comes through recognizing an identity that ignorance has hidden.",
+          "links": [
+            {
+              "title": "SEP · Śaṅkara",
+              "url": "https://plato.stanford.edu/entries/shankara/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "RJG",
+          "date": "9th–10th c.",
+          "place": "Baghdad and beyond",
+          "people": "Al-Kindī and al-Fārābī",
+          "school": "Falsafa in Arabic",
+          "idea": "Al-Kindī’s circle translated and reworked Greek philosophy. Al-Fārābī turned a Platonic question toward his own society. How can a city help its people achieve happiness together?",
+          "links": [
+            {
+              "title": "SEP · Al-Kindī",
+              "url": "https://plato.stanford.edu/entries/al-kindi/"
+            },
+            {
+              "title": "SEP · Al-Fārābī",
+              "url": "https://plato.stanford.edu/entries/al-farabi-soc-rel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reason, faith and explanation",
+      "dates": "c. 1000–1400",
+      "lead": "Does fire have to burn cotton? Can the meaning of a word prove something exists? Philosophers debate how far reasoning alone can take us.",
+      "rows": [
+        {
+          "key": true,
+          "themes": "RG",
+          "date": "c. 1000–1037",
+          "place": "Central Asia and Iran",
+          "people": "Ibn Sīnā (Avicenna)",
+          "school": "Essence and existence",
+          "idea": "I can understand what a horse is without knowing whether any horses exist. Avicenna asks what explains the existence of things that could have failed to exist.",
+          "links": [
+            {
+              "title": "SEP · Avicenna",
+              "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "KG",
+          "date": "c. 1077–1078",
+          "place": "Normandy",
+          "people": "Anselm of Canterbury",
+          "school": "The ontological argument",
+          "idea": "Can the very concept of the greatest conceivable being establish that God exists? The argument in the Proslogion provoked objections almost as soon as Anselm proposed it.",
+          "links": [
+            {
+              "title": "SEP · Anselm",
+              "url": "https://plato.stanford.edu/entries/anselm/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "RG",
+          "date": "11th–12th c.",
+          "place": "South Asia",
+          "people": "Rāmānuja",
+          "school": "Qualified nondualism",
+          "idea": "If reality is one, are individual souls still real? Rāmānuja argued that souls and the world belong to a divine unity while retaining genuine differences.",
+          "links": [
+            {
+              "title": "IEP · Rāmānuja",
+              "url": "https://iep.utm.edu/ramanuja/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "RKG",
+          "date": "c. 1095–1180",
+          "place": "Iran and al-Andalus",
+          "people": "Al-Ghazālī and Ibn Rushd (Averroes)",
+          "school": "Islamic theology and Aristotelianism",
+          "idea": "Put a flame against dry cotton. Al-Ghazālī denied that fire by itself must make the cotton burn. Ibn Rushd defended the natural powers that let us explain events.",
+          "links": [
+            {
+              "title": "SEP · Causation",
+              "url": "https://plato.stanford.edu/entries/arabic-islamic-causation/"
+            },
+            {
+              "title": "SEP · Latin reception",
+              "url": "https://plato.stanford.edu/entries/arabic-islamic-influence/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "EK",
+          "date": "12th century",
+          "place": "China",
+          "people": "Zhu Xi",
+          "school": "Neo-Confucianism",
+          "idea": "Careful reading and investigation can reveal the patterns that organize things and relationships. For Zhu Xi, this work trains us to judge how to act.",
+          "links": [
+            {
+              "title": "SEP · Zhu Xi",
+              "url": "https://plato.stanford.edu/entries/zhu-xi/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "KG",
+          "date": "Late 12th c.",
+          "place": "Egypt",
+          "people": "Moses Maimonides",
+          "school": "Jewish philosophy and negative theology",
+          "idea": "How can human language describe God without making God human? In the Guide of the Perplexed, Maimonides argues that we can more safely rule out limitations.",
+          "links": [
+            {
+              "title": "SEP · Maimonides",
+              "url": "https://plato.stanford.edu/entries/maimonides/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "SE",
+          "date": "13th century",
+          "place": "Japan",
+          "people": "Dōgen",
+          "school": "Sōtō Zen",
+          "idea": "If you meditate to become enlightened, you might imagine awakening as a prize in the future. Dōgen presents the practice of sitting itself as an expression of awakening.",
+          "links": [
+            {
+              "title": "SEP · Zen",
+              "url": "https://plato.stanford.edu/entries/japanese-zen/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "GER",
+          "date": "c. 1250–1274",
+          "place": "Western Europe",
+          "people": "Thomas Aquinas",
+          "school": "Scholasticism and natural law",
+          "idea": "Drawing on Aristotle and engaging with Avicenna and Averroes, Aquinas distinguished truths accessible to reason from those requiring revelation. He grounded natural law in practical reasoning about human goods.",
+          "links": [
+            {
+              "title": "SEP · Aquinas",
+              "url": "https://plato.stanford.edu/entries/aquinas/"
+            },
+            {
+              "title": "SEP · Latin reception",
+              "url": "https://plato.stanford.edu/entries/arabic-islamic-influence/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "RK",
+          "date": "Early 14th c.",
+          "place": "Western Europe",
+          "people": "William of Ockham",
+          "school": "Nominalism",
+          "idea": "Many people are human. Must an extra thing called humanity exist in all of them? Ockham explains general thought with concepts and signs that stand for individual things.",
+          "links": [
+            {
+              "title": "SEP · Ockham",
+              "url": "https://plato.stanford.edu/entries/ockham/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "J",
+          "date": "1377",
+          "place": "North Africa",
+          "people": "Ibn Khaldūn",
+          "school": "Philosophy of history",
+          "idea": "Why do dynasties rise and fall? In the Muqaddimah, group solidarity helps people win power. The comforts of governing can weaken the bonds that made victory possible.",
+          "links": [
+            {
+              "title": "Oxford · Ibn Khaldūn",
+              "url": "https://academic.oup.com/reference/62361/reference-article-abstract/554572639"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reading old texts in new ways",
+      "dates": "c. 1400–1650",
+      "lead": "Humanists returned to Greek and Roman texts. In Mexico, China and Korea, poets and scholars asked how fragile lives, knowledge and emotions can be put to good use.",
+      "rows": [
+        {
+          "key": false,
+          "themes": "ES",
+          "date": "15th century",
+          "place": "Central Mexico",
+          "people": "Nezahualcóyotl and Nahua sages",
+          "school": "Nahua philosophy",
+          "idea": "If even precious jade breaks, what can endure in a human life? Songs associated with the ruler of Texcoco explore how poetry can give life meaning. Later sources preserve the verses.",
+          "links": [
+            {
+              "title": "SEP · Mexico",
+              "url": "https://plato.stanford.edu/entries/philosophy-mexico/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "KG",
+          "date": "15th–16th c.",
+          "place": "Europe",
+          "people": "Marsilio Ficino and Erasmus",
+          "school": "Renaissance Platonism and humanism",
+          "idea": "Ficino’s Latin translations opened up Plato to new readers. Humanists such as Erasmus treated the careful study of languages and ancient texts as a way to reform education and conduct.",
+          "links": [
+            {
+              "title": "IEP · Ficino",
+              "url": "https://iep.utm.edu/ficino/"
+            },
+            {
+              "title": "IEP · Renaissance",
+              "url": "https://iep.utm.edu/renaissa/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "J",
+          "date": "c. 1513–1520",
+          "place": "Florence",
+          "people": "Niccolò Machiavelli",
+          "school": "Political realism and republicanism",
+          "idea": "In The Prince, Machiavelli asks when a ruler can afford to keep a promise. In the Discourses, he asks how conflict among citizens might help protect a republic’s freedom.",
+          "links": [
+            {
+              "title": "SEP · Machiavelli",
+              "url": "https://plato.stanford.edu/entries/machiavelli/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "EK",
+          "date": "Early 16th c.",
+          "place": "China",
+          "people": "Wang Yangming",
+          "school": "Neo-Confucianism, School of Mind",
+          "idea": "If I say I know how to treat a parent well yet never do so, what do I really know? Wang argues that genuine moral knowledge already involves action.",
+          "links": [
+            {
+              "title": "SEP · Wang",
+              "url": "https://plato.stanford.edu/entries/wang-yangming/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "ES",
+          "date": "16th century",
+          "place": "Korea",
+          "people": "Yi Hwang and Yi I",
+          "school": "Korean Neo-Confucianism",
+          "idea": "Is compassion a different kind of feeling from anger or delight? The Four–Seven debate asked how our everyday emotions can express moral principles.",
+          "links": [
+            {
+              "title": "SEP · Korea",
+              "url": "https://plato.stanford.edu/entries/korean-confucianism/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "KS",
+          "date": "1580–1592",
+          "place": "France",
+          "people": "Michel de Montaigne",
+          "school": "Renaissance skepticism",
+          "idea": "When our customs look as strange to others as theirs look to us, whose judgment should prevail? Montaigne made his own changing opinions the subject of his Essays.",
+          "links": [
+            {
+              "title": "SEP · Montaigne",
+              "url": "https://plato.stanford.edu/entries/montaigne/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "K",
+          "date": "1620",
+          "place": "England",
+          "people": "Francis Bacon",
+          "school": "Experimental natural philosophy",
+          "idea": "The mind readily picks evidence that confirms its expectations. Bacon proposed organized experiments and comparisons, including cases where an expected effect is absent, to discipline inquiry.",
+          "links": [
+            {
+              "title": "SEP · Bacon",
+              "url": "https://plato.stanford.edu/entries/francis-bacon/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "RG",
+          "date": "Early 17th c.",
+          "place": "Iran",
+          "people": "Mullā Ṣadrā",
+          "school": "Persian Islamic metaphysics",
+          "idea": "A fruit ripens, changing color and sweetness. For Ṣadrā, change goes deeper than these visible properties. The very being of material things is in motion.",
+          "links": [
+            {
+              "title": "SEP · Ṣadrā",
+              "url": "https://plato.stanford.edu/entries/mulla-sadra/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "KSR",
+          "date": "1637–1640s",
+          "place": "Western Europe",
+          "people": "René Descartes and Elisabeth of Bohemia",
+          "school": "Rationalism and mind–body dualism",
+          "idea": "Descartes found a certainty in the very act of doubting. He distinguished thinking mind from extended body. Elisabeth asked how an immaterial mind could move a physical arm.",
+          "links": [
+            {
+              "title": "SEP · Descartes",
+              "url": "https://plato.stanford.edu/entries/descartes/"
+            },
+            {
+              "title": "SEP · Elisabeth",
+              "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What can reason establish?",
+      "dates": "1650–1750",
+      "lead": "Rationalists and empiricists disagree about how far knowledge can go beyond experience. The familiar labels overlap. Political thinkers also ask what could justify one person’s authority over another.",
+      "rows": [
+        {
+          "key": false,
+          "themes": "J",
+          "date": "1651",
+          "place": "England",
+          "people": "Thomas Hobbes",
+          "school": "Social contract theory",
+          "idea": "If everyone can decide privately when to use force, even cautious people have reasons to strike first. In Leviathan, Hobbes argues for a powerful common authority to secure peace.",
+          "links": [
+            {
+              "title": "SEP · Hobbes",
+              "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "SR",
+          "date": "1650s–1660s",
+          "place": "England",
+          "people": "Margaret Cavendish",
+          "school": "Materialism",
+          "idea": "How could passive matter ever give rise to thought? Cavendish argued that matter can move itself and that nature includes forms of perception and reason throughout its parts.",
+          "links": [
+            {
+              "title": "SEP · Cavendish",
+              "url": "https://plato.stanford.edu/entries/margaret-cavendish/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "KG",
+          "date": "17th c., disputed",
+          "place": "Ethiopia",
+          "people": "Zera Yacob and Walda Heywat, attributed",
+          "school": "The Ḥatäta inquiries",
+          "idea": "Faced with rival religions, what can an individual test through reason? The inquiries examine inherited claims about belief and conduct. Their authorship and dating remain disputed.",
+          "links": [
+            {
+              "title": "AGPh · Reason",
+              "url": "https://doi.org/10.1515/agph-2026-0015"
+            },
+            {
+              "title": "De Gruyter · Dating",
+              "url": "https://doi.org/10.1515/9783110725810-002"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "RGE",
+          "date": "1677",
+          "place": "Dutch Republic",
+          "people": "Baruch Spinoza",
+          "school": "Rationalism and monism",
+          "idea": "Mind and body are aspects of one reality, which Spinoza calls God or Nature. Understanding the causes of an emotion can give us greater freedom in responding to it.",
+          "links": [
+            {
+              "title": "SEP · Spinoza",
+              "url": "https://plato.stanford.edu/entries/spinoza/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "RK",
+          "date": "1686–1714",
+          "place": "German lands",
+          "people": "Gottfried Wilhelm Leibniz",
+          "school": "Rationalism and pluralism",
+          "idea": "Where Spinoza found one substance, Leibniz posited many simple ones, called monads. His principle of sufficient reason asks why each fact holds rather than some alternative.",
+          "links": [
+            {
+              "title": "SEP · Leibniz",
+              "url": "https://plato.stanford.edu/entries/leibniz/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "KJ",
+          "date": "1689–1690",
+          "place": "England",
+          "people": "John Locke",
+          "school": "Empiricism and political liberalism",
+          "idea": "Locke traced ideas to sensation and reflection. In politics he argued that government depends on consent and can lose its authority by violating the rights it exists to protect.",
+          "links": [
+            {
+              "title": "SEP · Locke",
+              "url": "https://plato.stanford.edu/entries/locke/"
+            },
+            {
+              "title": "SEP · Rights",
+              "url": "https://plato.stanford.edu/entries/locke-political/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "EJK",
+          "date": "1691–1697",
+          "place": "New Spain and England",
+          "people": "Sor Juana Inés de la Cruz and Mary Astell",
+          "school": "Women’s intellectual freedom",
+          "idea": "Sor Juana defended her right to study. Astell proposed an institution for women’s education. Both challenged a social order that treated intellectual life as a male privilege.",
+          "links": [
+            {
+              "title": "SEP · Rationalism",
+              "url": "https://plato.stanford.edu/entries/rationalism-early-modern/"
+            },
+            {
+              "title": "SEP · Astell",
+              "url": "https://plato.stanford.edu/entries/astell/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "RK",
+          "date": "1710–1713",
+          "place": "Ireland",
+          "people": "George Berkeley",
+          "school": "Empiricism and idealism",
+          "idea": "For Berkeley, the color, shape and texture of an apple are perceived ideas. What explanatory work would an invisible material substance behind those ideas actually do?",
+          "links": [
+            {
+              "title": "SEP · Berkeley",
+              "url": "https://plato.stanford.edu/entries/berkeley/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "KS",
+          "date": "1739–1748",
+          "place": "Scotland",
+          "people": "David Hume",
+          "school": "Empiricism and skepticism",
+          "idea": "One billiard ball strikes another. We see one event follow the other. Hume asks where our sense that the second must follow comes from. His answer turns on habit.",
+          "links": [
+            {
+              "title": "SEP · Hume",
+              "url": "https://plato.stanford.edu/entries/hume/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "KR",
+          "date": "1740s",
+          "place": "France",
+          "people": "Émilie du Châtelet",
+          "school": "Enlightenment philosophy of science",
+          "idea": "What turns a useful hypothesis into a credible explanation? Du Châtelet brought Leibniz’s demand for reasons into dialogue with Newtonian physics and experiments.",
+          "links": [
+            {
+              "title": "SEP · Du Châtelet",
+              "url": "https://plato.stanford.edu/entries/emilie-du-chatelet/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Enlightenment and its critics",
+      "dates": "1750–1830",
+      "lead": "Can people govern themselves through reason? The debate took different forms in theories of democracy, moral obligation, the rights of women and the limits of knowledge.",
+      "rows": [
+        {
+          "key": false,
+          "themes": "KJ",
+          "date": "1750s–1770s",
+          "place": "France",
+          "people": "Voltaire and Denis Diderot",
+          "school": "The French Enlightenment",
+          "idea": "Voltaire’s campaigns for toleration challenged religious persecution. Diderot’s Encyclopédie treated the skills of craftspeople as knowledge worth recording alongside philosophy and science.",
+          "links": [
+            {
+              "title": "SEP · Voltaire",
+              "url": "https://plato.stanford.edu/entries/voltaire/"
+            },
+            {
+              "title": "SEP · Diderot",
+              "url": "https://plato.stanford.edu/entries/diderot/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "J",
+          "date": "1755–1762",
+          "place": "Geneva and France",
+          "people": "Jean-Jacques Rousseau",
+          "school": "Republican freedom and inequality",
+          "idea": "Society can turn differences into domination. In The Social Contract, Rousseau asks how we could remain free while obeying laws we make together for the common good.",
+          "links": [
+            {
+              "title": "SEP · Rousseau",
+              "url": "https://plato.stanford.edu/entries/rousseau/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "ES",
+          "date": "1759",
+          "place": "Scotland",
+          "people": "Adam Smith",
+          "school": "Moral sentimentalism",
+          "idea": "How do we judge our own conduct when self-interest gets in the way? Smith asks us to imagine how a well-informed, impartial spectator would view it.",
+          "links": [
+            {
+              "title": "SEP · Smith",
+              "url": "https://plato.stanford.edu/entries/smith-moral-political/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "KR",
+          "date": "1781–1787",
+          "place": "Prussia",
+          "people": "Immanuel Kant",
+          "school": "Critical philosophy",
+          "idea": "Hume asked how experience could justify necessity. Kant turned the question around. What must the mind contribute for experience to be possible at all? His answer includes space, time and causality.",
+          "links": [
+            {
+              "title": "SEP · Kant",
+              "url": "https://plato.stanford.edu/entries/kant/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "E",
+          "date": "1785–1788",
+          "place": "Prussia",
+          "people": "Immanuel Kant",
+          "school": "Duty ethics (deontology)",
+          "idea": "Could everyone adopt the rule behind my action? A deceitful promise fails this test because a general practice of deceit would undermine the trust that makes promising possible.",
+          "links": [
+            {
+              "title": "SEP · Kant on duty",
+              "url": "https://plato.stanford.edu/entries/kant-moral/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "EJ",
+          "date": "1789",
+          "place": "England",
+          "people": "Jeremy Bentham",
+          "school": "Classical utilitarianism",
+          "idea": "To assess a law, ask how much pleasure and pain it produces for everyone affected. This made the consequences of punishment a test of its justification.",
+          "links": [
+            {
+              "title": "SEP · Utilitarianism",
+              "url": "https://plato.stanford.edu/entries/utilitarianism-history/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "KS",
+          "date": "1790",
+          "place": "Prussia",
+          "people": "Immanuel Kant",
+          "school": "Aesthetics and the judgment of taste",
+          "idea": "When I call a rose beautiful, I express a feeling yet expect others to agree. Kant asks how this expectation can make sense when no proof can settle a judgment of beauty.",
+          "links": [
+            {
+              "title": "SEP · Aesthetics",
+              "url": "https://plato.stanford.edu/entries/kant-aesthetics/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "JKE",
+          "date": "1792",
+          "place": "Britain",
+          "people": "Mary Wollstonecraft",
+          "school": "Enlightenment feminism",
+          "idea": "If girls are taught to please and depend on others, their resulting dependence cannot prove a natural incapacity for reason. Equal education would make independent judgment possible.",
+          "links": [
+            {
+              "title": "SEP · Wollstonecraft",
+              "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "RJS",
+          "date": "1807–1821",
+          "place": "German lands",
+          "people": "Georg Wilhelm Friedrich Hegel",
+          "school": "German idealism and dialectic",
+          "idea": "Freedom takes shape through mutual recognition and institutions. In the Phenomenology of Spirit, the master depends on a worker whose recognition he cannot fully accept.",
+          "links": [
+            {
+              "title": "SEP · Hegel",
+              "url": "https://plato.stanford.edu/entries/hegel/"
+            },
+            {
+              "title": "SEP · Freedom",
+              "url": "https://plato.stanford.edu/entries/hegel-social-political/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "SE",
+          "date": "1818–1819",
+          "place": "German lands",
+          "people": "Arthur Schopenhauer",
+          "school": "Philosophical pessimism",
+          "idea": "Satisfying one desire gives way to another. Schopenhauer sees this restless striving as a source of suffering and explores relief through art, compassion and the quieting of desire.",
+          "links": [
+            {
+              "title": "SEP · Schopenhauer",
+              "url": "https://plato.stanford.edu/entries/schopenhauer/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Freedom in an industrial world",
+      "dates": "1830–1905",
+      "lead": "What shapes a person’s life most deeply? These thinkers looked to economic power, racial domination, individual commitment, inherited morality and the habits we form through inquiry.",
+      "rows": [
+        {
+          "key": false,
+          "themes": "KJ",
+          "date": "1830–1842",
+          "place": "France",
+          "people": "Auguste Comte",
+          "school": "Positivism",
+          "idea": "Comte proposed that the study of society could discover regularities through observation and comparison, just as the natural sciences did. He gave this project the name sociology.",
+          "links": [
+            {
+              "title": "SEP · Comte",
+              "url": "https://plato.stanford.edu/entries/comte/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "EJ",
+          "date": "1836–1854",
+          "place": "United States",
+          "people": "Ralph Waldo Emerson and Henry David Thoreau",
+          "school": "American transcendentalism",
+          "idea": "Emerson urged readers to trust their own judgment. Thoreau asked what conscience requires when a government uses a citizen’s taxes to sustain injustice.",
+          "links": [
+            {
+              "title": "SEP · Transcendentalism",
+              "url": "https://plato.stanford.edu/entries/transcendentalism/"
+            },
+            {
+              "title": "SEP · Thoreau",
+              "url": "https://plato.stanford.edu/entries/thoreau/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "SGE",
+          "date": "1843–1850",
+          "place": "Denmark",
+          "people": "Søren Kierkegaard",
+          "school": "Existential thought and faith",
+          "idea": "A theory of commitment cannot make a commitment for you. Kierkegaard explores how anxiety, choice and faith shape the difficult task of becoming a self.",
+          "links": [
+            {
+              "title": "SEP · Kierkegaard",
+              "url": "https://plato.stanford.edu/entries/kierkegaard/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "J",
+          "date": "1845–1880s",
+          "place": "United States",
+          "people": "Frederick Douglass",
+          "school": "Abolitionist political philosophy",
+          "idea": "What can a declaration of liberty mean to an enslaved person? Douglass exposed the contradiction between slavery and American ideals and argued for equal citizenship.",
+          "links": [
+            {
+              "title": "SEP · Douglass",
+              "url": "https://plato.stanford.edu/entries/frederick-douglass/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "JE",
+          "date": "1840s–1867",
+          "place": "Europe",
+          "people": "Karl Marx and Friedrich Engels",
+          "school": "Historical materialism and Marxism",
+          "idea": "Who owns the tools, controls the work and takes the surplus? Marx and Engels made class conflict central to history. Marx also investigated workers’ alienation from what they produce.",
+          "links": [
+            {
+              "title": "SEP · Marx",
+              "url": "https://plato.stanford.edu/entries/marx/"
+            },
+            {
+              "title": "SEP · Exploitation",
+              "url": "https://plato.stanford.edu/entries/exploitation/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "EJ",
+          "date": "1859–1869",
+          "place": "Britain",
+          "people": "John Stuart Mill",
+          "school": "Liberalism and utilitarianism",
+          "idea": "Mill defended liberty of expression, argued that preventing harm to others can justify coercion, and distinguished higher and lower pleasures. He also opposed women’s legal subordination.",
+          "links": [
+            {
+              "title": "SEP · Mill",
+              "url": "https://plato.stanford.edu/entries/mill/"
+            },
+            {
+              "title": "SEP · Liberty",
+              "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "EG",
+          "date": "1870s–1880s",
+          "place": "Europe",
+          "people": "Friedrich Nietzsche",
+          "school": "Genealogy and the critique of morality",
+          "idea": "Who came to value humility, and why? Nietzsche traces how moral judgments emerge from struggles over power and asks whether inherited values help or hinder human flourishing.",
+          "links": [
+            {
+              "title": "SEP · Nietzsche",
+              "url": "https://plato.stanford.edu/entries/nietzsche/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "K",
+          "date": "1870s–1930s",
+          "place": "United States",
+          "people": "Charles S. Peirce, William James and John Dewey",
+          "school": "Pragmatism",
+          "idea": "If two theories lead to exactly the same conceivable practical consequences, what is their disagreement? Pragmatists connect meaning and knowledge to habits of inquiry, experiment and revision.",
+          "links": [
+            {
+              "title": "SEP · Pragmatism",
+              "url": "https://plato.stanford.edu/entries/pragmatism/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "K",
+          "date": "1879–1905",
+          "place": "Germany and Britain",
+          "people": "Gottlob Frege and Bertrand Russell",
+          "school": "Modern logic and analytic philosophy",
+          "idea": "The morning star and the evening star both refer to Venus. Why was discovering their identity informative? Frege distinguished sense from reference. Russell used logic to analyze descriptions.",
+          "links": [
+            {
+              "title": "SEP · Frege",
+              "url": "https://plato.stanford.edu/entries/frege/"
+            },
+            {
+              "title": "SEP · Russell",
+              "url": "https://plato.stanford.edu/entries/russell/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "SJ",
+          "date": "1897–1903",
+          "place": "United States",
+          "people": "W. E. B. Du Bois",
+          "school": "Africana philosophy and race",
+          "idea": "Double consciousness describes the strain of seeing oneself both from within and through the judgments of a society structured by racism.",
+          "links": [
+            {
+              "title": "SEP · Du Bois",
+              "url": "https://plato.stanford.edu/entries/double-consciousness/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Experience, language and power",
+      "dates": "c. 1900–1950",
+      "lead": "In Europe, two broad traditions took shape. Analytic philosophers often clarified language through logic. Continental thinkers often began with lived experience or history. The labels overlap.",
+      "rows": [
+        {
+          "key": false,
+          "themes": "S",
+          "date": "c. 1900–1920s",
+          "place": "Vienna",
+          "people": "Sigmund Freud",
+          "school": "Psychoanalysis",
+          "idea": "Can I be mistaken about my own motives? Freud’s account of unconscious conflict challenged the assumption that the mind is transparent to itself. His work strongly influenced philosophy.",
+          "links": [
+            {
+              "title": "IEP · Freud",
+              "url": "https://iep.utm.edu/freud/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "SK",
+          "date": "1900–1945",
+          "place": "Germany and France",
+          "people": "Edmund Husserl, Martin Heidegger and Maurice Merleau-Ponty",
+          "school": "Phenomenology",
+          "idea": "Husserl studied how things appear in experience. Heidegger emphasized our practical involvement in a world. Merleau-Ponty asked how having a body shapes perception itself.",
+          "links": [
+            {
+              "title": "SEP · Phenomenology",
+              "url": "https://plato.stanford.edu/entries/phenomenology/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "JE",
+          "date": "1906–1949",
+          "place": "South Africa and India",
+          "people": "Mahatma Gandhi and B. R. Ambedkar",
+          "school": "Anticolonial and anti-caste thought",
+          "idea": "Gandhi developed nonviolent resistance. Ambedkar argued that democracy required dismantling caste hierarchy. The two sharply disagreed on how to confront caste oppression.",
+          "links": [
+            {
+              "title": "Stanford · Gandhi",
+              "url": "https://kinginstitute.stanford.edu/gandhi-mohandas-k"
+            },
+            {
+              "title": "India · Ambedkar",
+              "url": "https://api.sci.gov.in/AMB/Speech.php"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "SR",
+          "date": "1911–1940s",
+          "place": "Japan",
+          "people": "Nishida Kitarō and Tanabe Hajime",
+          "school": "Kyoto School",
+          "idea": "Can experience precede the distinction between observer and observed? Nishida drew on Buddhism and European philosophy in addressing that question. Tanabe challenged his account of history and action.",
+          "links": [
+            {
+              "title": "SEP · Kyoto School",
+              "url": "https://plato.stanford.edu/entries/kyoto-school/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "KJ",
+          "date": "1910s–1920s",
+          "place": "China",
+          "people": "Hu Shi (Hu Shih)",
+          "school": "Chinese pragmatism",
+          "idea": "After studying with John Dewey, Hu Shi applied experimental inquiry to inherited texts and social problems. He championed writing in the vernacular so more people could join the discussion.",
+          "links": [
+            {
+              "title": "IEP · Modern China",
+              "url": "https://iep.utm.edu/modern-chinese-philosophy/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "K",
+          "date": "1921 and 1953",
+          "place": "Austria and Britain",
+          "people": "Ludwig Wittgenstein",
+          "school": "Analytic philosophy of language",
+          "idea": "The early Wittgenstein asked how a sentence pictures a possible fact. His later work asks us to watch how people actually use words in activities such as playing games or giving orders.",
+          "links": [
+            {
+              "title": "SEP · Wittgenstein",
+              "url": "https://plato.stanford.edu/entries/wittgenstein/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "K",
+          "date": "1920s–1930s",
+          "place": "Vienna",
+          "people": "Moritz Schlick, Rudolf Carnap and Otto Neurath",
+          "school": "Logical empiricism, Vienna Circle",
+          "idea": "What observation would count for or against a factual claim? Members disagreed over how closely the meaning of a statement should be tied to possible tests.",
+          "links": [
+            {
+              "title": "SEP · Vienna Circle",
+              "url": "https://plato.stanford.edu/entries/vienna-circle/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "JK",
+          "date": "1930s–1940s",
+          "place": "Germany and the US",
+          "people": "Max Horkheimer and Theodor Adorno",
+          "school": "Frankfurt School critical theory",
+          "idea": "How can mass entertainment reinforce the very order from which it offers escape? Their critique of the culture industry asks how commercial production shapes what people learn to want.",
+          "links": [
+            {
+              "title": "SEP · Critical theory",
+              "url": "https://plato.stanford.edu/entries/critical-theory/"
+            },
+            {
+              "title": "SEP · Adorno",
+              "url": "https://plato.stanford.edu/entries/adorno/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "SE",
+          "date": "1942",
+          "place": "France and Algeria",
+          "people": "Albert Camus",
+          "school": "Absurdism",
+          "idea": "What follows when our demand for meaning meets a silent world? In The Myth of Sisyphus, Camus imagines facing the absurd with lucid defiance and continuing to live.",
+          "links": [
+            {
+              "title": "SEP · Camus",
+              "url": "https://plato.stanford.edu/entries/camus/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "SEJ",
+          "date": "1943–1949",
+          "place": "France",
+          "people": "Jean-Paul Sartre and Simone de Beauvoir",
+          "school": "Existentialism and existential feminism",
+          "idea": "Sartre argued that our choices help constitute who we become. In The Second Sex, Beauvoir showed how a society that treats women as outsiders constrains the exercise of freedom.",
+          "links": [
+            {
+              "title": "SEP · Existentialism",
+              "url": "https://plato.stanford.edu/entries/existentialism/"
+            },
+            {
+              "title": "SEP · Beauvoir",
+              "url": "https://plato.stanford.edu/entries/beauvoir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Who sets the rules?",
+      "dates": "c. 1949–1970",
+      "lead": "A prison, a scientific laboratory and a conversation all have rules. Philosophers asked who sets those rules, what gives them authority and how they can change.",
+      "rows": [
+        {
+          "key": false,
+          "themes": "K",
+          "date": "1916 and 1949",
+          "place": "Switzerland and France",
+          "people": "Ferdinand de Saussure and Claude Lévi-Strauss",
+          "school": "Structuralism",
+          "idea": "A word takes its meaning partly from its differences from other words. Lévi-Strauss adapted this insight from linguistics to study patterns in kinship and myth.",
+          "links": [
+            {
+              "title": "Routledge · Language",
+              "url": "https://www.rep.routledge.com/articles/thematic/structuralism-in-linguistics/v-1/sections/u044aentry"
+            },
+            {
+              "title": "Routledge · Society",
+              "url": "https://www.rep.routledge.com/articles/thematic/structuralism-in-social-science/v-1/sections/structural-linguistics"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "K",
+          "date": "1951",
+          "place": "United States",
+          "people": "W. V. O. Quine",
+          "school": "Holism in analytic philosophy",
+          "idea": "A failed prediction can implicate a hypothesis, a background assumption or a measuring instrument. Quine argued that our beliefs face experience together, making revision a choice among alternatives.",
+          "links": [
+            {
+              "title": "SEP · Quine",
+              "url": "https://plato.stanford.edu/entries/quine/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "J",
+          "date": "1951–1963",
+          "place": "Europe and the US",
+          "people": "Hannah Arendt",
+          "school": "Political action and totalitarianism",
+          "idea": "Freedom takes shape when different people speak and act together in public. Arendt examined how totalitarian movements destroy the conditions that allow a shared political world.",
+          "links": [
+            {
+              "title": "SEP · Arendt",
+              "url": "https://plato.stanford.edu/entries/arendt/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "SJ",
+          "date": "1952–1961",
+          "place": "Caribbean and Algeria",
+          "people": "Frantz Fanon",
+          "school": "Anticolonial philosophy",
+          "idea": "Colonial rule reaches into language, bodily experience and the way people see themselves. Fanon asked how deeply liberation must transform both institutions and self-understanding.",
+          "links": [
+            {
+              "title": "SEP · Fanon",
+              "url": "https://plato.stanford.edu/entries/frantz-fanon/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "KJ",
+          "date": "1955–1962",
+          "place": "Britain",
+          "people": "J. L. Austin",
+          "school": "Ordinary language and speech acts",
+          "idea": "Saying “I promise” can create an obligation. Austin investigated what has to be in place for words to count as an act, such as a promise, verdict or marriage ceremony.",
+          "links": [
+            {
+              "title": "SEP · Austin",
+              "url": "https://plato.stanford.edu/entries/austin-jl/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "E",
+          "date": "1958 onward",
+          "place": "Britain and the US",
+          "people": "G. E. M. Anscombe, Philippa Foot and Alasdair MacIntyre",
+          "school": "The revival of virtue ethics",
+          "idea": "These philosophers brought character and practical judgment back to the center of ethics. What kind of person would see that a difficult truth needs telling, and tell it kindly?",
+          "links": [
+            {
+              "title": "SEP · Virtue ethics",
+              "url": "https://plato.stanford.edu/entries/ethics-virtue/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "K",
+          "date": "1960",
+          "place": "Germany",
+          "people": "Hans-Georg Gadamer",
+          "school": "Philosophical hermeneutics",
+          "idea": "We approach a text with assumptions inherited from our time. Gadamer asks how a genuine encounter with another point of view can change the questions we bring to it.",
+          "links": [
+            {
+              "title": "SEP · Gadamer",
+              "url": "https://plato.stanford.edu/entries/gadamer/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "K",
+          "date": "1934 and 1962",
+          "place": "Europe and the US",
+          "people": "Karl Popper and Thomas Kuhn",
+          "school": "Philosophy of science",
+          "idea": "Popper asks what evidence could refute a theory. Kuhn explains how a scientific revolution can change which puzzles, methods and standards a community takes seriously.",
+          "links": [
+            {
+              "title": "SEP · Popper",
+              "url": "https://plato.stanford.edu/entries/popper/"
+            },
+            {
+              "title": "SEP · Kuhn",
+              "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "K",
+          "date": "1963",
+          "place": "United States",
+          "people": "Edmund Gettier",
+          "school": "Analytic epistemology",
+          "idea": "You look at a stopped clock at the instant it happens to be right. Gettier’s cases pose a similar puzzle. Can a true, well-supported belief owe too much to luck to count as knowledge?",
+          "links": [
+            {
+              "title": "SEP · Knowledge",
+              "url": "https://plato.stanford.edu/entries/knowledge-analysis/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "JK",
+          "date": "1960s–1970s",
+          "place": "France",
+          "people": "Michel Foucault",
+          "school": "Post-structuralism and genealogy",
+          "idea": "Why do schools, hospitals and prisons all keep individual records? Foucault examined how observation, classification and training can produce the very standards of normality they appear to measure.",
+          "links": [
+            {
+              "title": "SEP · Foucault",
+              "url": "https://plato.stanford.edu/entries/foucault/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "K",
+          "date": "1967 onward",
+          "place": "France",
+          "people": "Jacques Derrida",
+          "school": "Deconstruction",
+          "idea": "Why think speech puts us closer to thought than writing does? Derrida showed how efforts to privilege one side of an opposition often depend on features assigned to the other.",
+          "links": [
+            {
+              "title": "SEP · Derrida",
+              "url": "https://plato.stanford.edu/entries/derrida/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Who counts in a just society?",
+      "dates": "1970–1990",
+      "lead": "A theory of justice can start with rules everyone might accept. It can also start with a person whose experience those rules leave out. What difference does the starting point make?",
+      "rows": [
+        {
+          "key": true,
+          "themes": "J",
+          "date": "1971–1974",
+          "place": "United States",
+          "people": "John Rawls and Robert Nozick",
+          "school": "Liberal egalitarianism and libertarianism",
+          "idea": "Rawls asks what rules you would choose without knowing your place in society. Nozick asks whether people acquired and transferred their holdings justly. The answers can pull apart.",
+          "links": [
+            {
+              "title": "SEP · Rawls",
+              "url": "https://plato.stanford.edu/entries/rawls/"
+            },
+            {
+              "title": "SEP · Nozick",
+              "url": "https://plato.stanford.edu/entries/nozick-political/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "EJ",
+          "date": "1970s",
+          "place": "Latin America",
+          "people": "Enrique Dussel and Arturo Andrés Roig",
+          "school": "Philosophy of liberation",
+          "idea": "Whose experience should a philosophy of Latin America begin with? Dussel asks what economic and political institutions look like from the standpoint of the people they exclude.",
+          "links": [
+            {
+              "title": "SEP · Liberation",
+              "url": "https://plato.stanford.edu/entries/liberation/"
+            },
+            {
+              "title": "Duke · Dussel",
+              "url": "https://www.dukeupress.edu/Ethics-of-Liberation"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "SK",
+          "date": "1974 onward",
+          "place": "International",
+          "people": "Thomas Nagel, Daniel Dennett and David Chalmers",
+          "school": "Philosophy of mind",
+          "idea": "Even a complete account of a bat’s sonar might leave us wondering what it feels like to be a bat. Philosophers disagree over whether a physical explanation can close that gap.",
+          "links": [
+            {
+              "title": "SEP · Consciousness",
+              "url": "https://plato.stanford.edu/entries/consciousness/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "E",
+          "date": "1975–1983",
+          "place": "Australia and the US",
+          "people": "Peter Singer and Tom Regan",
+          "school": "Animal ethics",
+          "idea": "Singer asks why an animal’s suffering should count less because of its species. Regan argues that many animals have rights that limit what we may do to them.",
+          "links": [
+            {
+              "title": "SEP · Animal ethics",
+              "url": "https://plato.stanford.edu/entries/moral-animal/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "JK",
+          "date": "1978–1988",
+          "place": "International",
+          "people": "Edward Said and Gayatri Chakravorty Spivak",
+          "school": "Postcolonial theory",
+          "idea": "Said asked how scholarship about colonized societies could help legitimate empire. Spivak asked how the voices of people at the margins can be lost even in efforts to represent them.",
+          "links": [
+            {
+              "title": "SEP · Colonialism",
+              "url": "https://plato.stanford.edu/entries/colonialism/"
+            },
+            {
+              "title": "SEP · Power",
+              "url": "https://plato.stanford.edu/entries/feminist-power/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "KJ",
+          "date": "1979",
+          "place": "France",
+          "people": "Jean-François Lyotard",
+          "school": "Postmodernism",
+          "idea": "Can one story of progress or liberation justify every kind of knowledge? Lyotard argued that confidence in such sweeping narratives had weakened. Different practices can have different standards of success.",
+          "links": [
+            {
+              "title": "SEP · Lyotard",
+              "url": "https://plato.stanford.edu/entries/lyotard/"
+            },
+            {
+              "title": "SEP · Postmodernism",
+              "url": "https://plato.stanford.edu/entries/postmodernism/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "EJ",
+          "date": "1979 onward",
+          "place": "India and the US",
+          "people": "Amartya Sen and Martha Nussbaum",
+          "school": "The capability approach",
+          "idea": "Two people with the same income may have radically different opportunities to travel, study or participate in public life. Justice should consider what each can actually do and become.",
+          "links": [
+            {
+              "title": "SEP · Capabilities",
+              "url": "https://plato.stanford.edu/entries/capability-approach/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "JK",
+          "date": "1981 onward",
+          "place": "Germany",
+          "people": "Jürgen Habermas",
+          "school": "Critical theory and public reason",
+          "idea": "What distinguishes reaching agreement through good reasons from being pressured into it? Habermas investigates the conditions under which public discussion can support democratic legitimacy.",
+          "links": [
+            {
+              "title": "SEP · Habermas",
+              "url": "https://plato.stanford.edu/entries/habermas/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "EJ",
+          "date": "1980s onward",
+          "place": "North America",
+          "people": "Carol Gilligan, Nel Noddings and Virginia Held",
+          "school": "Care ethics",
+          "idea": "Someone must feed, teach and care for people who depend on others. What duties arise from those relationships, and how should a society share the work of meeting them?",
+          "links": [
+            {
+              "title": "IEP · Care ethics",
+              "url": "https://iep.utm.edu/care-ethics/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "ES",
+          "date": "1980s onward",
+          "place": "Ghana",
+          "people": "Kwasi Wiredu and Kwame Gyekye",
+          "school": "Akan philosophy of personhood",
+          "idea": "Can someone become more fully a person by fulfilling obligations to others? Wiredu and Gyekye debate the difference between belonging to humanity and earning moral standing in a community.",
+          "links": [
+            {
+              "title": "SEP · Akan thought",
+              "url": "https://plato.stanford.edu/entries/akan-person/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "JS",
+          "date": "1989–1990",
+          "place": "United States",
+          "people": "Kimberlé Crenshaw and Judith Butler",
+          "school": "Intersectionality and gender theory",
+          "idea": "Crenshaw showed how treating race and sex separately can obscure discrimination against Black women. Butler asked how repeated social practices produce the appearance of a fixed gender identity.",
+          "links": [
+            {
+              "title": "SEP · Feminism",
+              "url": "https://plato.stanford.edu/entries/feminism-metaphysics/"
+            },
+            {
+              "title": "SEP · Gender",
+              "url": "https://plato.stanford.edu/entries/feminism-gender/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Whose future, whose knowledge?",
+      "dates": "1990s–present",
+      "lead": "These are live disputes. A climate agreement, a social network and an AI system all force decisions about whose interests count and what would qualify as evidence.",
+      "rows": [
+        {
+          "key": false,
+          "themes": "EJ",
+          "date": "1990s onward",
+          "place": "International",
+          "people": "Henry Shue and Stephen Gardiner",
+          "school": "Climate justice",
+          "idea": "Do emissions needed for survival have the same moral status as emissions from luxuries? Shue’s distinction puts pressure on how we distribute the costs of cutting emissions across countries and generations.",
+          "links": [
+            {
+              "title": "SEP · Climate justice",
+              "url": "https://plato.stanford.edu/entries/justice-climate/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "J",
+          "date": "1997",
+          "place": "Caribbean and the US",
+          "people": "Charles W. Mills",
+          "school": "Critical philosophy of race",
+          "idea": "What if the history behind the social contract includes an agreement to deny some people equal standing? The Racial Contract asks how racial exclusion shaped political institutions.",
+          "links": [
+            {
+              "title": "SEP · Race",
+              "url": "https://plato.stanford.edu/entries/race/"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "JK",
+          "date": "2007 onward",
+          "place": "Britain",
+          "people": "Miranda Fricker",
+          "school": "Social epistemology",
+          "idea": "A witness can be wronged specifically as a knower. Fricker calls it testimonial injustice when prejudice causes a listener to give the speaker less credibility than they deserve.",
+          "links": [
+            {
+              "title": "SEP · Testimony",
+              "url": "https://plato.stanford.edu/entries/feminist-social-epistemology/"
+            },
+            {
+              "title": "SEP · Social knowledge",
+              "url": "https://plato.stanford.edu/entries/epistemology-social/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "KJ",
+          "date": "2018 onward",
+          "place": "United States",
+          "people": "C. Thi Nguyen",
+          "school": "Social epistemology of media",
+          "idea": "In an information bubble, some voices are missing. An echo chamber teaches its members to distrust those voices. Introducing new evidence can have very different effects in the two settings.",
+          "links": [
+            {
+              "title": "Episteme · Nguyen",
+              "url": "https://www.cambridge.org/core/journals/episteme/article/echo-chambers-and-epistemic-bubbles/5D4AC3A808C538E17C50A7C09EC706F0"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "EJ",
+          "date": "2021",
+          "place": "Potawatomi, US",
+          "people": "Kyle Whyte",
+          "school": "Indigenous environmental ethics",
+          "idea": "A renewable energy project can repeat colonial harms if it bypasses Indigenous consent. Whyte asks what relationships of trust and responsibility climate action must repair.",
+          "links": [
+            {
+              "title": "Whyte · Time as Kinship",
+              "url": "https://kylewhyte.seas.umich.edu/wp-content/uploads/2021/04/Time-as-Kinship-April-2021.pdf"
+            },
+            {
+              "title": "Michigan · Whyte",
+              "url": "https://seas.umich.edu/research/faculty/kyle-whyte"
+            }
+          ]
+        },
+        {
+          "key": true,
+          "themes": "EK",
+          "date": "2024",
+          "place": "Britain",
+          "people": "Shannon Vallor",
+          "school": "Philosophy of technology and AI ethics",
+          "idea": "If AI systems mirror patterns in past decisions, which habits and biases will they extend? In The AI Mirror, Vallor asks how reliance on these systems changes our own capacity for judgment.",
+          "links": [
+            {
+              "title": "Edinburgh · Vallor",
+              "url": "https://efi.ed.ac.uk/the-ai-mirror-how-to-reclaim-our-humanity-in-an-age-of-machine-thinking/"
+            },
+            {
+              "title": "SEP · AI ethics",
+              "url": "https://plato.stanford.edu/entries/ethics-ai/"
+            }
+          ]
+        },
+        {
+          "key": false,
+          "themes": "SE",
+          "date": "2024–2026",
+          "place": "International",
+          "people": "Jonathan Birch, Geoff Keeling and Winnie Street",
+          "school": "Sentience and moral status",
+          "idea": "What evidence would justify treating a being as capable of suffering? Birch studies precaution under uncertainty. Keeling and Street ask how we could evaluate claims about AI welfare when behavior can be imitated.",
+          "links": [
+            {
+              "title": "LSE · Birch",
+              "url": "https://www.lse.ac.uk/events/the-edge-of-sentience-risk-and-precaution-in-humans-other-animals-and-ai"
+            },
+            {
+              "title": "Cambridge · AI welfare",
+              "url": "https://www.cambridge.org/core/elements/emerging-questions-in-ai-welfare/96339C532CF4ED8BDDE3F3CEF4CD29F9"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

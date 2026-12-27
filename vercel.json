@@ -1,0 +1,1 @@
+{"framework": null, "buildCommand": "node build.cjs && node verify.cjs", "outputDirectory": "public"}

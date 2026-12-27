@@ -1,0 +1,2016 @@
+{
+  "nodes": {
+    "ru": {
+      "id": "ru",
+      "x": 98,
+      "y": 61,
+      "ink": "jade",
+      "label": "Confucianism",
+      "date": "6th–3rd centuries BCE",
+      "people": "Confucius · Mencius · Xunzi",
+      "desc": "Ritual and example build humane relationships. Could education cultivate the goodness already in a child, or must it reshape the child’s desires?",
+      "refs": [
+        "https://plato.stanford.edu/entries/confucius/",
+        "https://plato.stanford.edu/entries/ethics-chinese/"
+      ]
+    },
+    "dao": {
+      "id": "dao",
+      "x": 218,
+      "y": 138,
+      "ink": "jade",
+      "label": "Daoism",
+      "date": "4th–3rd centuries BCE",
+      "people": "Laozi · Zhuangzi",
+      "desc": "The Daodejing explores action without forcing events. Zhuangzi asks how much any one perspective can reveal. Both texts have complex histories of authorship.",
+      "refs": [
+        "https://plato.stanford.edu/entries/laozi/"
+      ]
+    },
+    "bud": {
+      "id": "bud",
+      "x": 94,
+      "y": 207,
+      "ink": "saffron",
+      "label": "Early Buddhism",
+      "date": "5th century BCE",
+      "people": "Siddhartha Gautama",
+      "desc": "The Buddha traced suffering to craving and clinging, including clinging to a permanent self. Later schools disagreed over how to explain the world we experience.",
+      "refs": [
+        "https://plato.stanford.edu/entries/buddha/"
+      ]
+    },
+    "mad": {
+      "id": "mad",
+      "x": 346,
+      "y": 174,
+      "ink": "saffron",
+      "label": "Madhyamaka",
+      "date": "2nd–3rd centuries",
+      "people": "Nāgārjuna · Candrakīrti",
+      "desc": "A thing depends on causes, parts and concepts. Emptiness names the absence of any essence independent of those conditions.",
+      "refs": [
+        "https://plato.stanford.edu/entries/nagarjuna/"
+      ]
+    },
+    "yog": {
+      "id": "yog",
+      "x": 416,
+      "y": 214,
+      "ink": "saffron",
+      "label": "Yogācāra",
+      "date": "4th–5th centuries",
+      "people": "Asaṅga · Vasubandhu",
+      "desc": "How much does the mind contribute to the world it seems simply to observe? Dreams show that a coherent experience can arise without the objects it presents.",
+      "refs": [
+        "https://iep.utm.edu/vasubandhu/",
+        "https://plato.stanford.edu/entries/mind-indian-buddhism/"
+      ]
+    },
+    "hua": {
+      "id": "hua",
+      "x": 546,
+      "y": 158,
+      "ink": "saffron",
+      "label": "Huayan",
+      "date": "7th–8th centuries",
+      "people": "Fazang · Zongmi",
+      "desc": "A wooden beam makes a hall possible. Yet only as part of a hall is the beam a rafter. The whole and its parts help define one another.",
+      "refs": [
+        "https://plato.stanford.edu/entries/buddhism-huayan/"
+      ]
+    },
+    "neo": {
+      "id": "neo",
+      "x": 662,
+      "y": 66,
+      "ink": "jade",
+      "label": "Neo-Confucianism",
+      "date": "11th–13th centuries",
+      "people": "Cheng Yi · Zhu Xi",
+      "desc": "How do we come to see the patterns that organize the world and our responsibilities to others? Zhu Xi connected study and moral self-cultivation.",
+      "refs": [
+        "https://plato.stanford.edu/entries/zhu-xi/"
+      ]
+    },
+    "chan": {
+      "id": "chan",
+      "x": 681,
+      "y": 173,
+      "ink": "saffron",
+      "label": "Chan & Zen",
+      "date": "7th–13th centuries",
+      "people": "Chinese Chan masters · Rujing · Dōgen",
+      "desc": "Can sitting in meditation already express awakening? Chan traditions reached Korea, Japan and Vietnam. Dōgen developed a distinct answer after studying in China.",
+      "refs": [
+        "https://plato.stanford.edu/entries/buddhism-chan/",
+        "https://plato.stanford.edu/entries/japanese-zen/"
+      ]
+    },
+    "wang": {
+      "id": "wang",
+      "x": 899,
+      "y": 71,
+      "ink": "jade",
+      "label": "School of Mind",
+      "date": "Early 1500s",
+      "people": "Wang Yangming",
+      "desc": "Knowing the good involves acting on it. If someone claims to understand care for a parent yet never acts on that knowledge, what do they really understand?",
+      "refs": [
+        "https://plato.stanford.edu/entries/wang-yangming/"
+      ]
+    },
+    "kyoto": {
+      "id": "kyoto",
+      "x": 1265,
+      "y": 70,
+      "ink": "jade",
+      "label": "Kyoto School",
+      "date": "Early 1900s",
+      "people": "Nishida Kitarō · Tanabe Hajime",
+      "desc": "Nishida asked what experience is like before we sort it into a subject who knows and an object known. His work brought Zen practice into conversation with Western philosophy.",
+      "refs": [
+        "https://plato.stanford.edu/entries/nishida-kitaro/",
+        "https://plato.stanford.edu/entries/kyoto-school/"
+      ]
+    },
+    "upa": {
+      "id": "upa",
+      "x": 92,
+      "y": 297,
+      "ink": "ochre",
+      "label": "Upaniṣads",
+      "date": "c. 700–300 BCE",
+      "people": "Yājñavalkya · Gārgī · Maitreyī",
+      "desc": "The early dialogues ask what survives change and how the self relates to ultimate reality. Their speakers represent several distinct positions.",
+      "refs": [
+        "https://iep.utm.edu/upanisad/"
+      ]
+    },
+    "ved": {
+      "id": "ved",
+      "x": 592,
+      "y": 304,
+      "ink": "ochre",
+      "label": "Vedānta",
+      "date": "8th–12th centuries",
+      "people": "Śaṅkara · Rāmānuja",
+      "desc": "The same inherited texts produced rival views. Śaṅkara identifies the deepest self with ultimate reality. Rāmānuja holds that persons remain distinct within that unity.",
+      "refs": [
+        "https://plato.stanford.edu/entries/shankara/",
+        "https://iep.utm.edu/ramanuja/"
+      ]
+    },
+    "gita": {
+      "id": "gita",
+      "x": 315,
+      "y": 304,
+      "ink": "ochre",
+      "label": "Bhagavad Gītā",
+      "date": "c. 200 BCE–200 CE",
+      "people": "Krishna and Arjuna, dialogue figures",
+      "desc": "A warrior faces the prospect of fighting relatives. Can he act rightly without seeking a reward? The Gītā links disciplined action, knowledge and devotion.",
+      "refs": [
+        "https://iep.utm.edu/bhagavad-gita/"
+      ]
+    },
+    "gandhi": {
+      "id": "gandhi",
+      "x": 1244,
+      "y": 224,
+      "ink": "ochre",
+      "label": "Nonviolence",
+      "date": "1906–1948",
+      "people": "M. K. Gandhi",
+      "desc": "Gandhi turned disciplined refusal, self-restraint and willingness to suffer into a method of collective resistance to injustice called satyagraha.",
+      "refs": [
+        "https://kinginstitute.stanford.edu/gandhi-mohandas-k"
+      ]
+    },
+    "king": {
+      "id": "king",
+      "x": 1456,
+      "y": 190,
+      "ink": "ochre",
+      "label": "Civil rights",
+      "date": "1950s–1960s",
+      "people": "Martin Luther King Jr.",
+      "desc": "How can a community resist oppression without reproducing hatred? King joined Christian love to an organized practice of nonviolent direct action.",
+      "refs": [
+        "https://kinginstitute.stanford.edu/king-papers/documents/my-pilgrimage-nonviolence"
+      ]
+    },
+    "amb": {
+      "id": "amb",
+      "x": 1446,
+      "y": 135,
+      "ink": "saffron",
+      "label": "Navayāna",
+      "date": "1930s–1956",
+      "people": "B. R. Ambedkar",
+      "desc": "Ambedkar developed a new Buddhist approach to equality, fraternity and the abolition of caste. His account of democracy extends to the relations of everyday life.",
+      "refs": [
+        "https://kinginstitute.stanford.edu/gandhi-mohandas-k",
+        "https://docs.lib.purdue.edu/eandc/vol34/iss1/art5/"
+      ]
+    },
+    "soc": {
+      "id": "soc",
+      "x": 90,
+      "y": 445,
+      "ink": "blue",
+      "label": "Socratic inquiry",
+      "date": "5th century BCE",
+      "people": "Socrates",
+      "desc": "Test a confident definition of courage against a difficult case. Socrates’ questions became models for very different ways of doing philosophy. We know him through other writers.",
+      "refs": [
+        "https://plato.stanford.edu/entries/socrates/"
+      ]
+    },
+    "pla": {
+      "id": "pla",
+      "x": 190,
+      "y": 412,
+      "ink": "blue",
+      "label": "Platonism",
+      "date": "4th century BCE",
+      "people": "Plato",
+      "desc": "What makes different actions just? Plato’s dialogues connect questions about virtues and politics with the search for enduring objects of knowledge, the Forms.",
+      "refs": [
+        "https://plato.stanford.edu/entries/plato-ethics/"
+      ]
+    },
+    "ari": {
+      "id": "ari",
+      "x": 272,
+      "y": 492,
+      "ink": "blue",
+      "label": "Aristotelianism",
+      "date": "4th century BCE",
+      "people": "Aristotle",
+      "desc": "A student at Plato’s Academy, Aristotle asked how we can explain change, classify valid arguments and cultivate character through practice.",
+      "refs": [
+        "https://plato.stanford.edu/entries/aristotle/"
+      ]
+    },
+    "plot": {
+      "id": "plot",
+      "x": 382,
+      "y": 431,
+      "ink": "blue",
+      "label": "Neoplatonism",
+      "date": "3rd century",
+      "people": "Plotinus · Porphyry",
+      "desc": "How can many different things have a single source? Plotinus traced the soul and intellect to an underlying unity he called the One.",
+      "refs": [
+        "https://plato.stanford.edu/entries/plotinus/"
+      ]
+    },
+    "aug": {
+      "id": "aug",
+      "x": 500,
+      "y": 382,
+      "ink": "blue",
+      "label": "Augustine",
+      "date": "4th–5th centuries",
+      "people": "Augustine of Hippo",
+      "desc": "Augustine reworked Platonist ideas within Christianity. His account of a divided will asks why we do things we know we will regret.",
+      "refs": [
+        "https://plato.stanford.edu/entries/augustine/"
+      ]
+    },
+    "fal": {
+      "id": "fal",
+      "x": 538,
+      "y": 472,
+      "ink": "wine",
+      "label": "Falsafa",
+      "date": "9th–11th centuries",
+      "people": "Al-Kindī · al-Fārābī · Ibn Sīnā (Avicenna)",
+      "desc": "Philosophers writing in Arabic reinterpreted Greek works and developed new accounts of knowledge and being. Avicenna separated what a thing is from whether it exists.",
+      "refs": [
+        "https://plato.stanford.edu/entries/al-kindi/",
+        "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+      ]
+    },
+    "rush": {
+      "id": "rush",
+      "x": 644,
+      "y": 523,
+      "ink": "wine",
+      "label": "Averroism",
+      "date": "12th century and after",
+      "people": "Ibn Rushd (Averroes) · Latin readers",
+      "desc": "Averroes defended Aristotle against his critics. His account of an intellect shared by all humans became a point of contention among his Latin readers.",
+      "refs": [
+        "https://plato.stanford.edu/entries/arabic-islamic-causation/",
+        "https://plato.stanford.edu/entries/arabic-islamic-influence/"
+      ]
+    },
+    "mai": {
+      "id": "mai",
+      "x": 643,
+      "y": 438,
+      "ink": "wine",
+      "label": "Maimonides",
+      "date": "Late 1100s",
+      "people": "Moses Maimonides",
+      "desc": "How can people speak about God without assuming God resembles a human being? Maimonides argued that it is safer to exclude limitations.",
+      "refs": [
+        "https://plato.stanford.edu/entries/maimonides/"
+      ]
+    },
+    "aqui": {
+      "id": "aqui",
+      "x": 736,
+      "y": 367,
+      "ink": "wine",
+      "label": "Scholasticism",
+      "date": "13th century",
+      "people": "Thomas Aquinas",
+      "desc": "Aquinas joined Christian theology to Aristotelian reasoning. His arguments also drew on Arabic and Jewish philosophy, sometimes by adopting a distinction and sometimes by disputing it.",
+      "refs": [
+        "https://plato.stanford.edu/entries/aquinas/"
+      ]
+    },
+    "cyn": {
+      "id": "cyn",
+      "x": 206,
+      "y": 559,
+      "ink": "teal",
+      "label": "Cynicism",
+      "date": "4th century BCE",
+      "people": "Diogenes · Hipparchia · Crates",
+      "desc": "The Cynics put their arguments into practice. By discarding the conventions of wealth and social standing, they tested what a free person actually needs.",
+      "refs": [
+        "https://iep.utm.edu/cynics/"
+      ]
+    },
+    "stoa": {
+      "id": "stoa",
+      "x": 389,
+      "y": 556,
+      "ink": "teal",
+      "label": "Stoicism",
+      "date": "c. 300 BCE–180 CE",
+      "people": "Zeno of Citium · Seneca · Epictetus · Marcus Aurelius",
+      "desc": "Virtue is sufficient for a good life. For Epictetus, the practical challenge is to distinguish the judgments we make from outcomes we cannot control.",
+      "refs": [
+        "https://plato.stanford.edu/entries/stoicism/"
+      ]
+    },
+    "par": {
+      "id": "par",
+      "x": 92,
+      "y": 705,
+      "ink": "teal",
+      "label": "Eleatic school",
+      "date": "5th century BCE",
+      "people": "Parmenides · Zeno of Elea",
+      "desc": "How can something arise from what is not? The Eleatic challenge forced later Greek thinkers to explain how change and plurality are possible.",
+      "refs": [
+        "https://plato.stanford.edu/entries/presocratics/"
+      ]
+    },
+    "atom": {
+      "id": "atom",
+      "x": 227,
+      "y": 753,
+      "ink": "teal",
+      "label": "Atomism",
+      "date": "5th century BCE",
+      "people": "Leucippus · Democritus",
+      "desc": "The fundamental pieces of matter endure while their arrangements change. Early atomists used this idea to explain a world of changing appearances.",
+      "refs": [
+        "https://plato.stanford.edu/entries/atomism-ancient/"
+      ]
+    },
+    "epic": {
+      "id": "epic",
+      "x": 366,
+      "y": 740,
+      "ink": "teal",
+      "label": "Epicureanism",
+      "date": "4th–1st centuries BCE",
+      "people": "Epicurus · Lucretius",
+      "desc": "Epicurus joined a physical theory of atoms to a practical question. Could understanding nature free us from fear of death and make simple pleasures enough?",
+      "refs": [
+        "https://plato.stanford.edu/entries/epicurus/"
+      ]
+    },
+    "pyrr": {
+      "id": "pyrr",
+      "x": 405,
+      "y": 649,
+      "ink": "blue",
+      "label": "Pyrrhonism",
+      "date": "4th century BCE–3rd century CE",
+      "people": "Pyrrho · Sextus Empiricus",
+      "desc": "When rival arguments seem equally persuasive, what happens if we suspend judgment? The Pyrrhonists report that tranquility can follow.",
+      "refs": [
+        "https://plato.stanford.edu/entries/skepticism-ancient/"
+      ]
+    },
+    "skept": {
+      "id": "skept",
+      "x": 808,
+      "y": 635,
+      "ink": "blue",
+      "label": "Skepticism",
+      "date": "Late 1500s",
+      "people": "Michel de Montaigne",
+      "desc": "Why do familiar customs seem reasonable while unfamiliar ones seem absurd? Montaigne used his own judgments to expose the limits of certainty.",
+      "refs": [
+        "https://plato.stanford.edu/entries/montaigne/"
+      ]
+    },
+    "science": {
+      "id": "science",
+      "x": 807,
+      "y": 737,
+      "ink": "teal",
+      "label": "Experimentalism",
+      "date": "1600s",
+      "people": "Francis Bacon · Pierre Gassendi · Robert Boyle",
+      "desc": "Bacon advocated systematic comparisons and experiments. Gassendi and Boyle revived explanations of nature in terms of particles. These projects came together in Locke’s intellectual world.",
+      "refs": [
+        "https://plato.stanford.edu/entries/francis-bacon/",
+        "https://plato.stanford.edu/entries/gassendi/"
+      ]
+    },
+    "rat": {
+      "id": "rat",
+      "x": 840,
+      "y": 466,
+      "ink": "blue",
+      "label": "Rationalism",
+      "date": "1600s–early 1700s",
+      "people": "René Descartes · Elisabeth of Bohemia · Baruch Spinoza · G. W. Leibniz",
+      "desc": "How much can reason establish independently of experience? Descartes, Spinoza and Leibniz offered sharply different answers about the mind, matter and substance.",
+      "refs": [
+        "https://plato.stanford.edu/entries/descartes/",
+        "https://plato.stanford.edu/entries/spinoza/",
+        "https://plato.stanford.edu/entries/leibniz/"
+      ]
+    },
+    "emp": {
+      "id": "emp",
+      "x": 906,
+      "y": 618,
+      "ink": "teal",
+      "label": "Empiricism",
+      "date": "Late 1600s–1700s",
+      "people": "John Locke · George Berkeley · David Hume",
+      "desc": "Locke traced ideas to sensation and reflection. Berkeley asked why we need material substance. Hume asked why seeing a sequence makes us expect a necessary connection.",
+      "refs": [
+        "https://plato.stanford.edu/entries/locke/",
+        "https://plato.stanford.edu/entries/berkeley/",
+        "https://plato.stanford.edu/entries/hume/"
+      ]
+    },
+    "con": {
+      "id": "con",
+      "x": 927,
+      "y": 764,
+      "ink": "slate",
+      "label": "Social contract",
+      "date": "1651–1762",
+      "people": "Thomas Hobbes · John Locke · Jean-Jacques Rousseau",
+      "desc": "What could make political authority legitimate? Hobbes sought security, Locke stressed rights and consent, and Rousseau asked how citizens can remain free under law.",
+      "refs": [
+        "https://plato.stanford.edu/entries/hobbes-moral/",
+        "https://plato.stanford.edu/entries/locke/",
+        "https://plato.stanford.edu/entries/rousseau/"
+      ]
+    },
+    "kant": {
+      "id": "kant",
+      "x": 990,
+      "y": 515,
+      "ink": "red",
+      "label": "Kant’s critique",
+      "date": "1781–1790",
+      "people": "Immanuel Kant",
+      "desc": "Hume’s challenge about causation sharpened Kant’s question. What must the mind contribute for experience to be possible? Kant also made autonomy central to moral obligation.",
+      "refs": [
+        "https://plato.stanford.edu/entries/kant/",
+        "https://plato.stanford.edu/entries/kant-moral/"
+      ]
+    },
+    "pess": {
+      "id": "pess",
+      "x": 1045,
+      "y": 315,
+      "ink": "red",
+      "label": "Pessimism",
+      "date": "1818–1819",
+      "people": "Arthur Schopenhauer",
+      "desc": "Schopenhauer reworked Kant’s distinction between appearance and reality. He saw ceaseless willing as a source of suffering and looked for relief in art and compassion.",
+      "refs": [
+        "https://plato.stanford.edu/entries/schopenhauer/"
+      ]
+    },
+    "nie": {
+      "id": "nie",
+      "x": 1162,
+      "y": 285,
+      "ink": "red",
+      "label": "Genealogy",
+      "date": "1870s–1880s",
+      "people": "Friedrich Nietzsche",
+      "desc": "Instead of accepting a moral value at face value, ask what struggles, motives and practices made it seem good. Nietzsche turned that question on inherited European morality.",
+      "refs": [
+        "https://plato.stanford.edu/entries/nietzsche/"
+      ]
+    },
+    "heg": {
+      "id": "heg",
+      "x": 1099,
+      "y": 415,
+      "ink": "red",
+      "label": "German idealism",
+      "date": "Early 1800s",
+      "people": "G. W. F. Hegel",
+      "desc": "Hegel asked how freedom becomes real through mutual recognition, history and social institutions. His successors disagreed over which forces drive historical change.",
+      "refs": [
+        "https://plato.stanford.edu/entries/hegel/"
+      ]
+    },
+    "marx": {
+      "id": "marx",
+      "x": 1183,
+      "y": 387,
+      "ink": "red",
+      "label": "Marxism",
+      "date": "1840s–1860s",
+      "people": "Karl Marx · Friedrich Engels",
+      "desc": "Marx and Engels put production, ownership and class struggle at the center of social change. Marx explored what it means to feel alienated from one’s own work.",
+      "refs": [
+        "https://plato.stanford.edu/entries/marx/"
+      ]
+    },
+    "prag": {
+      "id": "prag",
+      "x": 1115,
+      "y": 165,
+      "ink": "jade",
+      "label": "Pragmatism",
+      "date": "1870s–1930s",
+      "people": "Charles S. Peirce · William James · John Dewey",
+      "desc": "To clarify an idea, ask what practical difference accepting it would make. Pragmatists connected that test to experimentation, learning and democracy.",
+      "refs": [
+        "https://plato.stanford.edu/entries/pragmatism/"
+      ]
+    },
+    "logic": {
+      "id": "logic",
+      "x": 1134,
+      "y": 609,
+      "ink": "blue",
+      "label": "Analytic philosophy",
+      "date": "1879–1950s",
+      "people": "Gottlob Frege · Bertrand Russell · Ludwig Wittgenstein",
+      "desc": "Can logic reveal what ordinary grammar conceals? The early analytic tradition transformed the study of meaning and the foundations of mathematics.",
+      "refs": [
+        "https://plato.stanford.edu/entries/frege/",
+        "https://plato.stanford.edu/entries/wittgenstein/"
+      ]
+    },
+    "util": {
+      "id": "util",
+      "x": 1084,
+      "y": 699,
+      "ink": "slate",
+      "label": "Utilitarianism",
+      "date": "1789–1860s",
+      "people": "Jeremy Bentham · John Stuart Mill · Henry Sidgwick",
+      "desc": "Consider the effects of a decision on everyone affected. Mill revised Bentham’s account by asking whether some pleasures are also better in kind.",
+      "refs": [
+        "https://plato.stanford.edu/entries/utilitarianism-history/",
+        "https://plato.stanford.edu/entries/mill/"
+      ]
+    },
+    "phen": {
+      "id": "phen",
+      "x": 1236,
+      "y": 510,
+      "ink": "blue",
+      "label": "Phenomenology",
+      "date": "1900–1945",
+      "people": "Edmund Husserl · Martin Heidegger · Maurice Merleau-Ponty",
+      "desc": "Start with how the world appears in lived experience. Later phenomenologists emphasized the body, practical activity and our encounters with others.",
+      "refs": [
+        "https://plato.stanford.edu/entries/phenomenology/"
+      ]
+    },
+    "exist": {
+      "id": "exist",
+      "x": 1359,
+      "y": 488,
+      "ink": "blue",
+      "label": "Existentialism",
+      "date": "1940s",
+      "people": "Jean-Paul Sartre · Simone de Beauvoir",
+      "desc": "People help shape who they become through choices. Beauvoir asked what that freedom involves when social conditions make some lives much harder to choose.",
+      "refs": [
+        "https://plato.stanford.edu/entries/existentialism/"
+      ]
+    },
+    "crit": {
+      "id": "crit",
+      "x": 1314,
+      "y": 385,
+      "ink": "red",
+      "label": "Critical theory",
+      "date": "1930s onward",
+      "people": "Max Horkheimer · Theodor Adorno · Jürgen Habermas",
+      "desc": "How does domination persist even in leisure and public culture? Frankfurt School thinkers extended the critique of capitalism to entertainment, psychology and communication.",
+      "refs": [
+        "https://plato.stanford.edu/entries/critical-theory/",
+        "https://plato.stanford.edu/entries/habermas/"
+      ]
+    },
+    "gene": {
+      "id": "gene",
+      "x": 1289,
+      "y": 291,
+      "ink": "red",
+      "label": "Post-structuralism",
+      "date": "1960s onward",
+      "people": "Michel Foucault · Judith Butler",
+      "desc": "Foucault traced the institutional history of apparently natural categories. Butler investigated how repeated practices and power shape gender and identity.",
+      "refs": [
+        "https://plato.stanford.edu/entries/foucault/",
+        "https://plato.stanford.edu/entries/feminism-metaphysics/"
+      ]
+    },
+    "fan": {
+      "id": "fan",
+      "x": 1392,
+      "y": 455,
+      "ink": "red",
+      "label": "Anticolonialism",
+      "date": "1950s–1960s",
+      "people": "Frantz Fanon · Aimé Césaire",
+      "desc": "Fanon investigated how colonial power changes the way people inhabit their bodies and see themselves. Liberation, for him, had to reach deep into lived experience.",
+      "refs": [
+        "https://plato.stanford.edu/entries/frantz-fanon/"
+      ]
+    },
+    "post": {
+      "id": "post",
+      "x": 1434,
+      "y": 268,
+      "ink": "red",
+      "label": "Postcolonial theory",
+      "date": "1978 onward",
+      "people": "Edward Said · Homi K. Bhabha",
+      "desc": "How did accounts of other cultures help sustain imperial power? Said studied the authority of European scholarship. Bhabha explored the instability of colonial identities.",
+      "refs": [
+        "https://plato.stanford.edu/entries/colonialism/",
+        "https://plato.stanford.edu/entries/frantz-fanon/"
+      ]
+    },
+    "pos": {
+      "id": "pos",
+      "x": 1300,
+      "y": 598,
+      "ink": "blue",
+      "label": "Logical empiricism",
+      "date": "1920s–1930s",
+      "people": "Rudolf Carnap · Moritz Schlick · Otto Neurath",
+      "desc": "The Vienna Circle explored the relation between meaning, logic and empirical testing. Its members never settled on a single test for meaningful speech.",
+      "refs": [
+        "https://plato.stanford.edu/entries/vienna-circle/"
+      ]
+    },
+    "quine": {
+      "id": "quine",
+      "x": 1458,
+      "y": 590,
+      "ink": "blue",
+      "label": "Holism",
+      "date": "1951 onward",
+      "people": "W. V. O. Quine",
+      "desc": "An observation can challenge more than one belief. Quine held that our claims face experience together, as a network whose parts can be revised in different ways.",
+      "refs": [
+        "https://plato.stanford.edu/entries/quine/"
+      ]
+    },
+    "raw": {
+      "id": "raw",
+      "x": 1280,
+      "y": 714,
+      "ink": "slate",
+      "label": "Justice as fairness",
+      "date": "1971",
+      "people": "John Rawls",
+      "desc": "Which social rules would you accept without knowing your future position? Rawls revived contract theory to protect equal liberties and improve the prospects of those worst off.",
+      "refs": [
+        "https://plato.stanford.edu/entries/rawls/"
+      ]
+    },
+    "cap": {
+      "id": "cap",
+      "x": 1441,
+      "y": 682,
+      "ink": "slate",
+      "label": "Capabilities",
+      "date": "1979–present",
+      "people": "Amartya Sen · Martha Nussbaum",
+      "desc": "Equal resources can leave people with very different opportunities. The capability approach evaluates the freedoms people actually have to live lives they value.",
+      "refs": [
+        "https://plato.stanford.edu/entries/capability-approach/"
+      ]
+    },
+    "animal": {
+      "id": "animal",
+      "x": 1426,
+      "y": 781,
+      "ink": "slate",
+      "label": "Animal ethics",
+      "date": "1970s–present",
+      "people": "Peter Singer · Tom Regan",
+      "desc": "Singer asked how the interests of beings capable of suffering should count in moral decisions. Regan developed a rival account centered on animal rights.",
+      "refs": [
+        "https://plato.stanford.edu/entries/moral-animal/"
+      ]
+    },
+    "ai": {
+      "id": "ai",
+      "x": 1445,
+      "y": 61,
+      "ink": "jade",
+      "label": "AI ethics",
+      "date": "2016–present",
+      "people": "Shannon Vallor",
+      "desc": "What habits does repeated use of technology encourage? Vallor brings three traditions of virtue ethics to questions about the human judgment we need when relying on AI.",
+      "refs": [
+        "https://www.research.ed.ac.uk/en/publications/twenty-first-century-virtue-living-well-with-emerging-technologie/",
+        "https://efi.ed.ac.uk/the-ai-mirror-how-to-reclaim-our-humanity-in-an-age-of-machine-thinking/"
+      ]
+    }
+  },
+  "edges": [
+    {
+      "id": 0,
+      "a": "ru",
+      "b": "neo",
+      "kind": "b",
+      "extra": false,
+      "people": "Confucius and Mencius → Zhu Xi",
+      "desc": "Zhu Xi made their works central to the Four Books and read them together as guides to moral cultivation.",
+      "url": "https://plato.stanford.edu/entries/mencius/",
+      "via": [
+        [
+          370,
+          86
+        ]
+      ]
+    },
+    {
+      "id": 1,
+      "a": "ru",
+      "b": "ru",
+      "kind": "c",
+      "extra": false,
+      "people": "Mencius → Xunzi",
+      "desc": "Xunzi disputed the claim that human nature is good. He placed more weight on the power of ritual and teaching to transform desire.",
+      "url": "https://plato.stanford.edu/entries/xunzi/",
+      "via": []
+    },
+    {
+      "id": 2,
+      "a": "neo",
+      "b": "wang",
+      "kind": "c",
+      "extra": false,
+      "people": "Zhu Xi → Wang Yangming",
+      "desc": "Wang learned from Zhu’s commentaries but questioned the emphasis he saw there on external investigation. He argued that knowing and acting form a unity.",
+      "url": "https://plato.stanford.edu/entries/wang-yangming/",
+      "via": []
+    },
+    {
+      "id": 3,
+      "a": "neo",
+      "b": "neo",
+      "kind": "b",
+      "extra": false,
+      "people": "Zhu Xi → Yi Hwang and Yi I",
+      "desc": "In Korea, two readers of Zhu Xi developed rival accounts of how our emotions express moral principles.",
+      "url": "https://plato.stanford.edu/entries/korean-confucianism/",
+      "via": []
+    },
+    {
+      "id": 4,
+      "a": "dao",
+      "b": "chan",
+      "kind": "m",
+      "extra": false,
+      "people": "Daoist texts → Chinese Chan",
+      "desc": "Chinese Buddhists drew on a local vocabulary of spontaneity and naturalness. The extent of specifically Daoist influence remains debated.",
+      "url": "https://plato.stanford.edu/entries/buddhism-chan/",
+      "via": [
+        [
+          382,
+          127
+        ],
+        [
+          543,
+          119
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "a": "bud",
+      "b": "mad",
+      "kind": "m",
+      "extra": false,
+      "people": "The Buddha’s teachings → Nāgārjuna",
+      "desc": "Nāgārjuna extended the Buddhist critique of a permanent self to all things. Nothing has an independent essence.",
+      "url": "https://plato.stanford.edu/entries/nagarjuna/",
+      "via": []
+    },
+    {
+      "id": 6,
+      "a": "bud",
+      "b": "yog",
+      "kind": "m",
+      "extra": false,
+      "people": "Early Buddhist analysis → Vasubandhu",
+      "desc": "Buddhist analyses of mental events passed through the Abhidharma schools. Vasubandhu took them up in examining how experience presents a world.",
+      "url": "https://plato.stanford.edu/entries/mind-indian-buddhism/",
+      "via": []
+    },
+    {
+      "id": 7,
+      "a": "mad",
+      "b": "hua",
+      "kind": "b",
+      "extra": false,
+      "people": "Nāgārjuna’s school → Huayan thinkers",
+      "desc": "Huayan writers recast Madhyamaka accounts of emptiness in terms of the dependence of each thing on all others.",
+      "url": "https://plato.stanford.edu/entries/buddhism-huayan/",
+      "via": []
+    },
+    {
+      "id": 8,
+      "a": "yog",
+      "b": "hua",
+      "kind": "b",
+      "extra": false,
+      "people": "Yogācāra → Fazang and his peers",
+      "desc": "Huayan philosophers put analyses of consciousness into conversation with teachings about emptiness and the Flower Garland Sūtra.",
+      "url": "https://plato.stanford.edu/entries/buddhism-huayan/",
+      "via": []
+    },
+    {
+      "id": 9,
+      "a": "hua",
+      "b": "neo",
+      "kind": "m",
+      "extra": false,
+      "people": "Huayan thought → Song Confucians",
+      "desc": "Huayan discussions of pattern and particular things entered Neo-Confucian debates about li, even as Confucian writers criticized Buddhism.",
+      "url": "https://plato.stanford.edu/entries/buddhism-huayan/",
+      "via": []
+    },
+    {
+      "id": 10,
+      "a": "hua",
+      "b": "chan",
+      "kind": "b",
+      "extra": false,
+      "people": "Huayan thinkers → later Chan",
+      "desc": "Figures such as Zongmi worked across both traditions. Huayan accounts of the relation of one thing to all others informed later Chan teaching.",
+      "url": "https://plato.stanford.edu/entries/buddhism-huayan/",
+      "via": []
+    },
+    {
+      "id": 11,
+      "a": "hua",
+      "b": "hua",
+      "kind": "b",
+      "extra": false,
+      "people": "Wŏnhyo → Fazang and Zongmi",
+      "desc": "The Korean philosopher’s writings on the Awakening of Faith reached China and shaped the readings of both Huayan philosophers.",
+      "url": "https://plato.stanford.edu/entries/korean-buddhism/",
+      "via": []
+    },
+    {
+      "id": 12,
+      "a": "bud",
+      "b": "chan",
+      "kind": "m",
+      "extra": true,
+      "people": "Indian Buddhist traditions → Chinese Chan",
+      "desc": "Meditative practice and Mahāyāna teachings traveled to China over centuries. Chan developed in this setting and later spread to neighboring regions.",
+      "url": "https://plato.stanford.edu/entries/buddhism-chan/",
+      "via": [
+        [
+          314,
+          225
+        ],
+        [
+          528,
+          224
+        ]
+      ]
+    },
+    {
+      "id": 13,
+      "a": "chan",
+      "b": "chan",
+      "kind": "b",
+      "extra": false,
+      "people": "Rujing → Dōgen",
+      "desc": "Dōgen studied with Rujing in China. In Japan he articulated the unity of practice and awakening in seated meditation.",
+      "url": "https://www.sotozen.com/eng/library/denkoroku/pdf/CHAPTER_FIFTY.pdf#page=1",
+      "via": []
+    },
+    {
+      "id": 14,
+      "a": "chan",
+      "b": "kyoto",
+      "kind": "m",
+      "extra": false,
+      "people": "Zen teachers → Nishida Kitarō",
+      "desc": "Nishida trained in Zen. His philosophical account of experience also draws on Western thinkers, so the Kyoto School cannot be equated with Zen.",
+      "url": "https://plato.stanford.edu/entries/nishida-kitaro/",
+      "via": [
+        [
+          948,
+          95
+        ],
+        [
+          1092,
+          108
+        ]
+      ]
+    },
+    {
+      "id": 15,
+      "a": "prag",
+      "b": "kyoto",
+      "kind": "b",
+      "extra": false,
+      "people": "William James → Nishida Kitarō",
+      "desc": "Nishida adapted James’s idea of pure experience to explore awareness before it divides into observer and observed.",
+      "url": "https://plato.stanford.edu/entries/nishida-kitaro/",
+      "via": []
+    },
+    {
+      "id": 16,
+      "a": "upa",
+      "b": "ved",
+      "kind": "b",
+      "extra": false,
+      "people": "Upaniṣadic dialogues → Śaṅkara",
+      "desc": "In his commentaries Śaṅkara read the Upaniṣads as teaching an ultimate identity between the self and brahman.",
+      "url": "https://plato.stanford.edu/entries/shankara/",
+      "via": [
+        [
+          294,
+          277
+        ]
+      ]
+    },
+    {
+      "id": 17,
+      "a": "gita",
+      "b": "ved",
+      "kind": "b",
+      "extra": false,
+      "people": "Bhagavad Gītā → Śaṅkara",
+      "desc": "Śaṅkara interpreted the Gītā alongside the Upaniṣads, giving knowledge a central role in liberation.",
+      "url": "https://plato.stanford.edu/entries/shankara/",
+      "via": []
+    },
+    {
+      "id": 18,
+      "a": "ved",
+      "b": "ved",
+      "kind": "c",
+      "extra": false,
+      "people": "Śaṅkara’s Advaita → Rāmānuja",
+      "desc": "Rāmānuja challenged the Advaita interpretation. For him individual souls remain real within a divine unity.",
+      "url": "https://iep.utm.edu/ramanuja/",
+      "via": []
+    },
+    {
+      "id": 19,
+      "a": "upa",
+      "b": "pess",
+      "kind": "m",
+      "extra": true,
+      "people": "Upaniṣads → Schopenhauer",
+      "desc": "Dārā Shikōh’s Persian translation became the basis for a Latin version that Schopenhauer read in 1814. It became a source of inspiration as he developed his own philosophy.",
+      "url": "https://plato.stanford.edu/entries/schopenhauer/",
+      "via": [
+        [
+          334,
+          354
+        ],
+        [
+          580,
+          339
+        ],
+        [
+          857,
+          343
+        ]
+      ]
+    },
+    {
+      "id": 20,
+      "a": "gita",
+      "b": "gandhi",
+      "kind": "m",
+      "extra": false,
+      "people": "Bhagavad Gītā → Gandhi",
+      "desc": "Gandhi acknowledged that his reading of the Gītā as a call to nonviolence departed from familiar interpretations of its battlefield setting.",
+      "url": "https://www.mkgandhi.org/swmgandhi/chap02.php",
+      "via": [
+        [
+          504,
+          246
+        ],
+        [
+          837,
+          250
+        ],
+        [
+          1114,
+          209
+        ]
+      ]
+    },
+    {
+      "id": 21,
+      "a": "gandhi",
+      "b": "king",
+      "kind": "b",
+      "extra": false,
+      "people": "Gandhi → Martin Luther King Jr.",
+      "desc": "King credited Gandhi with showing how Christian love could become a practical method of organized resistance to injustice.",
+      "url": "https://kinginstitute.stanford.edu/king-papers/documents/my-pilgrimage-nonviolence",
+      "via": []
+    },
+    {
+      "id": 22,
+      "a": "prag",
+      "b": "amb",
+      "kind": "b",
+      "extra": false,
+      "people": "John Dewey → B. R. Ambedkar",
+      "desc": "Ambedkar studied with Dewey at Columbia. He used Dewey’s ideas about democracy and education to argue against caste hierarchy.",
+      "url": "https://ccnmtl.columbia.edu/projects/mmt/ambedkar/web/individuals/6852.html",
+      "via": []
+    },
+    {
+      "id": 23,
+      "a": "bud",
+      "b": "amb",
+      "kind": "m",
+      "extra": true,
+      "people": "The Buddha’s teachings → Ambedkar",
+      "desc": "Ambedkar reinterpreted Buddhism as a democratic tradition of social reform. His account drew on several Buddhist sources as well as modern political thought.",
+      "url": "https://docs.lib.purdue.edu/eandc/vol34/iss1/art5/",
+      "via": [
+        [
+          331,
+          221
+        ],
+        [
+          527,
+          204
+        ],
+        [
+          690,
+          174
+        ],
+        [
+          978,
+          112
+        ],
+        [
+          1207,
+          111
+        ]
+      ]
+    },
+    {
+      "id": 24,
+      "a": "soc",
+      "b": "pla",
+      "kind": "b",
+      "extra": false,
+      "people": "Socrates → Plato",
+      "desc": "Plato knew Socrates and made him a central speaker in his dialogues. The literary character also carries arguments that may be Plato’s own.",
+      "url": "https://plato.stanford.edu/entries/plato/",
+      "via": []
+    },
+    {
+      "id": 25,
+      "a": "soc",
+      "b": "cyn",
+      "kind": "m",
+      "extra": false,
+      "people": "Socratic example → the Cynics",
+      "desc": "Cynics saw Socrates’ indifference to wealth as a model. The traditional succession through Antisthenes to Diogenes is historically uncertain.",
+      "url": "https://iep.utm.edu/cynics/",
+      "via": []
+    },
+    {
+      "id": 26,
+      "a": "pla",
+      "b": "ari",
+      "kind": "b",
+      "extra": false,
+      "people": "Plato → Aristotle",
+      "desc": "Aristotle spent about twenty years at Plato’s Academy. He took up Plato’s questions about knowledge and form while rejecting key parts of the theory of separate Forms.",
+      "url": "https://plato.stanford.edu/entries/aristotle/",
+      "via": []
+    },
+    {
+      "id": 27,
+      "a": "pla",
+      "b": "plot",
+      "kind": "m",
+      "extra": false,
+      "people": "Plato → Plotinus",
+      "desc": "Plotinus read Plato’s Form of the Good as the One, the ultimate source of everything that exists.",
+      "url": "https://plato.stanford.edu/entries/plotinus/",
+      "via": []
+    },
+    {
+      "id": 28,
+      "a": "pla",
+      "b": "fal",
+      "kind": "m",
+      "extra": true,
+      "people": "Plato → al-Fārābī",
+      "desc": "Al-Fārābī adapted the philosopher-ruler of the Republic to a society guided by prophecy. His access to the complete text is uncertain.",
+      "url": "https://plato.stanford.edu/entries/al-farabi/",
+      "via": [
+        [
+          357,
+          448
+        ]
+      ]
+    },
+    {
+      "id": 29,
+      "a": "plot",
+      "b": "aug",
+      "kind": "m",
+      "extra": false,
+      "people": "Plotinus and Porphyry → Augustine",
+      "desc": "Latin translations of Platonist writings helped Augustine conceive of immaterial reality. Scholars disagree over exactly which texts he read in 386.",
+      "url": "https://plato.stanford.edu/entries/augustine/",
+      "via": []
+    },
+    {
+      "id": 30,
+      "a": "plot",
+      "b": "fal",
+      "kind": "m",
+      "extra": false,
+      "people": "Plotinus → al-Kindī’s circle",
+      "desc": "Translators adapted passages of the Enneads into Arabic under the title Theology of Aristotle. The work was actually based on Plotinus.",
+      "url": "https://plato.stanford.edu/entries/theology-aristotle/",
+      "via": []
+    },
+    {
+      "id": 31,
+      "a": "ari",
+      "b": "fal",
+      "kind": "m",
+      "extra": false,
+      "people": "Aristotle → Avicenna",
+      "desc": "Avicenna read Aristotle’s Metaphysics with help from al-Fārābī and developed a new account of the difference between a thing’s essence and its existence.",
+      "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/",
+      "via": []
+    },
+    {
+      "id": 32,
+      "a": "fal",
+      "b": "fal",
+      "kind": "b",
+      "extra": false,
+      "people": "Al-Fārābī → Avicenna",
+      "desc": "Avicenna developed the view that metaphysics studies being in general. Within that inquiry the existence of God must be demonstrated.",
+      "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/",
+      "via": []
+    },
+    {
+      "id": 33,
+      "a": "ari",
+      "b": "rush",
+      "kind": "b",
+      "extra": false,
+      "people": "Aristotle → Averroes",
+      "desc": "Commenting on Aristotle’s On the Soul, Averroes argued that human beings share one receptive intellect.",
+      "url": "https://plato.stanford.edu/entries/arabic-islamic-influence/",
+      "via": [
+        [
+          463,
+          514
+        ]
+      ]
+    },
+    {
+      "id": 34,
+      "a": "fal",
+      "b": "rush",
+      "kind": "c",
+      "extra": false,
+      "people": "Avicenna → al-Ghazālī → Averroes",
+      "desc": "Al-Ghazālī criticized claims about natural necessity in the philosophy of his predecessors. Averroes answered him in The Incoherence of the Incoherence.",
+      "url": "https://plato.stanford.edu/entries/arabic-islamic-causation/",
+      "via": []
+    },
+    {
+      "id": 35,
+      "a": "fal",
+      "b": "mai",
+      "kind": "b",
+      "extra": false,
+      "people": "Al-Fārābī → Maimonides",
+      "desc": "Maimonides drew on al-Fārābī’s explanation of how the same source of understanding makes ordinary knowledge and prophecy possible.",
+      "url": "https://plato.stanford.edu/entries/maimonides-islamic/",
+      "via": []
+    },
+    {
+      "id": 36,
+      "a": "aug",
+      "b": "aqui",
+      "kind": "b",
+      "extra": false,
+      "people": "Augustine → Thomas Aquinas",
+      "desc": "Aquinas developed Augustine’s treatment of the will, identifying the faculty of free choice with the will itself.",
+      "url": "https://plato.stanford.edu/entries/aquinas/",
+      "via": []
+    },
+    {
+      "id": 37,
+      "a": "ari",
+      "b": "aqui",
+      "kind": "m",
+      "extra": true,
+      "people": "Aristotle → Thomas Aquinas",
+      "desc": "Aquinas took his account of knowledge through explanatory demonstration from Aristotle’s Posterior Analytics.",
+      "url": "https://plato.stanford.edu/entries/aquinas/",
+      "via": [
+        [
+          405,
+          430
+        ],
+        [
+          604,
+          392
+        ]
+      ]
+    },
+    {
+      "id": 38,
+      "a": "fal",
+      "b": "aqui",
+      "kind": "b",
+      "extra": false,
+      "people": "Avicenna → Thomas Aquinas",
+      "desc": "Aquinas adopted and revised Avicenna’s distinction between what something is and the fact that it exists.",
+      "url": "https://plato.stanford.edu/entries/arabic-islamic-influence/",
+      "via": [
+        [
+          628,
+          387
+        ]
+      ]
+    },
+    {
+      "id": 39,
+      "a": "mai",
+      "b": "aqui",
+      "kind": "c",
+      "extra": false,
+      "people": "Maimonides → Thomas Aquinas",
+      "desc": "Aquinas questioned the view he attributed to Rabbi Moses that descriptions of God mainly exclude imperfections. He defended a positive, analogical use of language.",
+      "url": "https://www.newadvent.org/summa/1013.htm#article2",
+      "via": []
+    },
+    {
+      "id": 40,
+      "a": "rush",
+      "b": "aqui",
+      "kind": "c",
+      "extra": false,
+      "people": "Averroes → Thomas Aquinas",
+      "desc": "Aquinas rejected the idea that all humans share one receptive intellect. How could it explain that each particular person thinks?",
+      "url": "https://plato.stanford.edu/entries/arabic-islamic-influence/",
+      "via": []
+    },
+    {
+      "id": 41,
+      "a": "cyn",
+      "b": "stoa",
+      "kind": "b",
+      "extra": false,
+      "people": "Crates → Zeno of Citium",
+      "desc": "Zeno studied with the Cynic Crates before founding the Stoa. The Stoics retained the conviction that virtue alone can make a life good.",
+      "url": "https://plato.stanford.edu/entries/stoicism/",
+      "via": []
+    },
+    {
+      "id": 42,
+      "a": "soc",
+      "b": "stoa",
+      "kind": "m",
+      "extra": true,
+      "people": "Socratic dialogues → Zeno of Citium",
+      "desc": "Zeno was a devoted reader of Socratic dialogues and drew on several Socratic schools in developing Stoic ethics.",
+      "url": "https://plato.stanford.edu/entries/stoicism/",
+      "via": [
+        [
+          221,
+          600
+        ]
+      ]
+    },
+    {
+      "id": 43,
+      "a": "par",
+      "b": "atom",
+      "kind": "c",
+      "extra": false,
+      "people": "Parmenides → Leucippus and Democritus",
+      "desc": "The atomists offered a solution to the Eleatic puzzle about change. Atoms persist while new arrangements arise as they move through empty space.",
+      "url": "https://plato.stanford.edu/entries/atomism-ancient/",
+      "via": []
+    },
+    {
+      "id": 44,
+      "a": "atom",
+      "b": "epic",
+      "kind": "b",
+      "extra": false,
+      "people": "Democritus → Epicurus",
+      "desc": "Epicurus adopted a world of atoms and void, revising earlier atomism to address objections and explain human freedom.",
+      "url": "https://plato.stanford.edu/entries/epicurus/",
+      "via": []
+    },
+    {
+      "id": 45,
+      "a": "epic",
+      "b": "science",
+      "kind": "m",
+      "extra": false,
+      "people": "Epicurus → Pierre Gassendi",
+      "desc": "Gassendi revived Epicurean atomism while adapting it to a Christian account in which God created the atoms.",
+      "url": "https://plato.stanford.edu/entries/gassendi/",
+      "via": [
+        [
+          605,
+          702
+        ]
+      ]
+    },
+    {
+      "id": 46,
+      "a": "pyrr",
+      "b": "skept",
+      "kind": "m",
+      "extra": false,
+      "people": "Sextus Empiricus → Montaigne",
+      "desc": "Reading Sextus in the 1570s transformed Montaigne’s use of doubt. His essays set competing views against one another to check overconfidence.",
+      "url": "https://plato.stanford.edu/entries/montaigne/",
+      "via": [
+        [
+          620,
+          682
+        ]
+      ]
+    },
+    {
+      "id": 47,
+      "a": "stoa",
+      "b": "rat",
+      "kind": "m",
+      "extra": false,
+      "people": "Stoicism → Spinoza",
+      "desc": "Spinoza drew on Stoic ethics in developing an account of how understanding the causes of emotions can change our relation to them.",
+      "url": "https://plato.stanford.edu/entries/spinoza/",
+      "via": [
+        [
+          599,
+          593
+        ],
+        [
+          760,
+          543
+        ]
+      ]
+    },
+    {
+      "id": 48,
+      "a": "aqui",
+      "b": "rat",
+      "kind": "c",
+      "extra": false,
+      "people": "Scholastic Aristotelianism → Descartes",
+      "desc": "Descartes learned Aristotle through Jesuit textbooks and commentaries. He built a new method and account of nature in critical engagement with that education.",
+      "url": "https://plato.stanford.edu/entries/descartes/",
+      "via": []
+    },
+    {
+      "id": 49,
+      "a": "skept",
+      "b": "rat",
+      "kind": "m",
+      "extra": true,
+      "people": "Montaigne → Descartes",
+      "desc": "Scholars have traced connections between Montaigne’s doubts and Cartesian inquiry. The extent of direct borrowing remains uncertain.",
+      "url": "https://plato.stanford.edu/entries/montaigne/",
+      "via": []
+    },
+    {
+      "id": 50,
+      "a": "science",
+      "b": "emp",
+      "kind": "b",
+      "extra": false,
+      "people": "Francis Bacon and Robert Boyle → Locke",
+      "desc": "Locke adopted Bacon’s practice of assembling natural histories and learned from Boyle’s experimental work on the properties of matter.",
+      "url": "https://plato.stanford.edu/entries/locke/",
+      "via": []
+    },
+    {
+      "id": 51,
+      "a": "rat",
+      "b": "rat",
+      "kind": "b",
+      "extra": false,
+      "people": "Descartes → Spinoza",
+      "desc": "Spinoza published an exposition of Descartes’s work, then used Cartesian concepts to argue that mind and body are attributes of one substance.",
+      "url": "https://plato.stanford.edu/entries/spinoza/",
+      "via": []
+    },
+    {
+      "id": 52,
+      "a": "rat",
+      "b": "rat",
+      "kind": "c",
+      "extra": false,
+      "people": "Descartes → Elisabeth of Bohemia",
+      "desc": "Elisabeth pressed Descartes to explain how an immaterial mind could move a physical body. Their correspondence challenged him to clarify his dualism.",
+      "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/",
+      "via": []
+    },
+    {
+      "id": 53,
+      "a": "rat",
+      "b": "emp",
+      "kind": "c",
+      "extra": false,
+      "people": "René Descartes → John Locke",
+      "desc": "Locke admired Descartes’s break with scholastic teaching yet questioned the claim that ideas could be innate. His alternative starts from experience.",
+      "url": "https://plato.stanford.edu/entries/locke/",
+      "via": []
+    },
+    {
+      "id": 54,
+      "a": "emp",
+      "b": "emp",
+      "kind": "b",
+      "extra": false,
+      "people": "Locke → Berkeley and Hume",
+      "desc": "Berkeley questioned the need for a material substance behind our ideas. Hume extended the experimental study of the mind to belief, custom and causation.",
+      "url": "https://plato.stanford.edu/entries/hume/",
+      "via": []
+    },
+    {
+      "id": 55,
+      "a": "rat",
+      "b": "kant",
+      "kind": "b",
+      "extra": false,
+      "people": "Leibniz and Wolff → Kant",
+      "desc": "Kant inherited the rationalist ambition to explain necessary truths. He set new limits on what human reason can know independently of experience.",
+      "url": "https://plato.stanford.edu/entries/kant/",
+      "via": []
+    },
+    {
+      "id": 56,
+      "a": "emp",
+      "b": "kant",
+      "kind": "b",
+      "extra": false,
+      "people": "David Hume → Immanuel Kant",
+      "desc": "Hume argued that habit grounds our expectation of causes. Kant asked whether the concept of causality is a condition for having coherent experience in the first place.",
+      "url": "https://plato.stanford.edu/entries/kant/",
+      "via": []
+    },
+    {
+      "id": 57,
+      "a": "con",
+      "b": "con",
+      "kind": "c",
+      "extra": false,
+      "people": "Hobbes and Locke → Rousseau",
+      "desc": "Rousseau reworked earlier social contract theories around a new question. How can citizens be free while obeying laws they give themselves?",
+      "url": "https://plato.stanford.edu/entries/rousseau/",
+      "via": []
+    },
+    {
+      "id": 58,
+      "a": "con",
+      "b": "kant",
+      "kind": "b",
+      "extra": true,
+      "people": "Jean-Jacques Rousseau → Kant",
+      "desc": "Rousseau’s work on freedom and human worth profoundly affected Kant’s account of autonomy and moral dignity.",
+      "url": "https://plato.stanford.edu/entries/kant/",
+      "via": []
+    },
+    {
+      "id": 59,
+      "a": "kant",
+      "b": "heg",
+      "kind": "b",
+      "extra": false,
+      "people": "Kant → Hegel",
+      "desc": "Hegel recast Kant’s account of freedom, arguing that freedom becomes real through recognition and the institutions of social life.",
+      "url": "https://plato.stanford.edu/entries/hegel-social-political/",
+      "via": []
+    },
+    {
+      "id": 60,
+      "a": "kant",
+      "b": "pess",
+      "kind": "b",
+      "extra": false,
+      "people": "Kant → Schopenhauer",
+      "desc": "Schopenhauer took up Kant’s distinction between appearances and things in themselves. He identified the inner reality we encounter in our own bodies with will.",
+      "url": "https://plato.stanford.edu/entries/schopenhauer/",
+      "via": []
+    },
+    {
+      "id": 61,
+      "a": "pess",
+      "b": "nie",
+      "kind": "c",
+      "extra": false,
+      "people": "Schopenhauer → Nietzsche",
+      "desc": "Schopenhauer inspired the young Nietzsche. Nietzsche later attacked the idea that renouncing desire provides an ideal response to suffering.",
+      "url": "https://plato.stanford.edu/entries/nietzsche/",
+      "via": []
+    },
+    {
+      "id": 62,
+      "a": "nie",
+      "b": "gene",
+      "kind": "b",
+      "extra": false,
+      "people": "Nietzsche → Michel Foucault",
+      "desc": "Foucault adapted Nietzsche’s genealogy to trace how contingent struggles produced apparently natural practices such as the modern prison.",
+      "url": "https://plato.stanford.edu/entries/foucault/",
+      "via": []
+    },
+    {
+      "id": 63,
+      "a": "gene",
+      "b": "gene",
+      "kind": "b",
+      "extra": false,
+      "people": "Foucault → Judith Butler",
+      "desc": "Butler extended Foucault’s analysis of how power shapes subjects to the ways repeated social practices produce gender identities.",
+      "url": "https://plato.stanford.edu/entries/feminist-power/",
+      "via": []
+    },
+    {
+      "id": 64,
+      "a": "gene",
+      "b": "post",
+      "kind": "b",
+      "extra": false,
+      "people": "Foucault → Edward Said",
+      "desc": "Said used Foucault’s analysis of discourse to study how European scholarship about the Middle East could exercise political power.",
+      "url": "https://plato.stanford.edu/entries/colonialism/",
+      "via": []
+    },
+    {
+      "id": 65,
+      "a": "heg",
+      "b": "marx",
+      "kind": "b",
+      "extra": false,
+      "people": "Hegel → Marx",
+      "desc": "Marx retained an interest in historical contradictions but emphasized material production and struggles between classes.",
+      "url": "https://plato.stanford.edu/entries/marx/",
+      "via": []
+    },
+    {
+      "id": 66,
+      "a": "marx",
+      "b": "crit",
+      "kind": "b",
+      "extra": false,
+      "people": "Marx → Horkheimer and Adorno",
+      "desc": "The Frankfurt School extended the critique of capitalism into studies of mass entertainment, psychology and the formation of desire.",
+      "url": "https://plato.stanford.edu/entries/critical-theory/",
+      "via": []
+    },
+    {
+      "id": 67,
+      "a": "crit",
+      "b": "crit",
+      "kind": "b",
+      "extra": false,
+      "people": "Theodor Adorno → Jürgen Habermas",
+      "desc": "A former assistant to Adorno, Habermas redirected critical theory toward communication and the conditions for democratic dialogue.",
+      "url": "https://plato.stanford.edu/entries/habermas/",
+      "via": []
+    },
+    {
+      "id": 68,
+      "a": "heg",
+      "b": "fan",
+      "kind": "b",
+      "extra": true,
+      "people": "Hegel → Frantz Fanon",
+      "desc": "Fanon reworked Hegel’s struggle for recognition to examine racial hierarchy and the unequal relation between colonizer and colonized.",
+      "url": "https://plato.stanford.edu/entries/frantz-fanon/",
+      "via": [
+        [
+          1250,
+          437
+        ]
+      ]
+    },
+    {
+      "id": 69,
+      "a": "exist",
+      "b": "fan",
+      "kind": "b",
+      "extra": false,
+      "people": "Jean-Paul Sartre → Frantz Fanon",
+      "desc": "Fanon adapted Sartre’s account of the gaze to show how white observers can impose a racial identity on a Black person.",
+      "url": "https://plato.stanford.edu/entries/frantz-fanon/",
+      "via": []
+    },
+    {
+      "id": 70,
+      "a": "fan",
+      "b": "fan",
+      "kind": "c",
+      "extra": false,
+      "people": "Aimé Césaire → Frantz Fanon",
+      "desc": "Fanon valued Négritude’s capacity to change Black self-perception while questioning whether a Black identity has a fixed essence.",
+      "url": "https://plato.stanford.edu/entries/frantz-fanon/",
+      "via": []
+    },
+    {
+      "id": 71,
+      "a": "fan",
+      "b": "post",
+      "kind": "b",
+      "extra": false,
+      "people": "Fanon → Homi K. Bhabha",
+      "desc": "Bhabha drew on Fanon’s analysis of the divided colonial subject in developing his own account of cultural hybridity.",
+      "url": "https://plato.stanford.edu/entries/frantz-fanon/",
+      "via": []
+    },
+    {
+      "id": 72,
+      "a": "kant",
+      "b": "prag",
+      "kind": "c",
+      "extra": false,
+      "people": "Kant → Charles S. Peirce",
+      "desc": "Peirce’s intensive study of Kant and dissatisfaction with Kant’s logic helped motivate a new program of logical inquiry.",
+      "url": "https://plato.stanford.edu/entries/peirce/",
+      "via": [
+        [
+          1001,
+          291
+        ]
+      ]
+    },
+    {
+      "id": 73,
+      "a": "prag",
+      "b": "prag",
+      "kind": "b",
+      "extra": false,
+      "people": "Peirce → James → Dewey",
+      "desc": "James brought Peirce’s practical test of meaning to a wider public. Dewey connected the pragmatic method to education and shared problem-solving.",
+      "url": "https://plato.stanford.edu/entries/pragmatism/",
+      "via": []
+    },
+    {
+      "id": 74,
+      "a": "prag",
+      "b": "prag",
+      "kind": "b",
+      "extra": false,
+      "people": "William James → W. E. B. Du Bois",
+      "desc": "Du Bois studied with James at Harvard. He later credited pragmatism with helping him think about chance in human conduct.",
+      "url": "https://plato.stanford.edu/entries/dubois/",
+      "via": []
+    },
+    {
+      "id": 75,
+      "a": "prag",
+      "b": "prag",
+      "kind": "b",
+      "extra": false,
+      "people": "John Dewey → Hu Shi",
+      "desc": "After studying with Dewey, Hu promoted an experimental approach to social questions and the interpretation of Chinese texts.",
+      "url": "https://iep.utm.edu/modern-chinese-philosophy/",
+      "via": []
+    },
+    {
+      "id": 76,
+      "a": "prag",
+      "b": "phen",
+      "kind": "b",
+      "extra": true,
+      "people": "William James → Edmund Husserl",
+      "desc": "Husserl drew on James’s account of what lies at the edge of conscious attention. This is one strand among several in phenomenology.",
+      "url": "https://plato.stanford.edu/entries/james/",
+      "via": [
+        [
+          1212,
+          244
+        ],
+        [
+          1219,
+          361
+        ]
+      ]
+    },
+    {
+      "id": 77,
+      "a": "kant",
+      "b": "phen",
+      "kind": "b",
+      "extra": false,
+      "people": "Kant → Edmund Husserl",
+      "desc": "Husserl recast Kant’s inquiry into the conditions of experience by studying how things are given to consciousness.",
+      "url": "https://plato.stanford.edu/entries/husserl/",
+      "via": []
+    },
+    {
+      "id": 78,
+      "a": "phen",
+      "b": "phen",
+      "kind": "b",
+      "extra": false,
+      "people": "Husserl → Martin Heidegger",
+      "desc": "Heidegger worked as Husserl’s assistant and taught with him. He shifted the emphasis to our practical involvement in the world.",
+      "url": "https://plato.stanford.edu/entries/heidegger/",
+      "via": []
+    },
+    {
+      "id": 79,
+      "a": "phen",
+      "b": "exist",
+      "kind": "b",
+      "extra": false,
+      "people": "Heidegger → Jean-Paul Sartre",
+      "desc": "Sartre took the idea of being in the world as a starting point for examining freedom and the situations in which we choose.",
+      "url": "https://plato.stanford.edu/entries/sartre/",
+      "via": []
+    },
+    {
+      "id": 80,
+      "a": "heg",
+      "b": "exist",
+      "kind": "b",
+      "extra": true,
+      "people": "Hegel → Simone de Beauvoir",
+      "desc": "Beauvoir used Hegel’s analysis of recognition to explain how societies make women into the Other.",
+      "url": "https://plato.stanford.edu/entries/beauvoir/",
+      "via": []
+    },
+    {
+      "id": 81,
+      "a": "exist",
+      "b": "exist",
+      "kind": "b",
+      "extra": false,
+      "people": "Simone de Beauvoir ↔ Jean-Paul Sartre",
+      "desc": "Beauvoir and Sartre spent decades reading and challenging each other’s work. Their intellectual exchange ran in both directions.",
+      "url": "https://plato.stanford.edu/entries/beauvoir/",
+      "via": []
+    },
+    {
+      "id": 82,
+      "a": "kant",
+      "b": "logic",
+      "kind": "c",
+      "extra": false,
+      "people": "Kant → Gottlob Frege",
+      "desc": "Frege challenged Kant’s account of arithmetic by trying to derive its truths from logic and definitions alone.",
+      "url": "https://plato.stanford.edu/entries/frege/",
+      "via": []
+    },
+    {
+      "id": 83,
+      "a": "logic",
+      "b": "logic",
+      "kind": "b",
+      "extra": false,
+      "people": "Frege → Russell → Wittgenstein",
+      "desc": "Russell refined Frege’s logical methods. Wittgenstein studied with Russell and reworked his account of how language represents facts.",
+      "url": "https://plato.stanford.edu/entries/wittgenstein/",
+      "via": []
+    },
+    {
+      "id": 84,
+      "a": "logic",
+      "b": "pos",
+      "kind": "b",
+      "extra": false,
+      "people": "Ludwig Wittgenstein → Rudolf Carnap",
+      "desc": "The Tractatus helped shape Carnap’s early effort to draw a line between meaningful statements and metaphysics. Wittgenstein did not join the Vienna Circle.",
+      "url": "https://plato.stanford.edu/entries/carnap/",
+      "via": []
+    },
+    {
+      "id": 85,
+      "a": "pos",
+      "b": "quine",
+      "kind": "c",
+      "extra": false,
+      "people": "Rudolf Carnap → W. V. O. Quine",
+      "desc": "Quine questioned the sharp distinction between statements true by meaning and those true because of the facts.",
+      "url": "https://plato.stanford.edu/entries/quine/",
+      "via": []
+    },
+    {
+      "id": 86,
+      "a": "emp",
+      "b": "util",
+      "kind": "b",
+      "extra": false,
+      "people": "David Hume → Jeremy Bentham",
+      "desc": "Hume’s explanation of the social usefulness of virtues helped Bentham develop utility as a standard for judging actions and laws.",
+      "url": "https://plato.stanford.edu/entries/utilitarianism-history/",
+      "via": []
+    },
+    {
+      "id": 87,
+      "a": "util",
+      "b": "util",
+      "kind": "b",
+      "extra": false,
+      "people": "Bentham → John Stuart Mill",
+      "desc": "Mill learned the principle of utility from Bentham. He later argued that pleasures differ in quality as well as amount.",
+      "url": "https://plato.stanford.edu/entries/utilitarianism-history/",
+      "via": []
+    },
+    {
+      "id": 88,
+      "a": "con",
+      "b": "raw",
+      "kind": "m",
+      "extra": false,
+      "people": "Locke, Rousseau and Kant → John Rawls",
+      "desc": "Rawls revived the social contract tradition. He asked how people would choose principles of justice without knowing their own social position.",
+      "url": "https://plato.stanford.edu/entries/rawls/",
+      "via": [
+        [
+          1117,
+          781
+        ]
+      ]
+    },
+    {
+      "id": 89,
+      "a": "kant",
+      "b": "raw",
+      "kind": "b",
+      "extra": true,
+      "people": "Kant → John Rawls",
+      "desc": "Rawls drew on Kant’s picture of people as free and equal in formulating a fair procedure for choosing principles of justice.",
+      "url": "https://plato.stanford.edu/entries/rawls/",
+      "via": [
+        [
+          1144,
+          656
+        ]
+      ]
+    },
+    {
+      "id": 90,
+      "a": "util",
+      "b": "raw",
+      "kind": "c",
+      "extra": false,
+      "people": "Henry Sidgwick → John Rawls",
+      "desc": "Rawls opposed utilitarian conclusions but learned from Sidgwick’s method of comparing rival ethical theories systematically.",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-rawls-lexicon/sidgwick-henry/06E459F9A9B3DB75E81BBD2F73A61D66",
+      "via": []
+    },
+    {
+      "id": 91,
+      "a": "raw",
+      "b": "cap",
+      "kind": "c",
+      "extra": false,
+      "people": "Rawls → Amartya Sen",
+      "desc": "Sen questioned whether an equal share of resources guarantees equal opportunities. What a person can actually do depends on circumstances such as disability or discrimination.",
+      "url": "https://plato.stanford.edu/entries/capability-approach/",
+      "via": []
+    },
+    {
+      "id": 92,
+      "a": "cap",
+      "b": "cap",
+      "kind": "b",
+      "extra": false,
+      "people": "Amartya Sen → Martha Nussbaum",
+      "desc": "Nussbaum developed a distinct version of the approach by specifying central capabilities that a just society should secure.",
+      "url": "https://plato.stanford.edu/entries/capability-approach/",
+      "via": []
+    },
+    {
+      "id": 93,
+      "a": "util",
+      "b": "animal",
+      "kind": "b",
+      "extra": false,
+      "people": "Jeremy Bentham → Peter Singer",
+      "desc": "Singer revived Bentham’s argument that the capacity for suffering matters when deciding whose interests deserve consideration.",
+      "url": "https://plato.stanford.edu/entries/moral-animal/",
+      "via": [
+        [
+          1255,
+          790
+        ]
+      ]
+    },
+    {
+      "id": 94,
+      "a": "ru",
+      "b": "ai",
+      "kind": "m",
+      "extra": false,
+      "people": "Confucian ethics → Shannon Vallor",
+      "desc": "Vallor studies the Confucian practice of learning from exemplary people to ask which habits help us use emerging technologies well.",
+      "url": "https://www.research.ed.ac.uk/en/publications/twenty-first-century-virtue-living-well-with-emerging-technologie/",
+      "via": [
+        [
+          421,
+          22
+        ],
+        [
+          1210,
+          20
+        ]
+      ]
+    },
+    {
+      "id": 95,
+      "a": "bud",
+      "b": "ai",
+      "kind": "m",
+      "extra": true,
+      "people": "Buddhist ethics → Shannon Vallor",
+      "desc": "Vallor draws on Buddhist traditions of ethical cultivation and attention when considering how technology shapes human character.",
+      "url": "https://www.research.ed.ac.uk/en/publications/twenty-first-century-virtue-living-well-with-emerging-technologie/",
+      "via": [
+        [
+          418,
+          40
+        ],
+        [
+          991,
+          34
+        ]
+      ]
+    },
+    {
+      "id": 96,
+      "a": "ari",
+      "b": "ai",
+      "kind": "m",
+      "extra": true,
+      "people": "Aristotle → Shannon Vallor",
+      "desc": "Vallor adapts the Aristotelian emphasis on practicing good judgment to a world where decisions increasingly depend on new technologies.",
+      "url": "https://www.research.ed.ac.uk/en/publications/twenty-first-century-virtue-living-well-with-emerging-technologie/",
+      "via": [
+        [
+          686,
+          256
+        ],
+        [
+          1120,
+          104
+        ]
+      ]
+    }
+  ]
+}

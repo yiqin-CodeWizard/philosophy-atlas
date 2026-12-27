@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>World philosophy · Influence map</title>
+<style>__FONT__
+__CSS__</style></head>
+<body>
+<svg id="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="glass" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.2"/><path d="m16 16 5 5"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.4"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></symbol>
+<symbol id="left" viewBox="0 0 24 24"><path d="M20 12H4l7-7m-7 7 7 7"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="M4 12H20l-7-7m7 7-7 7"/></symbol>
+<symbol id="upRight" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12H20M12 4V20"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M4 12H20"/></symbol>
+<symbol id="fit" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+<symbol id="path" viewBox="0 0 26 24"><circle cx="4" cy="6" r="2"/><circle cx="22" cy="18" r="2"/><path d="M6 6h11a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h11"/></symbol>
+</defs></svg>
+<div id="tools" role="group" aria-label="Explore the influence map">
+<button id="searchBtn" aria-label="Find a thinker or school"><svg class="ic"><use href="#glass"/></svg><span>Find a thinker or school</span><kbd>/</kbd></button>
+<p id="hint"></p>
+<button id="guideBtn" aria-label="How to read the map"><svg class="ic"><use href="#info"/></svg><span>Map guide</span></button>
+</div>
+<main id="app" aria-label="Map of philosophical influence">
+<aside id="reader" hidden tabindex="-1" aria-label="Selected school and influences"><div class="readerHead"><button id="back"><svg class="ic"><use href="#left"/></svg><span>All branches</span></button><button id="close" aria-label="Close details"><svg class="ic"><use href="#x"/></svg></button></div><div id="record"></div></aside>
+<div id="atlas">
+<div id="over" class="scroll" tabindex="0" role="region" aria-label="School map. Time runs from left to right. Use Tab to explore, Enter to select and Escape to return.">
+<div id="field">
+<div id="epochs"></div>
+<div id="space">
+<svg id="network" aria-hidden="true"></svg>
+<div id="dots"></div>
+</div>
+</div>
+</div>
+<div id="mobileView"><div id="mini"><svg id="miniSvg" viewBox="0 0 1520 828" preserveAspectRatio="none" aria-hidden="true"></svg><div id="window"></div></div><div id="periods"></div></div>
+<div id="bar">
+<div id="key"><span><svg width="33" height="14" viewBox="0 0 33 14"><path d="M0 7H33M0 4.5H33M0 9.5H33"/></svg>Influence</span><span><svg width="32" height="14" viewBox="0 0 32 14"><path stroke-width="2.4" stroke-dasharray="7 5" d="M0 7H32"/></svg>Critique</span><span><svg width="32" height="14" viewBox="0 0 32 14"><path stroke-width="2.8" stroke-linecap="round" stroke-dasharray=".1 6" d="M2 7H32"/></svg>Indirect</span></div>
+<button id="labelBtn" aria-pressed="false">All labels</button>
+<div class="zoom"><button id="out" aria-label="Zoom out" title="Zoom out"><svg class="ic"><use href="#minus"/></svg></button><button id="normal" title="Restore reading size" aria-label="Restore reading size">100%</button><button id="in" aria-label="Zoom in" title="Zoom in"><svg class="ic"><use href="#plus"/></svg></button><button id="fitBtn" aria-label="Fit whole map" title="Fit whole map"><svg class="ic"><use href="#fit"/></svg></button></div>
+</div>
+</div>
+</main>
+<div id="under"><strong><svg class="ic"><use href="#path"/></svg>Trace a path</strong><div id="trails"></div></div>
+<dialog id="search" aria-label="Find a philosopher or tradition">
+<div class="sbox"><svg class="ic"><use href="#glass"/></svg><input id="query" type="search" aria-label="Find a thinker or school" placeholder="Search thinkers and schools" autocomplete="off" spellcheck="false"><button data-dismiss aria-label="Close search"><svg class="ic"><use href="#x"/></svg></button></div>
+<div id="matches"></div></dialog>
+<dialog id="miniNav" aria-labelledby="jumpTitle"><div class="dhead"><h2 id="jumpTitle">Jump to a period</h2><button data-dismiss aria-label="Close overview"><svg class="ic"><use href="#x"/></svg></button></div><div class="exp"><p>Tap a place on the map or choose a period.</p><div class="tiny"></div><div id="eraChoices"></div></div></dialog>
+<dialog id="guide" aria-labelledby="read"><div class="dhead"><h2 id="read">How to read the map</h2><button data-dismiss aria-label="Close map guide"><svg class="ic"><use href="#x"/></svg></button></div>
+<div class="exp"><p>Choose a school or a connection to see who influenced whom. Select a name to read an imagined reply on life with AI. The timeline includes every voice. The map covers a selection of historical connections.</p>
+<p>Read from left to right. The bands group periods of different lengths. Their widths give busy periods more room, so distance does not measure elapsed years.</p>
+<div id="gkey"></div>
+<p>Solid strands show an idea being used or developed. Dashes show a challenge. Dots trace a route through earlier texts, teachers or translations. Where the evidence is uncertain, the connection explains why.</p>
+<p>Follow a color from its starting circle to the next circle. Colors help separate neighboring paths. Lines that cross without a circle have no connection. All strands carry equal weight.</p>
+<p>Open circles mark additional detail. Choose a circle to see names, dates and sources. A meeting of strands can mean that one thinker drew from several traditions. The traditions may have continued independently.</p>
+<h3>What the map includes</h3>
+<p>This is a selection of documented influences. The main view keeps some long connections hidden until you select a school. A line ending here does not mean that a school died out.</p>
+<p>The timeline includes earlier voices, such as Egyptian and Babylonian wisdom authors, whose direct influence on these thinkers is harder to establish. Switch to <button id="readTl">Timeline</button> to explore those entries.</p>
+<h3>Navigation</h3>
+<p>Drag or scroll to move. Use the zoom controls to enlarge the map or fit the whole view. Press <kbd>/</kbd> to search, <kbd>Tab</kbd> to move between schools, and <kbd>Esc</kbd> to return. External reading links open online.</p>
+<p class="meta">Each connection links to its source. The Stanford Encyclopedia of Philosophy and the Internet Encyclopedia of Philosophy are abbreviated SEP and IEP.</p>
+</div></dialog>
+<div id="live" role="status" class="sr" aria-live="polite"></div>
+<script type="application/json" id="data">__DATA__</script>
+<script type="application/json" id="links">__LINKS__</script>
+<script type="application/json" id="people">__PEOPLE__</script>
+<script>__JS__</script>
+</body></html>

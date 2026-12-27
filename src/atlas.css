@@ -1,0 +1,94 @@
+/* A shared masthead keeps the reading, chronology and map on the same page. */
+#modes{gap:clamp(18px,2.03vw,45px)}
+#top{grid-template-columns:minmax(max-content,1fr) auto minmax(max-content,1fr)}
+@media(min-width:911px) and (max-width:1210px){
+ #top{grid-template-columns:auto 1fr auto;gap:1.75vw}
+ #modes{gap:1.62vw}
+ .mode{font-size:15.5px}
+ #utilities{gap:2px}
+ #utilities button{width:39px}
+}
+@media(min-width:911px) and (max-width:1000px){
+ .mode{font-size:15px}
+ #brand{font-size:25px;gap:8px}
+ #brand .ico{width:27px}
+ #utilities button{width:33px}
+}
+@media(max-width:910px){#top{grid-template-columns:1fr auto}}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:3px 16px;margin-block:9px clamp(12px,2vh,30px)}
+.subject{display:inline;font:inherit;min-width:0;text-wrap:pretty}
+.subject b{display:inline-block;margin:0 11px .18em}
+.crosslinks,.connection-foot,.relation-links{display:flex;flex-wrap:wrap;align-items:center;column-gap:20px}
+.crosslinks .link{font-size:15px;gap:6px;color:var(--ink);min-height:36px;white-space:nowrap}
+.crosslinks .ico{stroke-width:1.7;color:var(--accent);width:18px;height:18px}
+.crosslinks .link:hover{color:var(--accent)}
+.crosslinks a[data-return]{color:var(--accent)}
+#mapHost{position:fixed;inset:var(--header) 0 0;background:var(--paper);outline:0}
+#mapHost iframe{display:block;border:0;width:100%;height:100%;background:var(--paper)}
+/* A hidden map keeps a measurable viewport, avoiding a resize to zero on Back. */
+#mapHost[hidden]:has(iframe){display:block!important;visibility:hidden;pointer-events:none}
+:root[data-view=map]{overflow:hidden;overscroll-behavior:none}
+:root[data-view=map] body:before{display:none}
+.connections{width:min(100%,575px)}
+.connections #panelBody{gap:0}
+.connection-subject{padding-block:14px 19px;display:flex;align-items:center;gap:18px;border-bottom:1px solid var(--line)}
+.connection-subject h3{font-size:clamp(28px,2.5vw,40px);letter-spacing:-.035em;overflow-wrap:anywhere}
+.connection-subject .link{margin-right:20px;min-height:30px;font-size:15px;gap:6px}
+.connection-subject .mini{height:79px;width:79px}
+.relation-group,.period-options{margin-top:26px}
+.relation-group h3,.period-options h3{font:610 16px/1.3 var(--sans);letter-spacing:-.01em;color:var(--quiet);margin-bottom:7px}
+.influence{padding:7px 0 12px}
+.influence+.influence{border-top:1px solid var(--line);padding-top:20px}
+.influence h4{font:500 clamp(25px,2.04vw,32px)/1.18 var(--serif);letter-spacing:-.023em;margin:0 0 8px;overflow-wrap:anywhere}
+.influence h4 strong{font-weight:inherit;-webkit-text-stroke:.3px}
+.influence h4 small{display:inline-block;font:520 14px/1.45 var(--sans);color:var(--quiet);letter-spacing:0;vertical-align:.17em;margin-left:4px}
+.influence>p{font:calc(var(--size) * .91)/1.48 var(--body);text-wrap:pretty}
+.influence>p+p{margin-top:6px}
+.influence h4 a,.influence>p a{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,var(--accent) 42%,transparent);text-underline-offset:.14em}
+.influence h4 a:hover,.influence>p a:hover{text-decoration-color:currentColor}
+.relation-links{margin-top:7px;column-gap:22px}
+.relation-links .link{font-size:14.5px;gap:6px;min-height:36px}
+.relation-links .link:last-child{color:var(--quiet);margin-left:auto}
+.relation-links .link:hover,.period-option .ico{color:var(--accent)}
+.relation-links .ico{width:16px;height:16px}
+.wider{border-top:1px solid var(--line)}
+.wider summary{font:550 16px/1.4 var(--sans);cursor:pointer;padding-block:18px}
+.wider summary:hover{color:var(--accent)}
+.wider .relation-group{margin:0}
+.relation-group .brief,.period-options .brief{margin:3px 0 16px}
+.period-option{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0;border-top:1px solid var(--line);font:500 27px/1.12 var(--serif);letter-spacing:-.025em}
+.period-option small{display:block;color:var(--quiet);font:450 15px/1.3 var(--sans);margin-top:5px;letter-spacing:normal}
+.connection-foot{justify-content:space-between;border-top:1px solid var(--line);padding-top:16px}
+@media(min-width:781px) and (max-height:900px){
+ .meta{margin-block:5px 12px}
+}
+@media(max-width:1210px){
+ .meta{gap:3px 10px}
+ .subject b{margin-inline:8px}
+ .crosslinks{column-gap:15px}
+ .crosslinks .link{font-size:14px}
+}
+@media(max-width:780px){
+ .meta{display:flex;flex-direction:column;align-items:flex-start;gap:2px 0;margin-block:8px}
+ .crosslinks{column-gap:18px}
+ .crosslinks .link{min-height:39px;font-size:15px}
+ .connection-subject{gap:13px}
+ .connection-subject .mini{width:60px;height:60px}
+ .relation-links{column-gap:15px}
+ .relation-links .link{min-height:40px}
+}
+@media(max-width:410px){
+ .crosslinks{column-gap:14px}
+ .crosslinks .link,.relation-links .link{font-size:14px;gap:5px}
+ .relation-links{column-gap:13px}
+ .relation-links .ico{width:15px;height:15px}
+ .relation-links .link:last-child{margin-left:0}
+ .crosslinks:has([data-return]+a) .link{font-size:13.5px}
+ .crosslinks:has([data-return]+a) a:nth-child(2) svg{display:none}
+}
+@media(max-width:365px){
+ .crosslinks:has([data-return]+a) .ico{display:none}
+ .relation-links .link:last-child svg{display:none}
+ .relation-links .link{font-size:13.5px;gap:4px}
+}
+@media print{.crosslinks,#mapHost[hidden]:has(iframe){display:none!important}}
